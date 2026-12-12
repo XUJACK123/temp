@@ -1,0 +1,91 @@
+{
+  "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/local_feedback_7_augmented/candidate_22.pt",
+  "projection_start_ms": null,
+  "resets": [
+    {
+      "folder": "reset_1",
+      "probed": 32,
+      "student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1470,
+        "guard": 8,
+        "peak_mm": 88.69168090820312,
+        "controlled_high_ms": 0
+      },
+      "accepted": [
+        {
+          "lane": 4,
+          "start": 73,
+          "stand_ms": 4280
+        },
+        {
+          "lane": 5,
+          "start": 76,
+          "stand_ms": 4280
+        },
+        {
+          "lane": 14,
+          "start": 103,
+          "stand_ms": 4520
+        }
+      ]
+    },
+    {
+      "folder": "reset_2",
+      "probed": 32,
+      "student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1460,
+        "guard": 8,
+        "peak_mm": 88.6864242553711,
+        "controlled_high_ms": 0
+      },
+      "accepted": [
+        {
+          "lane": 5,
+          "start": 76,
+          "stand_ms": 4280
+        },
+        {
+          "lane": 14,
+          "start": 103,
+          "stand_ms": 4520
+        }
+      ]
+    },
+    {
+      "folder": "reset_3",
+      "probed": 32,
+      "student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1980,
+        "guard": 1,
+        "peak_mm": 90.10216522216797,
+        "controlled_high_ms": 0
+      },
+      "accepted": [
+        {
+          "lane": 3,
+          "start": 70,
+          "stand_ms": 4300
+        },
+        {
+          "lane": 11,
+          "start": 94,
+          "stand_ms": 4360
+        },
+        {
+          "lane": 12,
+          "start": 97,
+          "stand_ms": 4380
+        }
+      ]
+    }
+  ]
+}

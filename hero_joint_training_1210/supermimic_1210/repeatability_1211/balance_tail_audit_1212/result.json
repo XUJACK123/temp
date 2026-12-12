@@ -1,0 +1,1691 @@
+{
+  "source": "D:\\robomaster_material\\electric_contol\\zhongzhuang\\experiment_video\\7-12-2026",
+  "window": "control_us relative to first balance row, [0,200ms] with 10us boundary tolerance, no interpolation",
+  "scope": "Physical recordings only. Support is a firmware flag, not a force measurement. Use tx_can_value with its frame SOF and check CAN/CPU timing bias.",
+  "summary": {
+    "window_samples": {
+      "min": 97,
+      "median": 97,
+      "max": 97
+    },
+    "window_last_cpu_ms": {
+      "min": 199.99669999999995,
+      "median": 200.0002,
+      "max": 200.00520000000006
+    },
+    "first_100_intervals_cpu_ms": {
+      "min": 208.32909999999998,
+      "median": 208.3335,
+      "max": 208.33839999999998
+    },
+    "last_balance_sample_cpu_ms": {
+      "min": 254.16680000000005,
+      "median": 406.2501,
+      "max": 789.5790999999999
+    },
+    "pitch_entry_deg": {
+      "min": -9.169844003217586,
+      "median": -9.05046168803587,
+      "max": -8.75817654910987
+    },
+    "pitch_last_deg": {
+      "min": -9.807096383911544,
+      "median": -9.229685851857006,
+      "max": -8.260803027523187
+    },
+    "peak_abs_pitch_rate": {
+      "min": 1.1212093830108643,
+      "median": 1.372542142868042,
+      "max": 1.5353379249572754
+    },
+    "support_flag": {
+      "min": 1,
+      "median": 4,
+      "max": 11
+    },
+    "pitch_deg": {
+      "min": -11.10531214700316,
+      "median_of_run_medians": -9.791236684658774,
+      "max": -7.819729901491273
+    },
+    "pitch_rate_rad_s": {
+      "min": -1.5353379249572754,
+      "median_of_run_medians": 0.08466988801956177,
+      "max": 1.3750289678573608
+    },
+    "control_period_us": {
+      "min": 2076.0999999999767,
+      "median_of_run_medians": 2083.3000000000466,
+      "max": 2090.8000000000466
+    },
+    "imu_age_us": {
+      "min": 1111.0,
+      "median_of_run_medians": 1422.5,
+      "max": 2111.79999999993
+    },
+    "wheel_and_joint_tx_start_gap_us": {
+      "min": 112.0,
+      "median_of_run_medians": 116.0,
+      "max": 122.0
+    },
+    "tx_sof_minus_submit_us": {
+      "min": -499.5999999999767,
+      "median_of_run_medians": -255.65000000002328,
+      "max": 462.1000000000349
+    },
+    "total_imu_not_ready": 0,
+    "total_imu_clock_nonincreasing": 0,
+    "total_rc_fault": 0,
+    "total_unconfirmed_tx_rows": 0,
+    "total_tx_sof_before_submit": 6472,
+    "total_support_flag": 67,
+    "total_window_samples": 1261,
+    "total_tx_events": 2522,
+    "total_events_before_submit": 2119,
+    "total_tx_nonincreasing": 0,
+    "total_rx_repeat": 64,
+    "total_rx_backward": 0,
+    "total_saturated": 1397,
+    "max_tx_gap_us": 3021.0,
+    "max_rx_gap_us": 3224.0,
+    "max_cmd_vs_request_Nm": 0.003158518840057134,
+    "motor_rows": 7566
+  },
+  "descriptive_tukey_flags": {
+    "pitch_entry_deg": [],
+    "pitch_last_deg": [
+      "Hero_六次起身_20261207_225156\\run_04",
+      "Hero_六次起身_20261207_225902\\run_06",
+      "Hero_起身_20261207_224530"
+    ],
+    "peak_abs_pitch_rate": []
+  },
+  "runs": [
+    {
+      "run": "Hero_六次起身_20261207_225156\\run_01",
+      "balance_start_nominal_ms": 406,
+      "tx_events": 194,
+      "events_before_submit": 165,
+      "tx_sof_minus_submit_us": {
+        "min": -477.9000000000233,
+        "median": -257.44999999998254,
+        "max": 462.1000000000349
+      },
+      "stop_nominal_ms": 900,
+      "balance_total_cycles": 247,
+      "last_balance_sample_cpu_ms": 512.501,
+      "first_100_intervals_cpu_ms": 208.33349999999993,
+      "control_period_us": {
+        "min": 2078.0,
+        "median": 2083.3000000000466,
+        "max": 2088.4000000000233
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.00010000000003,
+      "first_after_window_cpu_ms": 202.08849999999995,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 120.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1116.4000000000233,
+        "median": 1425.7999999999884,
+        "max": 2111.79999999993
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 6,
+      "pitch_deg": {
+        "min": -10.692398183371916,
+        "median": -9.764171206298952,
+        "max": -8.068300975955548
+      },
+      "pitch_entry_deg": -8.933927561738052,
+      "pitch_last_deg": -9.36815769199526,
+      "pitch_rate_rad_s": {
+        "min": -1.1212093830108643,
+        "median": 0.08466988801956177,
+        "max": 0.974165678024292
+      },
+      "peak_abs_pitch_rate": 1.1212093830108643,
+      "leg_mm": {
+        "left": {
+          "min": 143.2720273733139,
+          "median": 155.51015734672546,
+          "max": 178.64036560058594
+        },
+        "right": {
+          "min": 132.71507620811462,
+          "median": 140.57977497577667,
+          "max": 179.5431524515152
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3009.0,
+          "max_rx_gap_us": 3077.0,
+          "max_cmd_vs_request_Nm": 0.0031475907287159544,
+          "saturated": 2
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3009.0,
+          "max_rx_gap_us": 3000.0,
+          "max_cmd_vs_request_Nm": 0.003132648982091979,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3009.0,
+          "max_rx_gap_us": 3108.0,
+          "max_cmd_vs_request_Nm": 0.0031108206456438303,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3009.0,
+          "max_rx_gap_us": 3001.0,
+          "max_cmd_vs_request_Nm": 0.0031332690697546406,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3009.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.0002810968990214491,
+          "saturated": 48
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3009.0,
+          "max_rx_gap_us": 3051.0,
+          "max_cmd_vs_request_Nm": 0.0002824764203905872,
+          "saturated": 48
+        }
+      },
+      "tx_sof_before_submit": 502,
+      "first_joint_tx_vs_cpu_us": 551.0
+    },
+    {
+      "run": "Hero_六次起身_20261207_225156\\run_02",
+      "balance_start_nominal_ms": 410,
+      "tx_events": 194,
+      "events_before_submit": 143,
+      "tx_sof_minus_submit_us": {
+        "min": -474.60000000009313,
+        "median": -204.04999999998836,
+        "max": 399.1000000000349
+      },
+      "stop_nominal_ms": 780,
+      "balance_total_cycles": 185,
+      "last_balance_sample_cpu_ms": 383.3361,
+      "first_100_intervals_cpu_ms": 208.3335,
+      "control_period_us": {
+        "min": 2077.5999999999767,
+        "median": 2083.350000000035,
+        "max": 2088.5
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.0005,
+      "first_after_window_cpu_ms": 202.0885,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 113.0,
+        "median": 115.0,
+        "max": 121.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1129.3000000000466,
+        "median": 1413.5,
+        "max": 2108.899999999907
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 3,
+      "pitch_deg": {
+        "min": -10.651881501215401,
+        "median": -9.806793294267123,
+        "max": -8.27816280707242
+      },
+      "pitch_entry_deg": -9.141765949313308,
+      "pitch_last_deg": -9.136252279105816,
+      "pitch_rate_rad_s": {
+        "min": -1.2958554029464722,
+        "median": 0.14331695437431335,
+        "max": 1.0147032737731934
+      },
+      "peak_abs_pitch_rate": 1.2958554029464722,
+      "leg_mm": {
+        "left": {
+          "min": 144.63907480239868,
+          "median": 156.1506688594818,
+          "max": 178.13946306705475
+        },
+        "right": {
+          "min": 131.6981315612793,
+          "median": 138.8407051563263,
+          "max": 179.24126982688904
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3004.0,
+          "max_rx_gap_us": 3005.0,
+          "max_cmd_vs_request_Nm": 0.003139562181370792,
+          "saturated": 2
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3004.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0030622114492047103,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3004.0,
+          "max_rx_gap_us": 3012.0,
+          "max_cmd_vs_request_Nm": 0.003097703857279477,
+          "saturated": 12
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3004.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.0031288079192304252,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3032.0,
+          "max_cmd_vs_request_Nm": 0.0002822051370952039,
+          "saturated": 44
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3003.0,
+          "max_cmd_vs_request_Nm": 0.000281983350054249,
+          "saturated": 44
+        }
+      },
+      "tx_sof_before_submit": 438,
+      "first_joint_tx_vs_cpu_us": -198.89999999996508
+    },
+    {
+      "run": "Hero_六次起身_20261207_225156\\run_03",
+      "balance_start_nominal_ms": 408,
+      "tx_events": 194,
+      "events_before_submit": 169,
+      "tx_sof_minus_submit_us": {
+        "min": -490.5,
+        "median": -255.65000000002328,
+        "max": 295.4000000000233
+      },
+      "stop_nominal_ms": 954,
+      "balance_total_cycles": 273,
+      "last_balance_sample_cpu_ms": 566.6636,
+      "first_100_intervals_cpu_ms": 208.33,
+      "control_period_us": {
+        "min": 2076.0999999999767,
+        "median": 2083.3000000000175,
+        "max": 2090.4000000000233
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 199.99669999999995,
+      "first_after_window_cpu_ms": 202.08540000000002,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 121.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1111.0,
+        "median": 1426.5,
+        "max": 2106.4000000000233
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 4,
+      "pitch_deg": {
+        "min": -10.94190328620519,
+        "median": -10.025923692087705,
+        "max": -8.277067415484279
+      },
+      "pitch_entry_deg": -9.152072704770857,
+      "pitch_last_deg": -9.663910005698689,
+      "pitch_rate_rad_s": {
+        "min": -1.3822989463806152,
+        "median": 0.0472860224545002,
+        "max": 1.0507651567459106
+      },
+      "peak_abs_pitch_rate": 1.3822989463806152,
+      "leg_mm": {
+        "left": {
+          "min": 144.12428438663483,
+          "median": 157.43140876293182,
+          "max": 179.241344332695
+        },
+        "right": {
+          "min": 132.94975459575653,
+          "median": 140.24852216243744,
+          "max": 179.84727025032043
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3006.0,
+          "max_rx_gap_us": 3224.0,
+          "max_cmd_vs_request_Nm": 0.0031049557034084074,
+          "saturated": 3
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3006.0,
+          "max_rx_gap_us": 3099.0,
+          "max_cmd_vs_request_Nm": 0.003117235053410994,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3006.0,
+          "max_rx_gap_us": 3002.0,
+          "max_cmd_vs_request_Nm": 0.003152851531591949,
+          "saturated": 12
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3006.0,
+          "max_rx_gap_us": 3207.0,
+          "max_cmd_vs_request_Nm": 0.003157276191901204,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3003.0,
+          "max_rx_gap_us": 3000.0,
+          "max_cmd_vs_request_Nm": 0.0002591468536961017,
+          "saturated": 50
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3003.0,
+          "max_rx_gap_us": 3002.0,
+          "max_cmd_vs_request_Nm": 0.0002775128523109238,
+          "saturated": 50
+        }
+      },
+      "tx_sof_before_submit": 514,
+      "first_joint_tx_vs_cpu_us": 753.5
+    },
+    {
+      "run": "Hero_六次起身_20261207_225156\\run_04",
+      "balance_start_nominal_ms": 414,
+      "tx_events": 194,
+      "events_before_submit": 168,
+      "tx_sof_minus_submit_us": {
+        "min": -499.5999999999767,
+        "median": -253.0999999999185,
+        "max": 267.20000000001164
+      },
+      "stop_nominal_ms": 766,
+      "balance_total_cycles": 176,
+      "last_balance_sample_cpu_ms": 364.5882000000001,
+      "first_100_intervals_cpu_ms": 208.3334,
+      "control_period_us": {
+        "min": 2078.399999999907,
+        "median": 2083.3000000000466,
+        "max": 2088.4000000000233
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 199.99990000000003,
+      "first_after_window_cpu_ms": 202.083,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 121.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1116.0,
+        "median": 1424.5,
+        "max": 2111.1999999999534
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 7,
+      "pitch_deg": {
+        "min": -10.825852395791149,
+        "median": -9.975697896026016,
+        "max": -8.198440839080032
+      },
+      "pitch_entry_deg": -9.05046168803587,
+      "pitch_last_deg": -9.757492988837972,
+      "pitch_rate_rad_s": {
+        "min": -1.4310747385025024,
+        "median": 0.08692717552185059,
+        "max": 1.0850799083709717
+      },
+      "peak_abs_pitch_rate": 1.4310747385025024,
+      "leg_mm": {
+        "left": {
+          "min": 143.3563381433487,
+          "median": 156.88256919384003,
+          "max": 177.83886194229126
+        },
+        "right": {
+          "min": 134.3827247619629,
+          "median": 142.3446387052536,
+          "max": 179.14119362831116
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2996.0,
+          "max_rx_gap_us": 3005.0,
+          "max_cmd_vs_request_Nm": 0.0031443044821450883,
+          "saturated": 4
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2996.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.003154991880215452,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2996.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.00314898256770757,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2996.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0031526807936117507,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.0002831968548102637,
+          "saturated": 45
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3030.0,
+          "max_cmd_vs_request_Nm": 0.0002810878363268543,
+          "saturated": 45
+        }
+      },
+      "tx_sof_before_submit": 514,
+      "first_joint_tx_vs_cpu_us": -197.29999999998836
+    },
+    {
+      "run": "Hero_六次起身_20261207_225156\\run_05",
+      "balance_start_nominal_ms": 398,
+      "tx_events": 194,
+      "events_before_submit": 174,
+      "tx_sof_minus_submit_us": {
+        "min": -483.30000000004657,
+        "median": -258.3500000000349,
+        "max": 270.29999999993015
+      },
+      "stop_nominal_ms": 726,
+      "balance_total_cycles": 164,
+      "last_balance_sample_cpu_ms": 339.5884,
+      "first_100_intervals_cpu_ms": 208.33399999999995,
+      "control_period_us": {
+        "min": 2078.0,
+        "median": 2083.3000000000466,
+        "max": 2088.5
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.0002,
+      "first_after_window_cpu_ms": 202.08360000000005,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 113.0,
+        "median": 116.0,
+        "max": 120.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1115.3999999999069,
+        "median": 1414.8000000000466,
+        "max": 2110.8000000000466
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 1,
+      "pitch_deg": {
+        "min": -10.750951687579143,
+        "median": -9.791236684658774,
+        "max": -8.089261972744671
+      },
+      "pitch_entry_deg": -8.917452291686335,
+      "pitch_last_deg": -9.367202319285104,
+      "pitch_rate_rad_s": {
+        "min": -1.1807337999343872,
+        "median": 0.004905542358756065,
+        "max": 1.2310248613357544
+      },
+      "peak_abs_pitch_rate": 1.2310248613357544,
+      "leg_mm": {
+        "left": {
+          "min": 145.41126787662506,
+          "median": 157.6143354177475,
+          "max": 178.54022979736328
+        },
+        "right": {
+          "min": 132.87152349948883,
+          "median": 139.25477862358093,
+          "max": 179.84727025032043
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 3002.0,
+          "max_cmd_vs_request_Nm": 0.0031267692092100674,
+          "saturated": 3
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0031048757222613688,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 3001.0,
+          "max_cmd_vs_request_Nm": 0.0031235984923707605,
+          "saturated": 12
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0031410536653968535,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2996.0,
+          "max_rx_gap_us": 3082.0,
+          "max_cmd_vs_request_Nm": 0.0002809347664204376,
+          "saturated": 51
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2996.0,
+          "max_rx_gap_us": 3054.0,
+          "max_cmd_vs_request_Nm": 0.00028247771506123565,
+          "saturated": 51
+        }
+      },
+      "tx_sof_before_submit": 528,
+      "first_joint_tx_vs_cpu_us": -179.10000000003492
+    },
+    {
+      "run": "Hero_六次起身_20261207_225156\\run_06",
+      "balance_start_nominal_ms": 404,
+      "tx_events": 194,
+      "events_before_submit": 171,
+      "tx_sof_minus_submit_us": {
+        "min": -486.0,
+        "median": -261.3500000000349,
+        "max": 240.10000000003492
+      },
+      "stop_nominal_ms": 658,
+      "balance_total_cycles": 127,
+      "last_balance_sample_cpu_ms": 262.5002,
+      "first_100_intervals_cpu_ms": 208.33360000000005,
+      "control_period_us": {
+        "min": 2078.0,
+        "median": 2083.3000000000466,
+        "max": 2088.70000000007
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.00000000000006,
+      "first_after_window_cpu_ms": 202.08370000000002,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 122.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1114.6000000000931,
+        "median": 1423.9000000000233,
+        "max": 2110.0999999999767
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 2,
+      "pitch_deg": {
+        "min": -10.348589512441922,
+        "median": -9.443247937956732,
+        "max": -8.042616049581714
+      },
+      "pitch_entry_deg": -8.882002756120322,
+      "pitch_last_deg": -8.896468243008764,
+      "pitch_rate_rad_s": {
+        "min": -1.4693517684936523,
+        "median": 0.03160586580634117,
+        "max": 1.344011664390564
+      },
+      "peak_abs_pitch_rate": 1.4693517684936523,
+      "leg_mm": {
+        "left": {
+          "min": 145.6686109304428,
+          "median": 156.33362531661987,
+          "max": 177.43799090385437
+        },
+        "right": {
+          "min": 131.5416693687439,
+          "median": 138.9235258102417,
+          "max": 179.14119362831116
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2991.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.003153129205891503,
+          "saturated": 2
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2991.0,
+          "max_rx_gap_us": 3003.0,
+          "max_cmd_vs_request_Nm": 0.0031489184754827093,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2991.0,
+          "max_rx_gap_us": 3003.0,
+          "max_cmd_vs_request_Nm": 0.0030823141203732973,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2991.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0031360533499871224,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2990.0,
+          "max_rx_gap_us": 3001.0,
+          "max_cmd_vs_request_Nm": 0.00028365098543714495,
+          "saturated": 50
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2990.0,
+          "max_rx_gap_us": 3002.0,
+          "max_cmd_vs_request_Nm": 0.0002802818540543761,
+          "saturated": 50
+        }
+      },
+      "tx_sof_before_submit": 520,
+      "first_joint_tx_vs_cpu_us": -211.59999999997672
+    },
+    {
+      "run": "Hero_六次起身_20261207_225902\\run_01",
+      "balance_start_nominal_ms": 414,
+      "tx_events": 194,
+      "events_before_submit": 171,
+      "tx_sof_minus_submit_us": {
+        "min": -472.4000000000233,
+        "median": -256.80000000001746,
+        "max": 362.0999999999767
+      },
+      "stop_nominal_ms": 820,
+      "balance_total_cycles": 203,
+      "last_balance_sample_cpu_ms": 420.8306,
+      "first_100_intervals_cpu_ms": 208.331,
+      "control_period_us": {
+        "min": 2077.9000000000233,
+        "median": 2083.4000000000233,
+        "max": 2088.5999999999767
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 199.9975,
+      "first_after_window_cpu_ms": 202.08069999999995,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 113.0,
+        "median": 116.0,
+        "max": 120.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1115.4000000000233,
+        "median": 1407.4000000000233,
+        "max": 2106.0999999999767
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 4,
+      "pitch_deg": {
+        "min": -10.626340862587783,
+        "median": -9.71833295300535,
+        "max": -8.126421616924125
+      },
+      "pitch_entry_deg": -9.042863102584231,
+      "pitch_last_deg": -9.229685851857006,
+      "pitch_rate_rad_s": {
+        "min": -1.4472347497940063,
+        "median": 0.08887661248445511,
+        "max": 1.0348314046859741
+      },
+      "peak_abs_pitch_rate": 1.4472347497940063,
+      "leg_mm": {
+        "left": {
+          "min": 144.4675326347351,
+          "median": 155.51015734672546,
+          "max": 178.54022979736328
+        },
+        "right": {
+          "min": 133.02798569202423,
+          "median": 139.50321078300476,
+          "max": 179.34146523475647
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2993.0,
+          "max_rx_gap_us": 3102.0,
+          "max_cmd_vs_request_Nm": 0.003145621347144356,
+          "saturated": 2
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2993.0,
+          "max_rx_gap_us": 3001.0,
+          "max_cmd_vs_request_Nm": 0.00312827169799057,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2993.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0030891124325354014,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2993.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0031316661172944293,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2993.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.00028159524763005095,
+          "saturated": 44
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2993.0,
+          "max_rx_gap_us": 3016.0,
+          "max_cmd_vs_request_Nm": 0.0002778032568961919,
+          "saturated": 44
+        }
+      },
+      "tx_sof_before_submit": 522,
+      "first_joint_tx_vs_cpu_us": -206.70000000001164
+    },
+    {
+      "run": "Hero_六次起身_20261207_225902\\run_02",
+      "balance_start_nominal_ms": 404,
+      "tx_events": 194,
+      "events_before_submit": 173,
+      "tx_sof_minus_submit_us": {
+        "min": -479.30000000004657,
+        "median": -258.20000000004075,
+        "max": 439.79999999998836
+      },
+      "stop_nominal_ms": 808,
+      "balance_total_cycles": 202,
+      "last_balance_sample_cpu_ms": 418.75049999999993,
+      "first_100_intervals_cpu_ms": 208.33839999999998,
+      "control_period_us": {
+        "min": 2078.1999999999534,
+        "median": 2083.2999999999884,
+        "max": 2088.5999999999767
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.00049999999993,
+      "first_after_window_cpu_ms": 202.0838,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 121.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1125.7999999999884,
+        "median": 1411.8000000000466,
+        "max": 2103.0
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 4,
+      "pitch_deg": {
+        "min": -10.65686070912034,
+        "median": -9.611696624588527,
+        "max": -8.232579832099049
+      },
+      "pitch_entry_deg": -9.05317241936272,
+      "pitch_last_deg": -9.161573497906346,
+      "pitch_rate_rad_s": {
+        "min": -1.372542142868042,
+        "median": 0.027215376496315002,
+        "max": 1.1137851476669312
+      },
+      "peak_abs_pitch_rate": 1.372542142868042,
+      "leg_mm": {
+        "left": {
+          "min": 141.16421341896057,
+          "median": 152.61690318584442,
+          "max": 177.23749577999115
+        },
+        "right": {
+          "min": 134.8613202571869,
+          "median": 140.911266207695,
+          "max": 179.44179475307465
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2995.0,
+          "max_rx_gap_us": 3012.0,
+          "max_cmd_vs_request_Nm": 0.003091931786315172,
+          "saturated": 3
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2995.0,
+          "max_rx_gap_us": 3097.0,
+          "max_cmd_vs_request_Nm": 0.003110385418275907,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2995.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0031031971977810713,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2995.0,
+          "max_rx_gap_us": 3117.0,
+          "max_cmd_vs_request_Nm": 0.003141279369880401,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0002778552429019143,
+          "saturated": 45
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 3090.0,
+          "max_cmd_vs_request_Nm": 0.00028238678934577877,
+          "saturated": 45
+        }
+      },
+      "tx_sof_before_submit": 528,
+      "first_joint_tx_vs_cpu_us": 8.0
+    },
+    {
+      "run": "Hero_六次起身_20261207_225902\\run_03",
+      "balance_start_nominal_ms": 408,
+      "tx_events": 194,
+      "events_before_submit": 169,
+      "tx_sof_minus_submit_us": {
+        "min": -482.30000000004657,
+        "median": -239.19999999998254,
+        "max": 300.5
+      },
+      "stop_nominal_ms": 712,
+      "balance_total_cycles": 152,
+      "last_balance_sample_cpu_ms": 314.5837,
+      "first_100_intervals_cpu_ms": 208.33370000000002,
+      "control_period_us": {
+        "min": 2076.1999999999534,
+        "median": 2083.4500000000116,
+        "max": 2090.8000000000466
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.00029999999998,
+      "first_after_window_cpu_ms": 202.08429999999998,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 113.0,
+        "median": 116.0,
+        "max": 121.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1113.3000000000466,
+        "median": 1422.5,
+        "max": 2109.0999999999767
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 7,
+      "pitch_deg": {
+        "min": -10.83714525981012,
+        "median": -9.83181483851782,
+        "max": -8.18931912144348
+      },
+      "pitch_entry_deg": -9.089260577616129,
+      "pitch_last_deg": -9.212910053481808,
+      "pitch_rate_rad_s": {
+        "min": -1.2982628345489502,
+        "median": 0.1941726803779602,
+        "max": 1.087929606437683
+      },
+      "peak_abs_pitch_rate": 1.2982628345489502,
+      "leg_mm": {
+        "left": {
+          "min": 143.2720273733139,
+          "median": 154.96112406253815,
+          "max": 177.9390573501587
+        },
+        "right": {
+          "min": 132.40216672420502,
+          "median": 140.41414856910706,
+          "max": 179.241344332695
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2992.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.003136533425578847,
+          "saturated": 2
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2992.0,
+          "max_rx_gap_us": 2997.0,
+          "max_cmd_vs_request_Nm": 0.003120926274369218,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2992.0,
+          "max_rx_gap_us": 3000.0,
+          "max_cmd_vs_request_Nm": 0.0031132711038175387,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2992.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.00312209488593318,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2994.0,
+          "max_rx_gap_us": 2997.0,
+          "max_cmd_vs_request_Nm": 0.0002793839501658013,
+          "saturated": 45
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2994.0,
+          "max_rx_gap_us": 3000.0,
+          "max_cmd_vs_request_Nm": 0.0002831855015448248,
+          "saturated": 45
+        }
+      },
+      "tx_sof_before_submit": 516,
+      "first_joint_tx_vs_cpu_us": 546.0
+    },
+    {
+      "run": "Hero_六次起身_20261207_225902\\run_04",
+      "balance_start_nominal_ms": 414,
+      "tx_events": 194,
+      "events_before_submit": 135,
+      "tx_sof_minus_submit_us": {
+        "min": -483.19999999995343,
+        "median": -171.59999999997672,
+        "max": 457.80000000004657
+      },
+      "stop_nominal_ms": 660,
+      "balance_total_cycles": 123,
+      "last_balance_sample_cpu_ms": 254.16680000000005,
+      "first_100_intervals_cpu_ms": 208.3336,
+      "control_period_us": {
+        "min": 2077.9000000000233,
+        "median": 2083.3000000000466,
+        "max": 2088.5
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.00480000000005,
+      "first_after_window_cpu_ms": 202.08819999999994,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 115.0,
+        "max": 121.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1126.5,
+        "median": 1410.7999999999884,
+        "max": 2106.29999999993
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 3,
+      "pitch_deg": {
+        "min": -11.10531214700316,
+        "median": -9.970728079631185,
+        "max": -8.35510318052532
+      },
+      "pitch_entry_deg": -9.169844003217586,
+      "pitch_last_deg": -9.363170800127504,
+      "pitch_rate_rad_s": {
+        "min": -1.378679633140564,
+        "median": 0.021077854558825493,
+        "max": 1.3750289678573608
+      },
+      "peak_abs_pitch_rate": 1.378679633140564,
+      "leg_mm": {
+        "left": {
+          "min": 143.01912486553192,
+          "median": 155.96763789653778,
+          "max": 179.0410280227661
+        },
+        "right": {
+          "min": 135.34000515937805,
+          "median": 141.6700929403305,
+          "max": 179.84722554683685
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3021.0,
+          "max_rx_gap_us": 3061.0,
+          "max_cmd_vs_request_Nm": 0.003127793276590296,
+          "saturated": 3
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3021.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.0031431487585891205,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3021.0,
+          "max_rx_gap_us": 3120.0,
+          "max_cmd_vs_request_Nm": 0.0031562109303937547,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3021.0,
+          "max_rx_gap_us": 3114.0,
+          "max_cmd_vs_request_Nm": 0.00312443752131486,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3020.0,
+          "max_rx_gap_us": 2995.0,
+          "max_cmd_vs_request_Nm": 0.0002726215866077908,
+          "saturated": 46
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3020.0,
+          "max_rx_gap_us": 3019.0,
+          "max_cmd_vs_request_Nm": 0.00027874657384696633,
+          "saturated": 46
+        }
+      },
+      "tx_sof_before_submit": 420,
+      "first_joint_tx_vs_cpu_us": 188.90000000002328
+    },
+    {
+      "run": "Hero_六次起身_20261207_225902\\run_05",
+      "balance_start_nominal_ms": 416,
+      "tx_events": 194,
+      "events_before_submit": 133,
+      "tx_sof_minus_submit_us": {
+        "min": -473.70000000006985,
+        "median": -175.55000000004657,
+        "max": 446.29999999998836
+      },
+      "stop_nominal_ms": 832,
+      "balance_total_cycles": 208,
+      "last_balance_sample_cpu_ms": 431.25350000000003,
+      "first_100_intervals_cpu_ms": 208.33300000000006,
+      "control_period_us": {
+        "min": 2078.0999999999767,
+        "median": 2083.3499999999767,
+        "max": 2088.5999999999767
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 199.99950000000007,
+      "first_after_window_cpu_ms": 202.08289999999997,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 113.0,
+        "median": 116.0,
+        "max": 120.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1114.600000000035,
+        "median": 1427.9000000000233,
+        "max": 2110.7000000000116
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 7,
+      "pitch_deg": {
+        "min": -10.653246685275757,
+        "median": -9.593527467622646,
+        "max": -8.102751596355445
+      },
+      "pitch_entry_deg": -9.032722832987702,
+      "pitch_last_deg": -9.208564345622387,
+      "pitch_rate_rad_s": {
+        "min": -1.5353379249572754,
+        "median": 0.0881250724196434,
+        "max": 1.1150400638580322
+      },
+      "peak_abs_pitch_rate": 1.5353379249572754,
+      "leg_mm": {
+        "left": {
+          "min": 142.68183708190918,
+          "median": 155.87618947029114,
+          "max": 178.33982408046722
+        },
+        "right": {
+          "min": 133.26597213745117,
+          "median": 140.57974517345428,
+          "max": 179.34146523475647
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3001.0,
+          "max_cmd_vs_request_Nm": 0.003154231133638774,
+          "saturated": 3
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3114.0,
+          "max_cmd_vs_request_Nm": 0.003157826242782047,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3003.0,
+          "max_cmd_vs_request_Nm": 0.003152113907955112,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3000.0,
+          "max_rx_gap_us": 3087.0,
+          "max_cmd_vs_request_Nm": 0.0031465860834813952,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 3079.0,
+          "max_cmd_vs_request_Nm": 0.00028350379134334247,
+          "saturated": 48
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 15,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2998.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.00028121322019991624,
+          "saturated": 48
+        }
+      },
+      "tx_sof_before_submit": 412,
+      "first_joint_tx_vs_cpu_us": 373.4000000000233
+    },
+    {
+      "run": "Hero_六次起身_20261207_225902\\run_06",
+      "balance_start_nominal_ms": 414,
+      "tx_events": 194,
+      "events_before_submit": 186,
+      "tx_sof_minus_submit_us": {
+        "min": -489.5999999999767,
+        "median": -271.94999999998254,
+        "max": 100.5
+      },
+      "stop_nominal_ms": 806,
+      "balance_total_cycles": 196,
+      "last_balance_sample_cpu_ms": 406.2501,
+      "first_100_intervals_cpu_ms": 208.33370000000008,
+      "control_period_us": {
+        "min": 2078.600000000093,
+        "median": 2083.2999999999884,
+        "max": 2088.29999999993
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.00520000000006,
+      "first_after_window_cpu_ms": 202.08370000000008,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 120.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1112.0,
+        "median": 1422.5,
+        "max": 2108.2999999999884
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 8,
+      "pitch_deg": {
+        "min": -10.14960134248371,
+        "median": -9.231623918033996,
+        "max": -7.819729901491273
+      },
+      "pitch_entry_deg": -8.75817654910987,
+      "pitch_last_deg": -8.260803027523187,
+      "pitch_rate_rad_s": {
+        "min": -1.3140889406204224,
+        "median": 0.1431928426027298,
+        "max": 1.1445413827896118
+      },
+      "peak_abs_pitch_rate": 1.3140889406204224,
+      "leg_mm": {
+        "left": {
+          "min": 143.1877166032791,
+          "median": 153.2476395368576,
+          "max": 178.54022979736328
+        },
+        "right": {
+          "min": 131.9328099489212,
+          "median": 137.4478042125702,
+          "max": 179.7458976507187
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2960.0,
+          "max_rx_gap_us": 3001.0,
+          "max_cmd_vs_request_Nm": 0.0031546937848787593,
+          "saturated": 1
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2960.0,
+          "max_rx_gap_us": 3114.0,
+          "max_cmd_vs_request_Nm": 0.0031512401575191085,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2960.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0030741829313072344,
+          "saturated": 12
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2960.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0030877496610397515,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2962.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.00028346495122422155,
+          "saturated": 43
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 49,
+          "rx_backward": 0,
+          "max_tx_gap_us": 2962.0,
+          "max_rx_gap_us": 2985.0,
+          "max_cmd_vs_request_Nm": 0.0002826262038251315,
+          "saturated": 43
+        }
+      },
+      "tx_sof_before_submit": 566,
+      "first_joint_tx_vs_cpu_us": 65.70000000001164
+    },
+    {
+      "run": "Hero_起身_20261207_224530",
+      "balance_start_nominal_ms": 410,
+      "tx_events": 194,
+      "events_before_submit": 162,
+      "tx_sof_minus_submit_us": {
+        "min": -485.0999999999767,
+        "median": -249.84999999997672,
+        "max": 341.9000000000233
+      },
+      "stop_nominal_ms": 1170,
+      "balance_total_cycles": 380,
+      "last_balance_sample_cpu_ms": 789.5790999999999,
+      "first_100_intervals_cpu_ms": 208.32909999999998,
+      "control_period_us": {
+        "min": 2078.2000000000116,
+        "median": 2083.4000000000233,
+        "max": 2088.5999999999767
+      },
+      "nominal_samples_through_200ms": 101,
+      "window_samples": 97,
+      "window_last_cpu_ms": 200.0005,
+      "first_after_window_cpu_ms": 202.07909999999998,
+      "wheel_and_joint_tx_start_gap_us": {
+        "min": 112.0,
+        "median": 116.0,
+        "max": 120.0
+      },
+      "imu_not_ready": 0,
+      "imu_clock_nonincreasing": 0,
+      "imu_age_us": {
+        "min": 1118.2000000000116,
+        "median": 1427.7000000000698,
+        "max": 2108.899999999965
+      },
+      "rc_fault": 0,
+      "unconfirmed_tx_rows": 0,
+      "support_flag": 11,
+      "pitch_deg": {
+        "min": -10.845107552835062,
+        "median": -10.037525622166617,
+        "max": -8.221099991651549
+      },
+      "pitch_entry_deg": -9.098873215099275,
+      "pitch_last_deg": -9.807096383911544,
+      "pitch_rate_rad_s": {
+        "min": -1.121287226676941,
+        "median": -0.08585019409656525,
+        "max": 1.3533220291137695
+      },
+      "peak_abs_pitch_rate": 1.3533220291137695,
+      "leg_mm": {
+        "left": {
+          "min": 142.17594265937805,
+          "median": 154.5991599559784,
+          "max": 178.74053120613098
+        },
+        "right": {
+          "min": 134.62203741073608,
+          "median": 143.3563381433487,
+          "max": 179.14119362831116
+        }
+      },
+      "channel": {
+        "LF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3005.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.003147651639775262,
+          "saturated": 4
+        },
+        "LB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3005.0,
+          "max_rx_gap_us": 2999.0,
+          "max_cmd_vs_request_Nm": 0.003158518840057134,
+          "saturated": 0
+        },
+        "RF": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3005.0,
+          "max_rx_gap_us": 3005.0,
+          "max_cmd_vs_request_Nm": 0.003133931596412509,
+          "saturated": 11
+        },
+        "RB": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3005.0,
+          "max_rx_gap_us": 2998.0,
+          "max_cmd_vs_request_Nm": 0.0030406330069041587,
+          "saturated": 0
+        },
+        "LW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3005.0,
+          "max_rx_gap_us": 3017.0,
+          "max_cmd_vs_request_Nm": 0.000280919230372767,
+          "saturated": 49
+        },
+        "RW": {
+          "tx_nonincreasing": 0,
+          "rx_repeat": 0,
+          "rx_backward": 0,
+          "max_tx_gap_us": 3005.0,
+          "max_rx_gap_us": 3011.0,
+          "max_cmd_vs_request_Nm": 0.0002820876208362577,
+          "saturated": 49
+        }
+      },
+      "tx_sof_before_submit": 492,
+      "first_joint_tx_vs_cpu_us": -189.60000000003492
+    }
+  ]
+}

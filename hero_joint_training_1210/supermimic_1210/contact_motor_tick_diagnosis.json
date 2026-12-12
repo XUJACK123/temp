@@ -1,0 +1,46 @@
+{
+  "total": {
+    "decisions": 3519,
+    "endpoint_matches_10ms": true,
+    "mean_2ms_range_bw": 0.28410595655441284,
+    "mean_endpoint_vs_tick_average_bw": 0.1290140300989151,
+    "any_wheel_range_over_012": 0.6234725713729858
+  },
+  "phases": {
+    "airborne": {
+      "decisions": 561,
+      "endpoint_matches_10ms": true,
+      "mean_2ms_range_bw": 0.2656712532043457,
+      "mean_endpoint_vs_tick_average_bw": 0.12194938212633133,
+      "any_wheel_range_over_012": 0.5472370982170105
+    },
+    "loss": {
+      "decisions": 621,
+      "endpoint_matches_10ms": true,
+      "mean_2ms_range_bw": 0.30254408717155457,
+      "mean_endpoint_vs_tick_average_bw": 0.15247075259685516,
+      "any_wheel_range_over_012": 0.6876006722450256
+    },
+    "pre_loss": {
+      "decisions": 738,
+      "endpoint_matches_10ms": true,
+      "mean_2ms_range_bw": 0.5268019437789917,
+      "mean_endpoint_vs_tick_average_bw": 0.24642479419708252,
+      "any_wheel_range_over_012": 0.642276406288147
+    },
+    "pre_recapture": {
+      "decisions": 795,
+      "endpoint_matches_10ms": true,
+      "mean_2ms_range_bw": 0.17894935607910156,
+      "mean_endpoint_vs_tick_average_bw": 0.0728965550661087,
+      "any_wheel_range_over_012": 0.6477987170219421
+    },
+    "recapture": {
+      "decisions": 804,
+      "endpoint_matches_10ms": true,
+      "mean_2ms_range_bw": 0.1639339178800583,
+      "mean_endpoint_vs_tick_average_bw": 0.0635424479842186,
+      "any_wheel_range_over_012": 0.5858209133148193
+    }
+  }
+}

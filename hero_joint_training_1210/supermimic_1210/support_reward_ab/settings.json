@@ -1,0 +1,10 @@
+{
+  "worlds": 256,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "rollout_steps": 72,
+  "residual_limit": 0.18,
+  "warmup_rmse": 0.05755145102739334,
+  "target_seconds_A": 300,
+  "confirm_ticks": 5,
+  "fit_seed": 505101
+}

@@ -1,0 +1,69 @@
+{
+  "source": "height_hold legacy lanes; counterfactual commands on frozen recorded board frames",
+  "activated": 8,
+  "active_wheel_samples": 759,
+  "partially_clipped_wheel_samples": 0,
+  "half_lost_wheel_samples": 0,
+  "by_lane": [
+    {
+      "first_ms": 2400,
+      "active": 178,
+      "half_lost": 0
+    },
+    {
+      "first_ms": -10,
+      "active": 0,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2250,
+      "active": 7,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2250,
+      "active": 40,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2510,
+      "active": 156,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2410,
+      "active": 24,
+      "half_lost": 0
+    },
+    {
+      "first_ms": -10,
+      "active": 0,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2510,
+      "active": 146,
+      "half_lost": 0
+    },
+    {
+      "first_ms": -10,
+      "active": 0,
+      "half_lost": 0
+    },
+    {
+      "first_ms": -10,
+      "active": 0,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2320,
+      "active": 61,
+      "half_lost": 0
+    },
+    {
+      "first_ms": 2390,
+      "active": 147,
+      "half_lost": 0
+    }
+  ]
+}

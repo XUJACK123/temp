@@ -1,0 +1,178 @@
+{
+  "base": {
+    "n": 128,
+    "s1": 19,
+    "s3": 0,
+    "s10": 0,
+    "guard": 101,
+    "added": 0,
+    "lost": 0,
+    "pressure": 0,
+    "belly": 89
+  },
+  "repeat": {
+    "n": 128,
+    "s1": 19,
+    "s3": 0,
+    "s10": 0,
+    "guard": 103,
+    "added": 0,
+    "lost": 0,
+    "pressure": 1,
+    "belly": 89
+  },
+  "height": {
+    "n": 128,
+    "s1": 26,
+    "s3": 0,
+    "s10": 0,
+    "guard": 93,
+    "added": 18,
+    "lost": 11,
+    "pressure": 0,
+    "belly": 76
+  },
+  "loads": {
+    "n": 128,
+    "s1": 17,
+    "s3": 0,
+    "s10": 0,
+    "guard": 106,
+    "added": 2,
+    "lost": 4,
+    "pressure": 0,
+    "belly": 89
+  },
+  "attitude": {
+    "n": 128,
+    "s1": 15,
+    "s3": 0,
+    "s10": 0,
+    "guard": 103,
+    "added": 4,
+    "lost": 8,
+    "pressure": 0,
+    "belly": 89
+  },
+  "translation": {
+    "n": 128,
+    "s1": 5,
+    "s3": 0,
+    "s10": 0,
+    "guard": 113,
+    "added": 4,
+    "lost": 18,
+    "pressure": 0,
+    "belly": 101
+  },
+  "legs": {
+    "n": 128,
+    "s1": 12,
+    "s3": 0,
+    "s10": 0,
+    "guard": 106,
+    "added": 2,
+    "lost": 9,
+    "pressure": 0,
+    "belly": 98
+  },
+  "wheels": {
+    "n": 128,
+    "s1": 19,
+    "s3": 0,
+    "s10": 0,
+    "guard": 103,
+    "added": 3,
+    "lost": 3,
+    "pressure": 0,
+    "belly": 81
+  },
+  "motion": {
+    "n": 128,
+    "s1": 5,
+    "s3": 0,
+    "s10": 0,
+    "guard": 113,
+    "added": 3,
+    "lost": 17,
+    "pressure": 0,
+    "belly": 107
+  },
+  "all": {
+    "n": 128,
+    "s1": 6,
+    "s3": 0,
+    "s10": 0,
+    "guard": 117,
+    "added": 4,
+    "lost": 17,
+    "pressure": 0,
+    "belly": 87
+  },
+  "rates": {
+    "n": 128,
+    "s1": 15,
+    "s3": 0,
+    "s10": 0,
+    "guard": 108,
+    "added": 8,
+    "lost": 12,
+    "pressure": 0,
+    "belly": 86
+  },
+  "support": {
+    "n": 128,
+    "s1": 17,
+    "s3": 0,
+    "s10": 0,
+    "guard": 103,
+    "added": 12,
+    "lost": 14,
+    "pressure": 0,
+    "belly": 78
+  },
+  "angular": {
+    "n": 128,
+    "s1": 17,
+    "s3": 0,
+    "s10": 0,
+    "guard": 106,
+    "added": 3,
+    "lost": 5,
+    "pressure": 0,
+    "belly": 93
+  },
+  "position": {
+    "n": 128,
+    "s1": 14,
+    "s3": 0,
+    "s10": 0,
+    "guard": 108,
+    "added": 4,
+    "lost": 9,
+    "pressure": 0,
+    "belly": 95
+  },
+  "linear_vel": {
+    "n": 128,
+    "s1": 9,
+    "s3": 0,
+    "s10": 0,
+    "guard": 110,
+    "added": 4,
+    "lost": 14,
+    "pressure": 0,
+    "belly": 90
+  },
+  "joints_vel": {
+    "n": 128,
+    "s1": 17,
+    "s3": 0,
+    "s10": 0,
+    "guard": 100,
+    "added": 4,
+    "lost": 6,
+    "pressure": 0,
+    "belly": 81
+  }
+}

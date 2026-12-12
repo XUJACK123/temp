@@ -1,0 +1,215 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "horizon_ms": 30,
+  "height_mm": [
+    80,
+    160
+  ],
+  "coverage": [
+    {
+      "set": "targeted_contacts",
+      "seed": 503003,
+      "split": "fit",
+      "frames": 40,
+      "positive": 9
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503009,
+      "split": "fit",
+      "frames": 65,
+      "positive": 39
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503011,
+      "split": "fit",
+      "frames": 168,
+      "positive": 153
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503017,
+      "split": "fit",
+      "frames": 157,
+      "positive": 92
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503019,
+      "split": "fit",
+      "frames": 161,
+      "positive": 76
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503023,
+      "split": "holdout",
+      "frames": 187,
+      "positive": 147
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503029,
+      "split": "fit",
+      "frames": 88,
+      "positive": 80
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503033,
+      "split": "fit",
+      "frames": 179,
+      "positive": 86
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503041,
+      "split": "holdout",
+      "frames": 201,
+      "positive": 162
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503047,
+      "split": "fit",
+      "frames": 125,
+      "positive": 74
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503051,
+      "split": "fit",
+      "frames": 112,
+      "positive": 62
+    },
+    {
+      "set": "targeted_contacts",
+      "seed": 503057,
+      "split": "holdout",
+      "frames": 309,
+      "positive": 206
+    },
+    {
+      "set": "targeted_guards",
+      "seed": 503067,
+      "split": "fit",
+      "frames": 114,
+      "positive": 79
+    },
+    {
+      "set": "targeted_guards",
+      "seed": 503071,
+      "split": "fit",
+      "frames": 222,
+      "positive": 158
+    },
+    {
+      "set": "targeted_guards",
+      "seed": 503077,
+      "split": "fit",
+      "frames": 285,
+      "positive": 227
+    },
+    {
+      "set": "targeted_guards",
+      "seed": 503083,
+      "split": "holdout",
+      "frames": 186,
+      "positive": 139
+    },
+    {
+      "set": "targeted_guards",
+      "seed": 503087,
+      "split": "fit",
+      "frames": 358,
+      "positive": 334
+    },
+    {
+      "set": "targeted_guards",
+      "seed": 503093,
+      "split": "holdout",
+      "frames": 44,
+      "positive": 27
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503113,
+      "split": "fit",
+      "frames": 0,
+      "positive": 0
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503119,
+      "split": "fit",
+      "frames": 9,
+      "positive": 7
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503123,
+      "split": "fit",
+      "frames": 4,
+      "positive": 4
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503129,
+      "split": "fit",
+      "frames": 63,
+      "positive": 62
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503137,
+      "split": "holdout",
+      "frames": 79,
+      "positive": 74
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503143,
+      "split": "fit",
+      "frames": 94,
+      "positive": 66
+    },
+    {
+      "set": "contact_motor_tick_probe",
+      "seed": 503149,
+      "split": "holdout",
+      "frames": 17,
+      "positive": 17
+    }
+  ],
+  "models": {
+    "elapsed_clock": {
+      "average_precision": 0.8607855439186096,
+      "balanced_accuracy": 0.6343176364898682,
+      "recall": 0.7746114134788513,
+      "false_positive_rate": 0.5059760808944702
+    },
+    "current_frame": {
+      "average_precision": 0.9228833913803101,
+      "balanced_accuracy": 0.7190925478935242,
+      "recall": 0.8445596098899841,
+      "false_positive_rate": 0.4063745141029358
+    },
+    "five_frames": {
+      "average_precision": 0.9307342767715454,
+      "balanced_accuracy": 0.6826579570770264,
+      "recall": 0.9430052042007446,
+      "false_positive_rate": 0.5776892304420471
+    }
+  },
+  "split_totals": {
+    "fit": {
+      "frames": 2244,
+      "positive": 1608
+    },
+    "holdout": {
+      "frames": 1023,
+      "positive": 772
+    }
+  }
+}

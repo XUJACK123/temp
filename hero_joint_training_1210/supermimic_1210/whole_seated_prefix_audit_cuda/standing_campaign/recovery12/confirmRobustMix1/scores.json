@@ -1,0 +1,102 @@
+{
+  "mixed": {
+    "n": 540,
+    "s1": 86,
+    "s3": 86,
+    "s5": 86,
+    "s10": 86,
+    "rate5": 0.15925925925925927,
+    "ci95": [
+      0.1308180308899278,
+      0.19251435118602964
+    ],
+    "guard": 409,
+    "pressure": 0,
+    "folded": 0,
+    "loaded": 540,
+    "high": 358,
+    "failures": {
+      "loaded_ascent": 182,
+      "high_to_stand": 271,
+      "standing_hold": 1
+    },
+    "median_entry_ms": 2460.0,
+    "max_drift_m": 0.20734333992004395,
+    "median_final_height_mm": 150.68399810791016,
+    "by_seat": [
+      {
+        "n": 180,
+        "s1": 27,
+        "s3": 27,
+        "s5": 27,
+        "s10": 27,
+        "rate5": 0.15,
+        "ci95": [
+          0.10518152965026448,
+          0.20944584522027623
+        ],
+        "guard": 133,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 180,
+        "high": 120,
+        "failures": {
+          "loaded_ascent": 60,
+          "high_to_stand": 92,
+          "standing_hold": 1
+        },
+        "median_entry_ms": 2450.0,
+        "max_drift_m": 0.16529598832130432,
+        "median_final_height_mm": 150.66751098632812
+      },
+      {
+        "n": 180,
+        "s1": 30,
+        "s3": 30,
+        "s5": 30,
+        "s10": 30,
+        "rate5": 0.16666666666666666,
+        "ci95": [
+          0.11931105652108459,
+          0.22795311002228752
+        ],
+        "guard": 135,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 180,
+        "high": 122,
+        "failures": {
+          "loaded_ascent": 58,
+          "high_to_stand": 92
+        },
+        "median_entry_ms": 2460.0,
+        "max_drift_m": 0.201088085770607,
+        "median_final_height_mm": 150.68756866455078
+      },
+      {
+        "n": 180,
+        "s1": 29,
+        "s3": 29,
+        "s5": 29,
+        "s10": 29,
+        "rate5": 0.16111111111111112,
+        "ci95": [
+          0.11457950211011259,
+          0.2218057338756491
+        ],
+        "guard": 141,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 180,
+        "high": 116,
+        "failures": {
+          "high_to_stand": 87,
+          "loaded_ascent": 64
+        },
+        "median_entry_ms": 2470.0,
+        "max_drift_m": 0.20734333992004395,
+        "median_final_height_mm": 150.70899963378906
+      }
+    ]
+  }
+}

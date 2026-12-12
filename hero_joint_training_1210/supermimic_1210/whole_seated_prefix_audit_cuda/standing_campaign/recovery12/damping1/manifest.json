@@ -1,0 +1,43 @@
+{
+  "poses": 128,
+  "arms": {
+    "base": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "repeat": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "ms1": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "ms05": [
+      999,
+      0,
+      0,
+      0
+    ]
+  },
+  "seed": 580115,
+  "cut": -1,
+  "horizon": 400,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "base": "2bc38d7a16447ad393fe1060af27a1fac5a01ae58f5f32bdd8bc81ed18f75d7e",
+  "settings": [
+    [
+      85.0,
+      98.0,
+      1.5499999523162842
+    ]
+  ],
+  "screen": true,
+  "script": "97b52d1aaf8399118bd005cdbf9baefd1836f3676507e63cf69ea0a6ce5281e1"
+}

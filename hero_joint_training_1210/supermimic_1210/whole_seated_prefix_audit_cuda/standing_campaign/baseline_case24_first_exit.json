@@ -1,0 +1,506 @@
+[
+  {
+    "reset": 1,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2780,
+    "pitch_rate": 0.2556404173374176,
+    "roll_rate": 0.058692362159490585,
+    "travel_m": 0.05101386457681656,
+    "times_reentered": 2,
+    "approach": [
+      {
+        "ms": 2680,
+        "right_bw": 0.4828006625175476,
+        "left_bw": 0.46610355377197266,
+        "roll_rad": 0.04465474188327789,
+        "pitch_rad": -0.025468535721302032
+      },
+      {
+        "ms": 2730,
+        "right_bw": 0.4558241665363312,
+        "left_bw": 0.4622771739959717,
+        "roll_rad": 0.04413638263940811,
+        "pitch_rad": -0.013685589656233788
+      },
+      {
+        "ms": 2780,
+        "right_bw": 0.24039851129055023,
+        "left_bw": 0.2854248583316803,
+        "roll_rad": 0.04533986374735832,
+        "pitch_rad": -0.00116166309453547
+      }
+    ],
+    "wheel_support_returns_ms": 20,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 0.4429015517234802,
+      "peak_abs_roll_rate": 0.17318592965602875,
+      "peak_wheel_gap_mm": 0.39545074105262756,
+      "min_sum_wheel_bw": 0.5083352327346802
+    }
+  },
+  {
+    "reset": 2,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2680,
+    "pitch_rate": 0.4058748483657837,
+    "roll_rate": -0.0388924777507782,
+    "travel_m": 0.044403716921806335,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 2580,
+        "right_bw": 0.5356240272521973,
+        "left_bw": 0.51054447889328,
+        "roll_rad": 0.047752030193805695,
+        "pitch_rad": -0.046632155776023865
+      },
+      {
+        "ms": 2630,
+        "right_bw": 0.48480477929115295,
+        "left_bw": 0.4284631907939911,
+        "roll_rad": 0.046994514763355255,
+        "pitch_rad": -0.03571506589651108
+      },
+      {
+        "ms": 2680,
+        "right_bw": 0.1580413430929184,
+        "left_bw": 0.19843314588069916,
+        "roll_rad": 0.044640932232141495,
+        "pitch_rad": -0.015279741026461124
+      }
+    ],
+    "wheel_support_returns_ms": 70,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 1.9393450021743774,
+      "peak_abs_roll_rate": 0.7498537302017212,
+      "peak_wheel_gap_mm": 15.264812469482422,
+      "min_sum_wheel_bw": 0.06380432844161987
+    }
+  },
+  {
+    "reset": 3,
+    "exit_causes": [
+      "pitch_rate",
+      "upright"
+    ],
+    "exit_ms": 3280,
+    "pitch_rate": 0.5257367491722107,
+    "roll_rate": -0.2137574702501297,
+    "travel_m": 0.07679324597120285,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 3180,
+        "right_bw": 0.48930051922798157,
+        "left_bw": 0.46179434657096863,
+        "roll_rad": 0.041390012949705124,
+        "pitch_rad": 0.05005635693669319
+      },
+      {
+        "ms": 3230,
+        "right_bw": 0.4940120577812195,
+        "left_bw": 0.40511178970336914,
+        "roll_rad": 0.03690356761217117,
+        "pitch_rad": 0.049657199531793594
+      },
+      {
+        "ms": 3280,
+        "right_bw": 0.46882277727127075,
+        "left_bw": 0.4346937835216522,
+        "roll_rad": 0.027984457090497017,
+        "pitch_rad": 0.06418988853693008
+      }
+    ],
+    "wheel_support_returns_ms": 0,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 2.5410044193267822,
+      "peak_abs_roll_rate": 1.3664531707763672,
+      "peak_wheel_gap_mm": 19.705310821533203,
+      "min_sum_wheel_bw": 0.0
+    }
+  },
+  {
+    "reset": 4,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2680,
+    "pitch_rate": 0.3904135525226593,
+    "roll_rate": -0.043311506509780884,
+    "travel_m": 0.044059064239263535,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 2580,
+        "right_bw": 0.5331831574440002,
+        "left_bw": 0.5069870352745056,
+        "roll_rad": 0.04762851074337959,
+        "pitch_rad": -0.0462159588932991
+      },
+      {
+        "ms": 2630,
+        "right_bw": 0.4865743815898895,
+        "left_bw": 0.4328154921531677,
+        "roll_rad": 0.046938344836235046,
+        "pitch_rad": -0.03584402799606323
+      },
+      {
+        "ms": 2680,
+        "right_bw": 0.24348440766334534,
+        "left_bw": 0.2523682117462158,
+        "roll_rad": 0.04479251801967621,
+        "pitch_rad": -0.01626148819923401
+      }
+    ],
+    "wheel_support_returns_ms": 70,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 2.2867372035980225,
+      "peak_abs_roll_rate": 0.7335807085037231,
+      "peak_wheel_gap_mm": 13.911675453186035,
+      "min_sum_wheel_bw": 0.0
+    }
+  },
+  {
+    "reset": 5,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2670,
+    "pitch_rate": 0.3979541063308716,
+    "roll_rate": -0.05462455376982689,
+    "travel_m": 0.044807806611061096,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 2570,
+        "right_bw": 0.5373849868774414,
+        "left_bw": 0.5185487866401672,
+        "roll_rad": 0.047867827117443085,
+        "pitch_rad": -0.0474989116191864
+      },
+      {
+        "ms": 2620,
+        "right_bw": 0.49496281147003174,
+        "left_bw": 0.4332803189754486,
+        "roll_rad": 0.047358691692352295,
+        "pitch_rad": -0.03881458193063736
+      },
+      {
+        "ms": 2670,
+        "right_bw": 0.25185227394104004,
+        "left_bw": 0.23511160910129547,
+        "roll_rad": 0.04503628984093666,
+        "pitch_rad": -0.018527837470173836
+      }
+    ],
+    "wheel_support_returns_ms": 70,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 2.1243016719818115,
+      "peak_abs_roll_rate": 0.7450994849205017,
+      "peak_wheel_gap_mm": 15.517797470092773,
+      "min_sum_wheel_bw": 0.0
+    }
+  },
+  {
+    "reset": 6,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2670,
+    "pitch_rate": 0.39825552701950073,
+    "roll_rate": -0.053314775228500366,
+    "travel_m": 0.04484860599040985,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 2570,
+        "right_bw": 0.5380529761314392,
+        "left_bw": 0.5190767049789429,
+        "roll_rad": 0.047905776649713516,
+        "pitch_rad": -0.04769958183169365
+      },
+      {
+        "ms": 2620,
+        "right_bw": 0.49365776777267456,
+        "left_bw": 0.4313488006591797,
+        "roll_rad": 0.04735748469829559,
+        "pitch_rad": -0.038710832595825195
+      },
+      {
+        "ms": 2670,
+        "right_bw": 0.2218693047761917,
+        "left_bw": 0.21530459821224213,
+        "roll_rad": 0.044968582689762115,
+        "pitch_rad": -0.018244529142975807
+      }
+    ],
+    "wheel_support_returns_ms": 70,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 2.071896553039551,
+      "peak_abs_roll_rate": 0.7186872959136963,
+      "peak_wheel_gap_mm": 16.00444984436035,
+      "min_sum_wheel_bw": 0.0
+    }
+  },
+  {
+    "reset": 7,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2400,
+    "pitch_rate": 0.08809083700180054,
+    "roll_rate": -0.09111839532852173,
+    "travel_m": 0.0250883549451828,
+    "times_reentered": 2,
+    "approach": [
+      {
+        "ms": 2300,
+        "right_bw": 0.6009448170661926,
+        "left_bw": 0.5254796743392944,
+        "roll_rad": 0.05825614556670189,
+        "pitch_rad": -0.02403670735657215
+      },
+      {
+        "ms": 2350,
+        "right_bw": 0.5841642618179321,
+        "left_bw": 0.4365499019622803,
+        "roll_rad": 0.05845718830823898,
+        "pitch_rad": -0.03438748046755791
+      },
+      {
+        "ms": 2400,
+        "right_bw": 0.22836202383041382,
+        "left_bw": 0.2312728762626648,
+        "roll_rad": 0.05344128981232643,
+        "pitch_rad": -0.03438442200422287
+      }
+    ],
+    "wheel_support_returns_ms": 50,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 0.7432393431663513,
+      "peak_abs_roll_rate": 0.13756906986236572,
+      "peak_wheel_gap_mm": 0.4343166947364807,
+      "min_sum_wheel_bw": 0.40154165029525757
+    }
+  },
+  {
+    "reset": 8,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 3690,
+    "pitch_rate": 0.4228369891643524,
+    "roll_rate": 0.1999095231294632,
+    "travel_m": 0.07653108984231949,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 3590,
+        "right_bw": 0.4812884032726288,
+        "left_bw": 0.48638951778411865,
+        "roll_rad": 0.03176896646618843,
+        "pitch_rad": 0.033769577741622925
+      },
+      {
+        "ms": 3640,
+        "right_bw": 0.3878667950630188,
+        "left_bw": 0.4550516903400421,
+        "roll_rad": 0.03354180231690407,
+        "pitch_rad": 0.045009128749370575
+      },
+      {
+        "ms": 3690,
+        "right_bw": 0.20328165590763092,
+        "left_bw": 0.2877543866634369,
+        "roll_rad": 0.04041110351681709,
+        "pitch_rad": 0.06612827628850937
+      }
+    ],
+    "wheel_support_returns_ms": 40,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 1.2092756032943726,
+      "peak_abs_roll_rate": 0.4759778082370758,
+      "peak_wheel_gap_mm": 2.5048704147338867,
+      "min_sum_wheel_bw": 0.0
+    }
+  },
+  {
+    "reset": 9,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2790,
+    "pitch_rate": 0.2716137766838074,
+    "roll_rate": 0.07289274036884308,
+    "travel_m": 0.05159815773367882,
+    "times_reentered": 2,
+    "approach": [
+      {
+        "ms": 2690,
+        "right_bw": 0.47912439703941345,
+        "left_bw": 0.46964120864868164,
+        "roll_rad": 0.044358350336551666,
+        "pitch_rad": -0.02321116253733635
+      },
+      {
+        "ms": 2740,
+        "right_bw": 0.43813779950141907,
+        "left_bw": 0.4432245194911957,
+        "roll_rad": 0.04406017065048218,
+        "pitch_rad": -0.011496007442474365
+      },
+      {
+        "ms": 2790,
+        "right_bw": 0.22868776321411133,
+        "left_bw": 0.2832236588001251,
+        "roll_rad": 0.04563666507601738,
+        "pitch_rad": 0.0012282311217859387
+      }
+    ],
+    "wheel_support_returns_ms": 20,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 0.44684579968452454,
+      "peak_abs_roll_rate": 0.17544230818748474,
+      "peak_wheel_gap_mm": 0.3902725875377655,
+      "min_sum_wheel_bw": 0.5119113922119141
+    }
+  },
+  {
+    "reset": 10,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2780,
+    "pitch_rate": 0.25872692465782166,
+    "roll_rate": 0.06616830080747604,
+    "travel_m": 0.051018860191106796,
+    "times_reentered": 2,
+    "approach": [
+      {
+        "ms": 2680,
+        "right_bw": 0.48178160190582275,
+        "left_bw": 0.4656725227832794,
+        "roll_rad": 0.04471376910805702,
+        "pitch_rad": -0.02544340491294861
+      },
+      {
+        "ms": 2730,
+        "right_bw": 0.44759032130241394,
+        "left_bw": 0.45385974645614624,
+        "roll_rad": 0.04420645907521248,
+        "pitch_rad": -0.013508790172636509
+      },
+      {
+        "ms": 2780,
+        "right_bw": 0.22878198325634003,
+        "left_bw": 0.28075721859931946,
+        "roll_rad": 0.045558489859104156,
+        "pitch_rad": -0.0008330595446750522
+      }
+    ],
+    "wheel_support_returns_ms": 20,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 0.4492984414100647,
+      "peak_abs_roll_rate": 0.1754177361726761,
+      "peak_wheel_gap_mm": 0.39960071444511414,
+      "min_sum_wheel_bw": 0.5095391869544983
+    }
+  },
+  {
+    "reset": 11,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2670,
+    "pitch_rate": 0.39811018109321594,
+    "roll_rate": -0.05463283881545067,
+    "travel_m": 0.044812560081481934,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 2570,
+        "right_bw": 0.5374205112457275,
+        "left_bw": 0.5186243057250977,
+        "roll_rad": 0.0478653721511364,
+        "pitch_rad": -0.04748918116092682
+      },
+      {
+        "ms": 2620,
+        "right_bw": 0.49494031071662903,
+        "left_bw": 0.43324702978134155,
+        "roll_rad": 0.04735440015792847,
+        "pitch_rad": -0.0388030968606472
+      },
+      {
+        "ms": 2670,
+        "right_bw": 0.2508082389831543,
+        "left_bw": 0.2343551218509674,
+        "roll_rad": 0.04502858221530914,
+        "pitch_rad": -0.01850561611354351
+      }
+    ],
+    "wheel_support_returns_ms": 70,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 2.115389823913574,
+      "peak_abs_roll_rate": 0.7431147694587708,
+      "peak_wheel_gap_mm": 15.538919448852539,
+      "min_sum_wheel_bw": 0.0
+    }
+  },
+  {
+    "reset": 12,
+    "exit_causes": [
+      "load",
+      "upright"
+    ],
+    "exit_ms": 2680,
+    "pitch_rate": 0.3900946378707886,
+    "roll_rate": -0.0434010773897171,
+    "travel_m": 0.04405378922820091,
+    "times_reentered": 0,
+    "approach": [
+      {
+        "ms": 2580,
+        "right_bw": 0.5330699682235718,
+        "left_bw": 0.5073158740997314,
+        "roll_rad": 0.047621145844459534,
+        "pitch_rad": -0.04618611931800842
+      },
+      {
+        "ms": 2630,
+        "right_bw": 0.4866786599159241,
+        "left_bw": 0.43295472860336304,
+        "roll_rad": 0.04693318530917168,
+        "pitch_rad": -0.03583633527159691
+      },
+      {
+        "ms": 2680,
+        "right_bw": 0.245788112282753,
+        "left_bw": 0.2538844347000122,
+        "roll_rad": 0.04479290544986725,
+        "pitch_rad": -0.016277048736810684
+      }
+    ],
+    "wheel_support_returns_ms": 70,
+    "following_200ms": {
+      "peak_abs_pitch_rate": 2.333902597427368,
+      "peak_abs_roll_rate": 0.7323319315910339,
+      "peak_wheel_gap_mm": 13.842992782592773,
+      "min_sum_wheel_bw": 0.0
+    }
+  }
+]

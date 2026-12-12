@@ -1,0 +1,439 @@
+{
+  "0": {
+    "valid_frames": 1151,
+    "air_or_low_load_frames": 358,
+    "false_support_frames": 84,
+    "false_unload_frames": 53,
+    "height_mae_mm": 6.889102458953857,
+    "pitch_rate_mae": 0.16811290383338928,
+    "unload_events": [
+      {
+        "lane": 3,
+        "unload_ms": 1170,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -1.4104042053222656,
+        "wheel_load_bw": [
+          0.0,
+          0.21084553003311157
+        ]
+      },
+      {
+        "lane": 12,
+        "unload_ms": 1130,
+        "still_estimated_loaded": true,
+        "lag_ms": 30,
+        "pitch_rate": 2.3723244667053223,
+        "wheel_load_bw": [
+          0.7263838052749634,
+          0.0
+        ]
+      },
+      {
+        "lane": 15,
+        "unload_ms": 1500,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 0.3944479823112488,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 25,
+        "unload_ms": 1060,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 2.835035562515259,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 38,
+        "unload_ms": 1050,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 1.2560482025146484,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 50,
+        "unload_ms": 940,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -5.154831886291504,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 63,
+        "unload_ms": 1290,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 0.6607645153999329,
+        "wheel_load_bw": [
+          0.0,
+          0.4969746768474579
+        ]
+      },
+      {
+        "lane": 72,
+        "unload_ms": 1110,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 3.229698896408081,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 86,
+        "unload_ms": 1050,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -1.625159502029419,
+        "wheel_load_bw": [
+          0.5160785913467407,
+          0.0
+        ]
+      },
+      {
+        "lane": 98,
+        "unload_ms": 940,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -5.593452453613281,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 99,
+        "unload_ms": 1090,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 3.091738700866699,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 108,
+        "unload_ms": 1480,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -0.5445218682289124,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 120,
+        "unload_ms": 1150,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -1.9679218530654907,
+        "wheel_load_bw": [
+          0.0,
+          0.2165098637342453
+        ]
+      },
+      {
+        "lane": 121,
+        "unload_ms": 1500,
+        "still_estimated_loaded": true,
+        "lag_ms": 140,
+        "pitch_rate": -2.4162440299987793,
+        "wheel_load_bw": [
+          0.42194318771362305,
+          0.0
+        ]
+      },
+      {
+        "lane": 134,
+        "unload_ms": 1100,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -1.748634934425354,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "1": {
+    "valid_frames": 1114,
+    "air_or_low_load_frames": 341,
+    "false_support_frames": 108,
+    "false_unload_frames": 62,
+    "height_mae_mm": 6.155776500701904,
+    "pitch_rate_mae": 0.19489529728889465,
+    "unload_events": [
+      {
+        "lane": 6,
+        "unload_ms": 1120,
+        "still_estimated_loaded": true,
+        "lag_ms": 30,
+        "pitch_rate": 2.189605474472046,
+        "wheel_load_bw": [
+          0.48319509625434875,
+          0.0
+        ]
+      },
+      {
+        "lane": 18,
+        "unload_ms": 1160,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 10.068832397460938,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 19,
+        "unload_ms": 1200,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 5.366272926330566,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 31,
+        "unload_ms": 950,
+        "still_estimated_loaded": true,
+        "lag_ms": 10,
+        "pitch_rate": -4.400583744049072,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 40,
+        "unload_ms": 1150,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 4.455096244812012,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 88,
+        "unload_ms": 1230,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 5.575911521911621,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 89,
+        "unload_ms": 1480,
+        "still_estimated_loaded": true,
+        "lag_ms": 130,
+        "pitch_rate": -0.1112980991601944,
+        "wheel_load_bw": [
+          0.8003281950950623,
+          0.0
+        ]
+      },
+      {
+        "lane": 101,
+        "unload_ms": 940,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -5.092385292053223,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 124,
+        "unload_ms": 1150,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -0.07926656305789948,
+        "wheel_load_bw": [
+          0.0,
+          0.646340548992157
+        ]
+      },
+      {
+        "lane": 127,
+        "unload_ms": 1160,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 6.970494747161865,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 136,
+        "unload_ms": 1150,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 1.3288968801498413,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  },
+  "2": {
+    "valid_frames": 1251,
+    "air_or_low_load_frames": 355,
+    "false_support_frames": 143,
+    "false_unload_frames": 66,
+    "height_mae_mm": 7.082357406616211,
+    "pitch_rate_mae": 0.16982047259807587,
+    "unload_events": [
+      {
+        "lane": 8,
+        "unload_ms": 1240,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -2.3561365604400635,
+        "wheel_load_bw": [
+          0.0,
+          0.15505588054656982
+        ]
+      },
+      {
+        "lane": 22,
+        "unload_ms": 1120,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 3.21199893951416,
+        "wheel_load_bw": [
+          0.6111853718757629,
+          0.0
+        ]
+      },
+      {
+        "lane": 35,
+        "unload_ms": 1180,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 9.99828052520752,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 57,
+        "unload_ms": 1140,
+        "still_estimated_loaded": true,
+        "lag_ms": 120,
+        "pitch_rate": 1.4958680868148804,
+        "wheel_load_bw": [
+          0.33630916476249695,
+          0.0
+        ]
+      },
+      {
+        "lane": 69,
+        "unload_ms": 1190,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 5.869570255279541,
+        "wheel_load_bw": [
+          0.7194835543632507,
+          0.0
+        ]
+      },
+      {
+        "lane": 83,
+        "unload_ms": 1470,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -1.9251385927200317,
+        "wheel_load_bw": [
+          0.0,
+          0.563843846321106
+        ]
+      },
+      {
+        "lane": 92,
+        "unload_ms": 1180,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -1.7326421737670898,
+        "wheel_load_bw": [
+          0.0,
+          0.23219433426856995
+        ]
+      },
+      {
+        "lane": 95,
+        "unload_ms": 1150,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": -2.6766464710235596,
+        "wheel_load_bw": [
+          0.5623330473899841,
+          0.0
+        ]
+      },
+      {
+        "lane": 104,
+        "unload_ms": 1120,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 2.0691869258880615,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 140,
+        "unload_ms": 1240,
+        "still_estimated_loaded": false,
+        "lag_ms": 0,
+        "pitch_rate": 1.9339760541915894,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "lane": 143,
+        "unload_ms": 1200,
+        "still_estimated_loaded": true,
+        "lag_ms": 40,
+        "pitch_rate": 0.9482458829879761,
+        "wheel_load_bw": [
+          0.0,
+          0.0
+        ]
+      }
+    ]
+  }
+}

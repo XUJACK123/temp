@@ -1,0 +1,6615 @@
+{
+  "phase": "finished",
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "actor_sha256": "a7d4a5a34713b1fdb2dcf18340d0b7dfc5b503121fc7d3ca0ba6d9fa9500f480",
+  "reward_sha256": "32b3df86e22ca495d7c98434e6ef0c257af4ada8ce5ca0007f1c51f9e0f27baf",
+  "reward_audit_passed": true,
+  "horizon_ms": 80,
+  "target_agreement": 0.85,
+  "fit_seeds": [
+    503003,
+    503009,
+    503011,
+    503017,
+    503019,
+    503023,
+    503029,
+    503033,
+    503041,
+    503047,
+    503051,
+    503057,
+    503067,
+    503071,
+    503077,
+    503083
+  ],
+  "dev_seeds": [
+    503087,
+    503093
+  ],
+  "validation": [
+    {
+      "seed": 503151,
+      "comparisons": 1011,
+      "accuracy": 0.7151335311572701,
+      "usable_cases": 13,
+      "cases": [
+        {
+          "case": 9,
+          "seat": 1,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 15,
+          "seat": 1,
+          "pairs": 72,
+          "correct": 24
+        },
+        {
+          "case": 9,
+          "seat": 1,
+          "pairs": 60,
+          "correct": 34
+        },
+        {
+          "case": 15,
+          "seat": 1,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 1,
+          "seat": 2,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 1,
+          "seat": 2,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 1,
+          "seat": 2,
+          "pairs": 95,
+          "correct": 73
+        },
+        {
+          "case": 5,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 20,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 23,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 5,
+          "seat": 3,
+          "pairs": 30,
+          "correct": 18
+        },
+        {
+          "case": 20,
+          "seat": 3,
+          "pairs": 78,
+          "correct": 75
+        },
+        {
+          "case": 23,
+          "seat": 3,
+          "pairs": 72,
+          "correct": 52
+        },
+        {
+          "case": 5,
+          "seat": 3,
+          "pairs": 104,
+          "correct": 80
+        },
+        {
+          "case": 20,
+          "seat": 3,
+          "pairs": 121,
+          "correct": 87
+        },
+        {
+          "case": 23,
+          "seat": 3,
+          "pairs": 119,
+          "correct": 109
+        },
+        {
+          "case": 20,
+          "seat": 3,
+          "pairs": 78,
+          "correct": 75
+        },
+        {
+          "case": 23,
+          "seat": 3,
+          "pairs": 100,
+          "correct": 50
+        },
+        {
+          "case": 20,
+          "seat": 3,
+          "pairs": 16,
+          "correct": 11
+        },
+        {
+          "case": 23,
+          "seat": 3,
+          "pairs": 66,
+          "correct": 35
+        }
+      ],
+      "wheel_load_mae": 0.15121984481811523,
+      "wheel_gap_mae_mm": 2.682950019836426,
+      "wheel_off": {
+        "events": 187,
+        "recall": 0.9732620320855615,
+        "precision": 0.896551724137931
+      },
+      "unload": {
+        "events": 284,
+        "recall": 0.9190140845070423,
+        "precision": 0.8877551020408163
+      },
+      "by_phase": {
+        "before_loss": {
+          "comparisons": 499,
+          "accuracy": 0.7675350701402806,
+          "usable_cases": 5,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 34
+            },
+            {
+              "case": 15,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 95,
+              "correct": 73
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 104,
+              "correct": 80
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 121,
+              "correct": 87
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 119,
+              "correct": 109
+            }
+          ],
+          "wheel_load_mae": 0.15715274214744568,
+          "wheel_gap_mae_mm": 1.364425778388977,
+          "wheel_off": {
+            "events": 10,
+            "recall": 0.9,
+            "precision": 0.391304347826087
+          },
+          "unload": {
+            "events": 69,
+            "recall": 0.7391304347826086,
+            "precision": 0.8095238095238095
+          }
+        },
+        "loss_and_air": {
+          "comparisons": 252,
+          "accuracy": 0.6706349206349206,
+          "usable_cases": 4,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 15,
+              "seat": 1,
+              "pairs": 72,
+              "correct": 24
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 18
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 78,
+              "correct": 75
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 72,
+              "correct": 52
+            }
+          ],
+          "wheel_load_mae": 0.1647535264492035,
+          "wheel_gap_mae_mm": 3.8875198364257812,
+          "wheel_off": {
+            "events": 123,
+            "recall": 0.975609756097561,
+            "precision": 0.9448818897637795
+          },
+          "unload": {
+            "events": 147,
+            "recall": 0.9659863945578231,
+            "precision": 0.8711656441717791
+          }
+        },
+        "recapture": {
+          "comparisons": 260,
+          "accuracy": 0.6576923076923077,
+          "usable_cases": 4,
+          "cases": [
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 78,
+              "correct": 75
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 100,
+              "correct": 50
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 11
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 35
+            }
+          ],
+          "wheel_load_mae": 0.10848627984523773,
+          "wheel_gap_mae_mm": 1.6493138074874878,
+          "wheel_off": {
+            "events": 54,
+            "recall": 0.9814814814814815,
+            "precision": 1.0
+          },
+          "unload": {
+            "events": 68,
+            "recall": 1.0,
+            "precision": 1.0
+          }
+        }
+      }
+    },
+    {
+      "seed": 503157,
+      "comparisons": 826,
+      "accuracy": 0.6912832929782082,
+      "usable_cases": 18,
+      "cases": [
+        {
+          "case": 3,
+          "seat": 1,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 21,
+          "seat": 1,
+          "pairs": 30,
+          "correct": 26
+        },
+        {
+          "case": 3,
+          "seat": 1,
+          "pairs": 4,
+          "correct": 0
+        },
+        {
+          "case": 21,
+          "seat": 1,
+          "pairs": 16,
+          "correct": 16
+        },
+        {
+          "case": 19,
+          "seat": 2,
+          "pairs": 52,
+          "correct": 23
+        },
+        {
+          "case": 25,
+          "seat": 2,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 7,
+          "seat": 2,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 19,
+          "seat": 2,
+          "pairs": 82,
+          "correct": 0
+        },
+        {
+          "case": 25,
+          "seat": 2,
+          "pairs": 16,
+          "correct": 2
+        },
+        {
+          "case": 1,
+          "seat": 2,
+          "pairs": 5,
+          "correct": 5
+        },
+        {
+          "case": 7,
+          "seat": 2,
+          "pairs": 58,
+          "correct": 17
+        },
+        {
+          "case": 19,
+          "seat": 2,
+          "pairs": 52,
+          "correct": 25
+        },
+        {
+          "case": 25,
+          "seat": 2,
+          "pairs": 53,
+          "correct": 49
+        },
+        {
+          "case": 1,
+          "seat": 2,
+          "pairs": 84,
+          "correct": 76
+        },
+        {
+          "case": 1,
+          "seat": 2,
+          "pairs": 56,
+          "correct": 56
+        },
+        {
+          "case": 2,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 8,
+          "seat": 3,
+          "pairs": 42,
+          "correct": 42
+        },
+        {
+          "case": 2,
+          "seat": 3,
+          "pairs": 42,
+          "correct": 42
+        },
+        {
+          "case": 8,
+          "seat": 3,
+          "pairs": 66,
+          "correct": 33
+        },
+        {
+          "case": 35,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 2,
+          "seat": 3,
+          "pairs": 58,
+          "correct": 53
+        },
+        {
+          "case": 8,
+          "seat": 3,
+          "pairs": 42,
+          "correct": 38
+        },
+        {
+          "case": 35,
+          "seat": 3,
+          "pairs": 68,
+          "correct": 68
+        }
+      ],
+      "wheel_load_mae": 0.25014135241508484,
+      "wheel_gap_mae_mm": 7.1216840744018555,
+      "wheel_off": {
+        "events": 224,
+        "recall": 0.9419642857142857,
+        "precision": 0.8274509803921568
+      },
+      "unload": {
+        "events": 344,
+        "recall": 0.9622093023255814,
+        "precision": 0.9457142857142857
+      },
+      "by_phase": {
+        "before_loss": {
+          "comparisons": 356,
+          "accuracy": 0.7612359550561798,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 4,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 5,
+              "correct": 5
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 58,
+              "correct": 17
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 52,
+              "correct": 25
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 53,
+              "correct": 49
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 58,
+              "correct": 53
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 38
+            },
+            {
+              "case": 35,
+              "seat": 3,
+              "pairs": 68,
+              "correct": 68
+            }
+          ],
+          "wheel_load_mae": 0.28752070665359497,
+          "wheel_gap_mae_mm": 1.741276502609253,
+          "wheel_off": {
+            "events": 49,
+            "recall": 0.7755102040816326,
+            "precision": 0.6785714285714286
+          },
+          "unload": {
+            "events": 111,
+            "recall": 0.9279279279279279,
+            "precision": 0.8803418803418803
+          }
+        },
+        "loss_and_air": {
+          "comparisons": 330,
+          "accuracy": 0.509090909090909,
+          "usable_cases": 7,
+          "cases": [
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 30,
+              "correct": 26
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 52,
+              "correct": 23
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 82,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 2
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 33
+            },
+            {
+              "case": 35,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.24724391102790833,
+          "wheel_gap_mae_mm": 12.174333572387695,
+          "wheel_off": {
+            "events": 153,
+            "recall": 0.9934640522875817,
+            "precision": 0.8539325842696629
+          },
+          "unload": {
+            "events": 199,
+            "recall": 0.9748743718592965,
+            "precision": 0.9748743718592965
+          }
+        },
+        "recapture": {
+          "comparisons": 140,
+          "accuracy": 0.9428571428571428,
+          "usable_cases": 2,
+          "cases": [
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 84,
+              "correct": 76
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 56
+            }
+          ],
+          "wheel_load_mae": 0.09931908547878265,
+          "wheel_gap_mae_mm": 1.0176255702972412,
+          "wheel_off": {
+            "events": 22,
+            "recall": 0.9545454545454546,
+            "precision": 1.0
+          },
+          "unload": {
+            "events": 34,
+            "recall": 1.0,
+            "precision": 1.0
+          }
+        }
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 150,
+      "loss": 3.5872786045074463,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8201892744479495,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 11
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 74
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 51
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 100
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 57
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 74
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 55
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 78
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 98
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 103
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 78
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 101
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 84
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 53
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 68
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 95
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 91
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 44
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 94
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 34
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 68
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 85
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 50
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 31
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.15011870861053467,
+          "wheel_gap_mae_mm": 3.8004631996154785,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.9045226130653267,
+            "precision": 0.916030534351145
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8759124087591241,
+            "precision": 0.9538950715421304
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7245409015025042,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 28
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 34
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 104
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 24
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 35
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 54
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 50
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 26
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 65
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 62
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 49
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 17
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.15465909242630005,
+          "wheel_gap_mae_mm": 4.365638732910156,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9549295774647887,
+            "precision": 0.9416666666666667
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9694501018329938,
+            "precision": 0.9206963249516441
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 300,
+      "loss": 3.612227201461792,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8093735917079765,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 11
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 74
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 27
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 96
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 61
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 69
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 55
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 77
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 95
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 103
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 79
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 102
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 83
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 53
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 13
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 90
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 103
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 42
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 93
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 34
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 81
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 38
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14904320240020752,
+          "wheel_gap_mae_mm": 4.004942893981934,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.9020100502512562,
+            "precision": 0.9111675126903553
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8744525547445255,
+            "precision": 0.9584
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7186978297161937,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 28
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 32
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 101
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 24
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 35
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 50
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 48
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 19
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 75
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 22
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 63
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 15
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.15415284037590027,
+          "wheel_gap_mae_mm": 4.551511287689209,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9492957746478873,
+            "precision": 0.9519774011299436
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9613034623217923,
+            "precision": 0.923679060665362
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 450,
+      "loss": 3.206512451171875,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8215412347904462,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 12
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 71
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 28
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 76
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 97
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 59
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 65
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 61
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 75
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 98
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 78
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 101
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 83
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 53
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 94
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 103
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 95
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 34
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 86
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 55
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14507520198822021,
+          "wheel_gap_mae_mm": 3.65344500541687,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.907035175879397,
+            "precision": 0.9116161616161617
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8583941605839416,
+            "precision": 0.9816360601001669
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7203672787979967,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 28
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 34
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 65
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 99
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 40
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 34
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 48
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 49
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 21
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 57
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 24
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 55
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 24
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.15364070236682892,
+          "wheel_gap_mae_mm": 4.362407684326172,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9436619718309859,
+            "precision": 0.9517045454545454
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.945010183299389,
+            "precision": 0.9373737373737374
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 600,
+      "loss": 3.339359760284424,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8319062640829202,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 11
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 68
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 48
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 97
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 64
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 62
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 55
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 77
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 98
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 78
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 103
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 83
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 55
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 15
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 94
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 99
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 99
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 33
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 83
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 50
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14783579111099243,
+          "wheel_gap_mae_mm": 3.811833620071411,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.8994974874371859,
+            "precision": 0.9156010230179028
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8598540145985402,
+            "precision": 0.9639934533551555
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7245409015025042,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 31
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 65
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 99
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 31
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 34
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 49
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 45
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 19
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 62
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 61
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 51
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 23
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.15030919015407562,
+          "wheel_gap_mae_mm": 4.311553001403809,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.952112676056338,
+            "precision": 0.9415041782729805
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9490835030549898,
+            "precision": 0.9264413518886679
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 750,
+      "loss": 3.467148542404175,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8337088778729157,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 15
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 11
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 74
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 39
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 98
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 72
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 67
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 56
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 77
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 97
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 79
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 101
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 82
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 52
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 95
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 99
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 88
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 34
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 85
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 51
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14605557918548584,
+          "wheel_gap_mae_mm": 3.896867275238037,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.9045226130653267,
+            "precision": 0.9302325581395349
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8802919708029197,
+            "precision": 0.9617224880382775
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7270450751252087,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 14
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 30
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 98
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 26
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 34
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 49
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 45
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 18
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 51
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 62
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 19
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 13
+            }
+          ],
+          "wheel_load_mae": 0.15191291272640228,
+          "wheel_gap_mae_mm": 4.3333282470703125,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9352112676056338,
+            "precision": 0.9458689458689459
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9531568228105907,
+            "precision": 0.9230769230769231
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 900,
+      "loss": 3.3762803077697754,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8350608382154123,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 12
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 46
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 98
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 65
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 68
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 54
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 77
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 98
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 79
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 100
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 84
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 56
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 94
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 104
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 96
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 36
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 86
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 47
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14684626460075378,
+          "wheel_gap_mae_mm": 3.7170212268829346,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.8969849246231156,
+            "precision": 0.9201030927835051
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8773722627737226,
+            "precision": 0.9616
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7237061769616027,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 32
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 100
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 33
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 36
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 50
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 42
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 19
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 54
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 22
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 63
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 25
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.1521328240633011,
+          "wheel_gap_mae_mm": 4.335634231567383,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9464788732394366,
+            "precision": 0.9438202247191011
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9613034623217923,
+            "precision": 0.9182879377431906
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 1050,
+      "loss": 3.068035840988159,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8237945020279405,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 11
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 68
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 48
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 97
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 68
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 62
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 55
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 77
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 96
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 78
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 101
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 78
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 52
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 12
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 91
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 100
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 92
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 33
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 84
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 47
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14539723098278046,
+          "wheel_gap_mae_mm": 3.9468231201171875,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.914572864321608,
+            "precision": 0.896551724137931
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8846715328467153,
+            "precision": 0.9619047619047619
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7487479131886478,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 28
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 35
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 101
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 33
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 34
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 53
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 45
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 17
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 62
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 63
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 16
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 40
+            }
+          ],
+          "wheel_load_mae": 0.14822234213352203,
+          "wheel_gap_mae_mm": 4.310446739196777,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9605633802816902,
+            "precision": 0.9142091152815014
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9653767820773931,
+            "precision": 0.9239766081871345
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 1200,
+      "loss": 3.2317070960998535,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8355114916629113,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 70
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 48
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 98
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 66
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 62
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 56
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 76
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 97
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 76
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 103
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 82
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 55
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 15
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 95
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 105
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 99
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 34
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 79
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 48
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14641901850700378,
+          "wheel_gap_mae_mm": 3.8908133506774902,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.8869346733668342,
+            "precision": 0.9192708333333334
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8700729927007299,
+            "precision": 0.9691056910569106
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7303839732888147,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 32
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 65
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 100
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 28
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 36
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 49
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 45
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 18
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 44
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 63
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 8
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 39
+            }
+          ],
+          "wheel_load_mae": 0.1495673656463623,
+          "wheel_gap_mae_mm": 4.26796293258667,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9436619718309859,
+            "precision": 0.9571428571428572
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9470468431771895,
+            "precision": 0.9262948207171314
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 1350,
+      "loss": 3.586751699447632,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8377647589004056,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 10
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 71
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 46
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 98
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 72
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 66
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 54
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 78
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 97
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 79
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 102
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 76
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 59
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 74
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 96
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 102
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 88
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 34
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 74
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 84
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 48
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 31
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14765579998493195,
+          "wheel_gap_mae_mm": 3.9795258045196533,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.8768844221105527,
+            "precision": 0.916010498687664
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8700729927007299,
+            "precision": 0.962843295638126
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7212020033388982,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 28
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 34
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 105
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 30
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 30
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 36
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 52
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 51
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 18
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 73
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 22
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 61
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 49
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 8
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 13
+            }
+          ],
+          "wheel_load_mae": 0.14970578253269196,
+          "wheel_gap_mae_mm": 4.421478271484375,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9633802816901409,
+            "precision": 0.9421487603305785
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9592668024439919,
+            "precision": 0.9271653543307087
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 1500,
+      "loss": 3.83895206451416,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8310049571879224,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 12
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 72
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 43
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 98
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 66
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 67
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 58
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 79
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 97
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 80
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 101
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 81
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 53
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 12
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 95
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 110
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 82
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 32
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 71
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 85
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 47
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14699845016002655,
+          "wheel_gap_mae_mm": 3.8578615188598633,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.864321608040201,
+            "precision": 0.945054945054945
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8423357664233576,
+            "precision": 0.9681208053691275
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7362270450751253,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 30
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 29
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 65
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 101
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 27
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 45
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 36
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 53
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 48
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 17
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 44
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 63
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 53
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 8
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 52
+            }
+          ],
+          "wheel_load_mae": 0.14881183207035065,
+          "wheel_gap_mae_mm": 4.413455009460449,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9323943661971831,
+            "precision": 0.9457142857142857
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9389002036659878,
+            "precision": 0.9331983805668016
+          }
+        }
+      ],
+      "average": true
+    },
+    {
+      "step": 1650,
+      "loss": 3.0680665969848633,
+      "dev": [
+        {
+          "comparisons": 2219,
+          "accuracy": 0.8201892744479495,
+          "usable_cases": 34,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 16
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 13
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 93,
+              "correct": 74
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 69,
+              "correct": 29
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 76,
+              "correct": 75
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 104,
+              "correct": 94
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 111,
+              "correct": 61
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 79,
+              "correct": 62
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 90,
+              "correct": 56
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 76
+            },
+            {
+              "case": 12,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 45
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 1,
+              "correct": 1
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 114,
+              "correct": 97
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 104,
+              "correct": 102
+            },
+            {
+              "case": 16,
+              "seat": 2,
+              "pairs": 14,
+              "correct": 14
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 85,
+              "correct": 81
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 3,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 105,
+              "correct": 101
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 90,
+              "correct": 83
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 52
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 16,
+              "correct": 12
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 2,
+              "correct": 2
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 107,
+              "correct": 95
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 111,
+              "correct": 104
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 6,
+              "correct": 6
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 73,
+              "correct": 43
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 113,
+              "correct": 86
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 33
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 74,
+              "correct": 73
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 86,
+              "correct": 86
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 66,
+              "correct": 47
+            },
+            {
+              "case": 11,
+              "seat": 3,
+              "pairs": 31,
+              "correct": 28
+            },
+            {
+              "case": 26,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.14601582288742065,
+          "wheel_gap_mae_mm": 3.981293201446533,
+          "wheel_off": {
+            "events": 398,
+            "recall": 0.9195979899497487,
+            "precision": 0.915
+          },
+          "unload": {
+            "events": 685,
+            "recall": 0.8773722627737226,
+            "precision": 0.9677938808373591
+          }
+        },
+        {
+          "comparisons": 1198,
+          "accuracy": 0.7245409015025042,
+          "usable_cases": 22,
+          "cases": [
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 42,
+              "correct": 42
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 6,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 60,
+              "correct": 31
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 65,
+              "correct": 64
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 98
+            },
+            {
+              "case": 33,
+              "seat": 1,
+              "pairs": 46,
+              "correct": 23
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 72,
+              "correct": 39
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 66,
+              "correct": 35
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 4,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 68,
+              "correct": 50
+            },
+            {
+              "case": 10,
+              "seat": 2,
+              "pairs": 60,
+              "correct": 45
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 18
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 93,
+              "correct": 52
+            },
+            {
+              "case": 31,
+              "seat": 2,
+              "pairs": 25,
+              "correct": 21
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 63,
+              "correct": 63
+            },
+            {
+              "case": 7,
+              "seat": 2,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 30
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 44,
+              "correct": 44
+            },
+            {
+              "case": 17,
+              "seat": 3,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 62,
+              "correct": 50
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 8
+            },
+            {
+              "case": 32,
+              "seat": 3,
+              "pairs": 52,
+              "correct": 39
+            }
+          ],
+          "wheel_load_mae": 0.14805375039577484,
+          "wheel_gap_mae_mm": 4.339552879333496,
+          "wheel_off": {
+            "events": 355,
+            "recall": 0.9577464788732394,
+            "precision": 0.9340659340659341
+          },
+          "unload": {
+            "events": 491,
+            "recall": 0.9613034623217923,
+            "precision": 0.923679060665362
+          }
+        }
+      ],
+      "average": true
+    }
+  ],
+  "passed": false,
+  "policy_training_allowed": false,
+  "data_path": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+  "data_paths": {
+    "503003": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503009": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503011": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503017": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503019": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503023": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503029": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503033": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503041": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503047": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503051": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503057": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_contacts",
+    "503067": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_guards",
+    "503071": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_guards",
+    "503077": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_guards",
+    "503083": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_guards",
+    "503087": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_guards",
+    "503093": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/targeted_guards",
+    "503151": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/motor_tick_blind",
+    "503157": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/motor_tick_blind"
+  },
+  "limits": {
+    "hip": [
+      [
+        2.0476880073547363,
+        -3.77451491355896
+      ],
+      [
+        3.779881715774536,
+        -2.0755741596221924
+      ]
+    ],
+    "knee": [
+      [
+        -3.9700000286102295,
+        -2.4877991676330566
+      ],
+      [
+        2.4877991676330566,
+        3.9700000286102295
+      ]
+    ],
+    "knee_rest": [
+      -3.2736334800720215,
+      3.2736334800720215
+    ],
+    "legacy": false,
+    "soft": false,
+    "board_speed": true
+  },
+  "counterfactual": false,
+  "fine_seeds": [
+    503113,
+    503119,
+    503123,
+    503129,
+    503137,
+    503143,
+    503149
+  ],
+  "architecture": "two_rate_contact"
+}

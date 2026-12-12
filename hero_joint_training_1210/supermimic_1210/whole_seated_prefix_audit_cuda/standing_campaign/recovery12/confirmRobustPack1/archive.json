@@ -1,0 +1,48 @@
+{
+  "base": "2bc38d7a16447ad393fe1060af27a1fac5a01ae58f5f32bdd8bc81ed18f75d7e",
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "first": "f50114465fff6c6b5f6c51089209dde7ff22e1106411ec6e445e5e0893955e0a",
+  "second": "e70de8fb81dbf461b18e2af406cf274552f69d0343ba3f0ff817a012377bba41",
+  "checkpoint_minute": 10,
+  "substep": "82d3b05459eb7ef63bd561404612a6f2d094daa468720b2319999250ce345419",
+  "damping_refresh_ms": 1.0,
+  "history_frames": 5,
+  "frame_dim": 32,
+  "action_period_ms": 10,
+  "training_stage": "simulation_only",
+  "pitch_source": "1a95a8850e383f3c6456e59b5e49315b50bb52f3f79dd59ef3055a1c19cf2699",
+  "shared": "5ad1934987d271799f1f5f5f0d533ff3adf0ec632c1d455e9d06d125e9edbc1a",
+  "schema": "board5x32_pitch_v1",
+  "file": "rise206.pt",
+  "sha256": "6d57268253a52ecbb6fdaaef6584567c39e5f4b23b01c9b5d891cdf342d14473",
+  "checks": [
+    {
+      "peak": 0.0,
+      "per_channel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pitch_peak": 0.0,
+      "frames": 109627
+    },
+    {
+      "peak": 0.0,
+      "per_channel": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pitch_peak": 0.0,
+      "frames": 109627
+    }
+  ],
+  "starts": 96,
+  "seed": 618332
+}

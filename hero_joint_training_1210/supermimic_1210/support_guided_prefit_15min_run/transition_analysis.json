@@ -1,0 +1,819 @@
+{
+  "net_seconds": 906.3487668890007,
+  "qualified": {
+    "prefit": false,
+    "minute_05": false,
+    "minute_10": false,
+    "minute_15": false
+  },
+  "repeatable_parent_low_by_batch": [
+    4,
+    5
+  ],
+  "models": {
+    "parent": {
+      "trials": 72,
+      "low100": 11,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 15,
+      "reach80": 8,
+      "longest_high_ms": 30,
+      "longest_controlled_high_ms": 0,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        0
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        43.340511322021484,
+        88.95590209960938
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 5,
+      "high_failure_flags": {
+        "wheel_support": 2,
+        "height_below_80mm": 6,
+        "guard": 1
+      },
+      "best": [
+        {
+          "seed": 511103,
+          "case": 10,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": true,
+          "high_ms": 30,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "wheel_support"
+            ],
+            "time_ms": 1140,
+            "height_mm": 81.8727035522461,
+            "pitch_deg": -3.1656737327575684,
+            "pitch_rate_rad_s": -0.09533046185970306,
+            "wheel_load_bw": [
+              0.0,
+              0.4303164780139923
+            ],
+            "wheel_skew_mm": 111.44621276855469,
+            "guard": 0
+          },
+          "start_ms": 1100
+        },
+        {
+          "seed": 511101,
+          "case": 7,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 10,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 890,
+            "height_mm": 68.61294555664062,
+            "pitch_deg": -5.110625267028809,
+            "pitch_rate_rad_s": -9.704050064086914,
+            "wheel_load_bw": [
+              0.5490898489952087,
+              0.4555591344833374
+            ],
+            "wheel_skew_mm": 17.4399471282959,
+            "guard": 0
+          },
+          "start_ms": 870
+        },
+        {
+          "seed": 511103,
+          "case": 1,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 10,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "guard",
+              "wheel_support"
+            ],
+            "time_ms": 1040,
+            "height_mm": 99.98246765136719,
+            "pitch_deg": 2.6383209228515625,
+            "pitch_rate_rad_s": 2.0728981494903564,
+            "wheel_load_bw": [
+              0.42645809054374695,
+              0.0
+            ],
+            "wheel_skew_mm": 26.28577423095703,
+            "guard": 1
+          },
+          "start_ms": 1020
+        }
+      ]
+    },
+    "repeat": {
+      "trials": 72,
+      "low100": 11,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 17,
+      "reach80": 7,
+      "longest_high_ms": 10,
+      "longest_controlled_high_ms": 0,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        0
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        37.75542449951172,
+        75.62819366455079
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 4,
+      "high_failure_flags": {
+        "height_below_80mm": 5,
+        "wheel_support": 3
+      },
+      "best": [
+        {
+          "seed": 511101,
+          "case": 7,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": true,
+          "high_ms": 10,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 890,
+            "height_mm": 68.19039916992188,
+            "pitch_deg": -5.2237043380737305,
+            "pitch_rate_rad_s": -9.719606399536133,
+            "wheel_load_bw": [
+              0.5463370680809021,
+              0.44956207275390625
+            ],
+            "wheel_skew_mm": 17.74070930480957,
+            "guard": 0
+          },
+          "start_ms": 870
+        },
+        {
+          "seed": 511103,
+          "case": 1,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 10,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "wheel_support"
+            ],
+            "time_ms": 1040,
+            "height_mm": 97.50403594970703,
+            "pitch_deg": 4.193637371063232,
+            "pitch_rate_rad_s": 4.347017288208008,
+            "wheel_load_bw": [
+              0.41199666261672974,
+              0.08664017170667648
+            ],
+            "wheel_skew_mm": 5.030177593231201,
+            "guard": 0
+          },
+          "start_ms": 1020
+        },
+        {
+          "seed": 511103,
+          "case": 10,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": true,
+          "high_ms": 10,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "wheel_support"
+            ],
+            "time_ms": 1140,
+            "height_mm": 82.44239044189453,
+            "pitch_deg": -0.34960299730300903,
+            "pitch_rate_rad_s": -0.8779850602149963,
+            "wheel_load_bw": [
+              0.0,
+              0.5233887434005737
+            ],
+            "wheel_skew_mm": 108.73169708251953,
+            "guard": 0
+          },
+          "start_ms": 1120
+        }
+      ]
+    },
+    "initial": {
+      "trials": 72,
+      "low100": 14,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 16,
+      "reach80": 12,
+      "longest_high_ms": 40,
+      "longest_controlled_high_ms": 0,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        0
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        37.84355545043945,
+        125.3167724609375
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 4,
+      "high_failure_flags": {
+        "wheel_support": 4,
+        "height_below_80mm": 10
+      },
+      "best": [
+        {
+          "seed": 511103,
+          "case": 29,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 40,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "wheel_support"
+            ],
+            "time_ms": 940,
+            "height_mm": 88.97792053222656,
+            "pitch_deg": -10.04587173461914,
+            "pitch_rate_rad_s": -8.38987922668457,
+            "wheel_load_bw": [
+              0.5976791977882385,
+              0.10165183991193771
+            ],
+            "wheel_skew_mm": 25.22020149230957,
+            "guard": 0
+          },
+          "start_ms": 890
+        },
+        {
+          "seed": 511103,
+          "case": 1,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": true,
+          "high_ms": 30,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm",
+              "wheel_support"
+            ],
+            "time_ms": 890,
+            "height_mm": 77.3583984375,
+            "pitch_deg": -8.563342094421387,
+            "pitch_rate_rad_s": -8.269052505493164,
+            "wheel_load_bw": [
+              0.8318929672241211,
+              0.0
+            ],
+            "wheel_skew_mm": 10.859745025634766,
+            "guard": 0
+          },
+          "start_ms": 850
+        },
+        {
+          "seed": 511101,
+          "case": 15,
+          "seat": 3,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 20,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 890,
+            "height_mm": 72.89022064208984,
+            "pitch_deg": -6.668672561645508,
+            "pitch_rate_rad_s": -8.047140121459961,
+            "wheel_load_bw": [
+              0.9321661591529846,
+              0.35952016711235046
+            ],
+            "wheel_skew_mm": 30.777372360229492,
+            "guard": 0
+          },
+          "start_ms": 860
+        }
+      ]
+    },
+    "prefit": {
+      "trials": 72,
+      "low100": 14,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 19,
+      "reach80": 14,
+      "longest_high_ms": 60,
+      "longest_controlled_high_ms": 10,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        0
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        39.81913375854492,
+        104.62642974853526
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 3,
+      "high_failure_flags": {
+        "height_below_80mm": 12,
+        "wheel_support": 3
+      },
+      "best": [
+        {
+          "seed": 511103,
+          "case": 29,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 60,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 960,
+            "height_mm": 77.47309112548828,
+            "pitch_deg": -12.622735023498535,
+            "pitch_rate_rad_s": -5.2009758949279785,
+            "wheel_load_bw": [
+              0.5791797041893005,
+              0.48822012543678284
+            ],
+            "wheel_skew_mm": 86.83070373535156,
+            "guard": 0
+          },
+          "start_ms": 890
+        },
+        {
+          "seed": 511103,
+          "case": 11,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 40,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 910,
+            "height_mm": 76.50950622558594,
+            "pitch_deg": -11.43176555633545,
+            "pitch_rate_rad_s": -7.612368583679199,
+            "wheel_load_bw": [
+              0.9954659938812256,
+              0.1805184781551361
+            ],
+            "wheel_skew_mm": 30.821762084960938,
+            "guard": 0
+          },
+          "start_ms": 860
+        },
+        {
+          "seed": 511103,
+          "case": 2,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": true,
+          "high_ms": 20,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm",
+              "wheel_support"
+            ],
+            "time_ms": 880,
+            "height_mm": 76.3058090209961,
+            "pitch_deg": -4.067133903503418,
+            "pitch_rate_rad_s": -5.917941570281982,
+            "wheel_load_bw": [
+              0.3246419131755829,
+              0.0
+            ],
+            "wheel_skew_mm": 15.770212173461914,
+            "guard": 0
+          },
+          "start_ms": 850
+        }
+      ]
+    },
+    "minute_05": {
+      "trials": 72,
+      "low100": 13,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 15,
+      "reach80": 10,
+      "longest_high_ms": 60,
+      "longest_controlled_high_ms": 0,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        0
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        37.57878494262695,
+        126.74795684814454
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 4,
+      "high_failure_flags": {
+        "height_below_80mm": 8,
+        "wheel_support": 2
+      },
+      "best": [
+        {
+          "seed": 511103,
+          "case": 29,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 60,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 960,
+            "height_mm": 77.14608001708984,
+            "pitch_deg": -14.782289505004883,
+            "pitch_rate_rad_s": -6.649577617645264,
+            "wheel_load_bw": [
+              0.6155533790588379,
+              0.33270490169525146
+            ],
+            "wheel_skew_mm": 63.34255599975586,
+            "guard": 0
+          },
+          "start_ms": 890
+        },
+        {
+          "seed": 511103,
+          "case": 11,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 40,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 910,
+            "height_mm": 76.91960144042969,
+            "pitch_deg": -11.601716995239258,
+            "pitch_rate_rad_s": -7.698240280151367,
+            "wheel_load_bw": [
+              0.9993846416473389,
+              0.16926708817481995
+            ],
+            "wheel_skew_mm": 22.628755569458008,
+            "guard": 0
+          },
+          "start_ms": 860
+        },
+        {
+          "seed": 511103,
+          "case": 26,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 20,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 890,
+            "height_mm": 75.81401062011719,
+            "pitch_deg": -6.783600330352783,
+            "pitch_rate_rad_s": -6.720900535583496,
+            "wheel_load_bw": [
+              0.9820512533187866,
+              0.2986435294151306
+            ],
+            "wheel_skew_mm": 28.263864517211914,
+            "guard": 0
+          },
+          "start_ms": 860
+        }
+      ]
+    },
+    "minute_10": {
+      "trials": 72,
+      "low100": 14,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 18,
+      "reach80": 13,
+      "longest_high_ms": 140,
+      "longest_controlled_high_ms": 10,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        1
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        38.86610794067383,
+        113.51733245849606
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 3,
+      "high_failure_flags": {
+        "guard": 1,
+        "wheel_support": 5,
+        "height_below_80mm": 9
+      },
+      "best": [
+        {
+          "seed": 511103,
+          "case": 11,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 140,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "guard",
+              "wheel_support"
+            ],
+            "time_ms": 990,
+            "height_mm": 112.6780776977539,
+            "pitch_deg": -25.86695671081543,
+            "pitch_rate_rad_s": -7.870628833770752,
+            "wheel_load_bw": [
+              0.0,
+              0.0
+            ],
+            "wheel_skew_mm": 198.9346160888672,
+            "guard": 1
+          },
+          "start_ms": 840
+        },
+        {
+          "seed": 511103,
+          "case": 29,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 70,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 980,
+            "height_mm": 74.17666625976562,
+            "pitch_deg": -17.354076385498047,
+            "pitch_rate_rad_s": -6.48650598526001,
+            "wheel_load_bw": [
+              0.4190390706062317,
+              0.38222992420196533
+            ],
+            "wheel_skew_mm": 116.44702911376953,
+            "guard": 0
+          },
+          "start_ms": 900
+        },
+        {
+          "seed": 511103,
+          "case": 10,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": true,
+          "high_ms": 40,
+          "controlled_high_ms": 10,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "wheel_support"
+            ],
+            "time_ms": 1160,
+            "height_mm": 94.47699737548828,
+            "pitch_deg": -3.8806610107421875,
+            "pitch_rate_rad_s": 0.6146879196166992,
+            "wheel_load_bw": [
+              0.0,
+              0.0
+            ],
+            "wheel_skew_mm": 225.06851196289062,
+            "guard": 0
+          },
+          "start_ms": 1110
+        }
+      ]
+    },
+    "minute_15": {
+      "trials": 72,
+      "low100": 13,
+      "retained_by_batch": [
+        4,
+        5
+      ],
+      "reach35": 16,
+      "reach80": 13,
+      "longest_high_ms": 30,
+      "longest_controlled_high_ms": 0,
+      "longest_quiet_high_ms": 0,
+      "high120_by_batch": [
+        0,
+        0
+      ],
+      "stand10s_by_batch": [
+        0,
+        0
+      ],
+      "skew_median_p90_mm": [
+        37.94555473327637,
+        93.65881271362312
+      ],
+      "matched_35": 13,
+      "matched_dual_unloads": 3,
+      "high_failure_flags": {
+        "height_below_80mm": 10,
+        "wheel_support": 3
+      },
+      "best": [
+        {
+          "seed": 511103,
+          "case": 11,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 30,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 900,
+            "height_mm": 79.85246276855469,
+            "pitch_deg": -7.374583721160889,
+            "pitch_rate_rad_s": -6.537272930145264,
+            "wheel_load_bw": [
+              1.2095071077346802,
+              0.33034640550613403
+            ],
+            "wheel_skew_mm": 17.6479549407959,
+            "guard": 0
+          },
+          "start_ms": 860
+        },
+        {
+          "seed": 511103,
+          "case": 29,
+          "seat": 2,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 20,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 920,
+            "height_mm": 79.820556640625,
+            "pitch_deg": -6.229382514953613,
+            "pitch_rate_rad_s": -6.773524761199951,
+            "wheel_load_bw": [
+              1.3286383152008057,
+              0.6377251744270325
+            ],
+            "wheel_skew_mm": 36.681541442871094,
+            "guard": 0
+          },
+          "start_ms": 890
+        },
+        {
+          "seed": 511101,
+          "case": 7,
+          "seat": 1,
+          "reaches_35": true,
+          "reaches_80": true,
+          "dual_unload_after_35": false,
+          "high_ms": 10,
+          "controlled_high_ms": 0,
+          "quiet_high_ms": 0,
+          "high_failure": {
+            "flags": [
+              "height_below_80mm"
+            ],
+            "time_ms": 890,
+            "height_mm": 77.92821502685547,
+            "pitch_deg": -4.2100372314453125,
+            "pitch_rate_rad_s": -7.9902191162109375,
+            "wheel_load_bw": [
+              0.9147529602050781,
+              0.7702745199203491
+            ],
+            "wheel_skew_mm": 19.10089683532715,
+            "guard": 0
+          },
+          "start_ms": 870
+        }
+      ]
+    }
+  }
+}

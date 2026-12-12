@@ -1,0 +1,94 @@
+{
+  "541039_parent": [
+    {
+      "seat": 0,
+      "route0": 12,
+      "reached": 4,
+      "s1": 1,
+      "s10": 0
+    },
+    {
+      "seat": 1,
+      "route0": 1,
+      "reached": 0,
+      "s1": 0,
+      "s10": 0
+    },
+    {
+      "seat": 2,
+      "route0": 0,
+      "reached": 0,
+      "s1": 0,
+      "s10": 0
+    }
+  ],
+  "541039_candidate": [
+    {
+      "seat": 0,
+      "route0": 12,
+      "reached": 4,
+      "s1": 0,
+      "s10": 0
+    },
+    {
+      "seat": 1,
+      "route0": 2,
+      "reached": 0,
+      "s1": 0,
+      "s10": 0
+    },
+    {
+      "seat": 2,
+      "route0": 12,
+      "reached": 2,
+      "s1": 0,
+      "s10": 0
+    }
+  ],
+  "541043_candidate": [
+    {
+      "seat": 0,
+      "route0": 12,
+      "reached": 2,
+      "s1": 1,
+      "s10": 0
+    },
+    {
+      "seat": 1,
+      "route0": 1,
+      "reached": 1,
+      "s1": 0,
+      "s10": 0
+    },
+    {
+      "seat": 2,
+      "route0": 12,
+      "reached": 1,
+      "s1": 0,
+      "s10": 0
+    }
+  ],
+  "541043_parent": [
+    {
+      "seat": 0,
+      "route0": 12,
+      "reached": 3,
+      "s1": 1,
+      "s10": 0
+    },
+    {
+      "seat": 1,
+      "route0": 1,
+      "reached": 1,
+      "s1": 0,
+      "s10": 0
+    },
+    {
+      "seat": 2,
+      "route0": 0,
+      "reached": 3,
+      "s1": 3,
+      "s10": 3
+    }
+  ]
+}

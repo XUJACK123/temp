@@ -1,0 +1,901 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "base_sha256": "2bc38d7a16447ad393fe1060af27a1fac5a01ae58f5f32bdd8bc81ed18f75d7e",
+  "paired_gyro": true,
+  "variants": {
+    "base": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "repeat": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "early_wheel_-1": [
+      94,
+      130,
+      -0.08,
+      0.0,
+      0.0
+    ],
+    "early_wheel_+1": [
+      94,
+      130,
+      0.08,
+      0.0,
+      0.0
+    ],
+    "early_hip_-1": [
+      94,
+      130,
+      0.0,
+      -0.04,
+      0.0
+    ],
+    "early_hip_+1": [
+      94,
+      130,
+      0.0,
+      0.04,
+      0.0
+    ],
+    "early_knee_-1": [
+      94,
+      130,
+      0.0,
+      0.0,
+      -0.035
+    ],
+    "early_knee_+1": [
+      94,
+      130,
+      0.0,
+      0.0,
+      0.035
+    ],
+    "late_wheel_-1": [
+      130,
+      190,
+      -0.08,
+      0.0,
+      0.0
+    ],
+    "late_wheel_+1": [
+      130,
+      190,
+      0.08,
+      0.0,
+      0.0
+    ],
+    "late_hip_-1": [
+      130,
+      190,
+      0.0,
+      -0.04,
+      0.0
+    ],
+    "late_hip_+1": [
+      130,
+      190,
+      0.0,
+      0.04,
+      0.0
+    ],
+    "late_knee_-1": [
+      130,
+      190,
+      0.0,
+      0.0,
+      -0.035
+    ],
+    "late_knee_+1": [
+      130,
+      190,
+      0.0,
+      0.0,
+      0.035
+    ],
+    "early_wheel_small_pos": [
+      94,
+      130,
+      0.035,
+      0,
+      0
+    ],
+    "early_wheel_small_neg": [
+      94,
+      130,
+      -0.035,
+      0,
+      0
+    ]
+  },
+  "template_sha256": "accca00433d36588534b279d2d4636615487db3347161f1bca9c54e4adc78475",
+  "script": "39ddeed324521a1a9b828b0a4fcb2813ddb5522c95e06cd61b59275ea9542e65",
+  "training": false,
+  "seed": 565101,
+  "whole": {
+    "early_hip_-1": {
+      "n": 128,
+      "entered": 10,
+      "guards": 109,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 72,
+        "high_to_stand": 46,
+        "held_10s": 10
+      },
+      "s1": 10,
+      "s3": 10,
+      "s10": 10,
+      "gained": 4,
+      "lost": 5
+    },
+    "late_knee_+1": {
+      "n": 128,
+      "entered": 12,
+      "guards": 109,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 70,
+        "high_to_stand": 46,
+        "held_10s": 12
+      },
+      "s1": 12,
+      "s3": 12,
+      "s10": 12,
+      "gained": 6,
+      "lost": 5
+    },
+    "early_knee_+1": {
+      "n": 128,
+      "entered": 19,
+      "guards": 103,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 62,
+        "high_to_stand": 47,
+        "held_10s": 19
+      },
+      "s1": 19,
+      "s3": 19,
+      "s10": 19,
+      "gained": 10,
+      "lost": 2
+    },
+    "early_knee_-1": {
+      "n": 128,
+      "entered": 10,
+      "guards": 114,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 73,
+        "high_to_stand": 45,
+        "held_10s": 10
+      },
+      "s1": 10,
+      "s3": 10,
+      "s10": 10,
+      "gained": 4,
+      "lost": 5
+    },
+    "repeat": {
+      "n": 128,
+      "entered": 11,
+      "guards": 112,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 72,
+        "high_to_stand": 45,
+        "held_10s": 11
+      },
+      "s1": 11,
+      "s3": 11,
+      "s10": 11,
+      "gained": 5,
+      "lost": 5
+    },
+    "base": {
+      "n": 128,
+      "entered": 11,
+      "guards": 112,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 67,
+        "high_to_stand": 50,
+        "held_10s": 11
+      },
+      "s1": 11,
+      "s3": 11,
+      "s10": 11,
+      "gained": 0,
+      "lost": 0
+    },
+    "late_hip_+1": {
+      "n": 128,
+      "entered": 11,
+      "guards": 110,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 72,
+        "high_to_stand": 45,
+        "held_10s": 11
+      },
+      "s1": 11,
+      "s3": 11,
+      "s10": 11,
+      "gained": 4,
+      "lost": 4
+    },
+    "early_wheel_small_pos": {
+      "n": 128,
+      "entered": 9,
+      "guards": 112,
+      "active": 128,
+      "stages": {
+        "high_to_stand": 47,
+        "loaded_ascent": 72,
+        "held_10s": 9
+      },
+      "s1": 9,
+      "s3": 9,
+      "s10": 9,
+      "gained": 4,
+      "lost": 6
+    },
+    "early_wheel_+1": {
+      "n": 128,
+      "entered": 11,
+      "guards": 110,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 71,
+        "high_to_stand": 46,
+        "held_10s": 11
+      },
+      "s1": 11,
+      "s3": 11,
+      "s10": 11,
+      "gained": 5,
+      "lost": 5
+    },
+    "early_wheel_-1": {
+      "n": 128,
+      "entered": 13,
+      "guards": 111,
+      "active": 128,
+      "stages": {
+        "high_to_stand": 43,
+        "loaded_ascent": 72,
+        "held_10s": 13
+      },
+      "s1": 13,
+      "s3": 13,
+      "s10": 13,
+      "gained": 6,
+      "lost": 4
+    },
+    "late_hip_-1": {
+      "n": 128,
+      "entered": 11,
+      "guards": 109,
+      "active": 128,
+      "stages": {
+        "held_10s": 11,
+        "loaded_ascent": 74,
+        "high_to_stand": 43
+      },
+      "s1": 11,
+      "s3": 11,
+      "s10": 11,
+      "gained": 6,
+      "lost": 6
+    },
+    "early_hip_+1": {
+      "n": 128,
+      "entered": 14,
+      "guards": 108,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 69,
+        "high_to_stand": 45,
+        "held_10s": 14
+      },
+      "s1": 14,
+      "s3": 14,
+      "s10": 14,
+      "gained": 8,
+      "lost": 5
+    },
+    "late_knee_-1": {
+      "n": 128,
+      "entered": 12,
+      "guards": 112,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 73,
+        "high_to_stand": 43,
+        "held_10s": 12
+      },
+      "s1": 12,
+      "s3": 12,
+      "s10": 12,
+      "gained": 7,
+      "lost": 6
+    },
+    "late_wheel_+1": {
+      "n": 128,
+      "entered": 13,
+      "guards": 113,
+      "active": 128,
+      "stages": {
+        "held_10s": 13,
+        "loaded_ascent": 80,
+        "high_to_stand": 35
+      },
+      "s1": 13,
+      "s3": 13,
+      "s10": 13,
+      "gained": 6,
+      "lost": 4
+    },
+    "late_wheel_-1": {
+      "n": 128,
+      "entered": 14,
+      "guards": 108,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 64,
+        "high_to_stand": 50,
+        "held_10s": 14
+      },
+      "s1": 14,
+      "s3": 14,
+      "s10": 14,
+      "gained": 6,
+      "lost": 3
+    },
+    "early_wheel_small_neg": {
+      "n": 128,
+      "entered": 10,
+      "guards": 111,
+      "active": 128,
+      "stages": {
+        "loaded_ascent": 70,
+        "high_to_stand": 48,
+        "held_10s": 9,
+        "standing_hold": 1
+      },
+      "s1": 9,
+      "s3": 9,
+      "s10": 9,
+      "gained": 2,
+      "lost": 4
+    }
+  },
+  "halves": [
+    {
+      "early_hip_-1": {
+        "n": 64,
+        "entered": 3,
+        "guards": 56,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 37,
+          "high_to_stand": 24,
+          "held_10s": 3
+        },
+        "s1": 3,
+        "s3": 3,
+        "s10": 3,
+        "gained": 1,
+        "lost": 3
+      },
+      "late_knee_+1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 58,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "high_to_stand": 23,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 2,
+        "lost": 1
+      },
+      "early_knee_+1": {
+        "n": 64,
+        "entered": 8,
+        "guards": 52,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 28,
+          "high_to_stand": 28,
+          "held_10s": 8
+        },
+        "s1": 8,
+        "s3": 8,
+        "s10": 8,
+        "gained": 5,
+        "lost": 2
+      },
+      "early_knee_-1": {
+        "n": 64,
+        "entered": 3,
+        "guards": 59,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 25,
+          "held_10s": 3
+        },
+        "s1": 3,
+        "s3": 3,
+        "s10": 3,
+        "gained": 1,
+        "lost": 3
+      },
+      "repeat": {
+        "n": 64,
+        "entered": 6,
+        "guards": 56,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "high_to_stand": 23,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 3,
+        "lost": 2
+      },
+      "base": {
+        "n": 64,
+        "entered": 5,
+        "guards": 59,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 23,
+          "held_10s": 5
+        },
+        "s1": 5,
+        "s3": 5,
+        "s10": 5,
+        "gained": 0,
+        "lost": 0
+      },
+      "late_hip_+1": {
+        "n": 64,
+        "entered": 5,
+        "guards": 55,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 23,
+          "held_10s": 5
+        },
+        "s1": 5,
+        "s3": 5,
+        "s10": 5,
+        "gained": 1,
+        "lost": 1
+      },
+      "early_wheel_small_pos": {
+        "n": 64,
+        "entered": 3,
+        "guards": 59,
+        "active": 64,
+        "stages": {
+          "high_to_stand": 24,
+          "loaded_ascent": 37,
+          "held_10s": 3
+        },
+        "s1": 3,
+        "s3": 3,
+        "s10": 3,
+        "gained": 1,
+        "lost": 3
+      },
+      "early_wheel_+1": {
+        "n": 64,
+        "entered": 3,
+        "guards": 58,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 25,
+          "held_10s": 3
+        },
+        "s1": 3,
+        "s3": 3,
+        "s10": 3,
+        "gained": 1,
+        "lost": 3
+      },
+      "early_wheel_-1": {
+        "n": 64,
+        "entered": 4,
+        "guards": 58,
+        "active": 64,
+        "stages": {
+          "high_to_stand": 23,
+          "loaded_ascent": 37,
+          "held_10s": 4
+        },
+        "s1": 4,
+        "s3": 4,
+        "s10": 4,
+        "gained": 2,
+        "lost": 3
+      },
+      "late_hip_-1": {
+        "n": 64,
+        "entered": 3,
+        "guards": 58,
+        "active": 64,
+        "stages": {
+          "held_10s": 3,
+          "loaded_ascent": 39,
+          "high_to_stand": 22
+        },
+        "s1": 3,
+        "s3": 3,
+        "s10": 3,
+        "gained": 1,
+        "lost": 3
+      },
+      "early_hip_+1": {
+        "n": 64,
+        "entered": 7,
+        "guards": 54,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 33,
+          "high_to_stand": 24,
+          "held_10s": 7
+        },
+        "s1": 7,
+        "s3": 7,
+        "s10": 7,
+        "gained": 4,
+        "lost": 2
+      },
+      "late_knee_-1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 56,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 37,
+          "high_to_stand": 21,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 5,
+        "lost": 4
+      },
+      "late_wheel_+1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 57,
+        "active": 64,
+        "stages": {
+          "held_10s": 6,
+          "loaded_ascent": 38,
+          "high_to_stand": 20
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 2,
+        "lost": 1
+      },
+      "late_wheel_-1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 57,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 33,
+          "high_to_stand": 25,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 2,
+        "lost": 1
+      },
+      "early_wheel_small_neg": {
+        "n": 64,
+        "entered": 6,
+        "guards": 53,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 30,
+          "high_to_stand": 28,
+          "held_10s": 5,
+          "standing_hold": 1
+        },
+        "s1": 5,
+        "s3": 5,
+        "s10": 5,
+        "gained": 2,
+        "lost": 2
+      }
+    },
+    {
+      "late_hip_+1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 55,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 22,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 3,
+        "lost": 3
+      },
+      "base": {
+        "n": 64,
+        "entered": 6,
+        "guards": 53,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 31,
+          "high_to_stand": 27,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 0,
+        "lost": 0
+      },
+      "early_wheel_small_neg": {
+        "n": 64,
+        "entered": 4,
+        "guards": 58,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 40,
+          "high_to_stand": 20,
+          "held_10s": 4
+        },
+        "s1": 4,
+        "s3": 4,
+        "s10": 4,
+        "gained": 0,
+        "lost": 2
+      },
+      "early_knee_-1": {
+        "n": 64,
+        "entered": 7,
+        "guards": 55,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 37,
+          "held_10s": 7,
+          "high_to_stand": 20
+        },
+        "s1": 7,
+        "s3": 7,
+        "s10": 7,
+        "gained": 3,
+        "lost": 2
+      },
+      "late_wheel_-1": {
+        "n": 64,
+        "entered": 8,
+        "guards": 51,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 31,
+          "high_to_stand": 25,
+          "held_10s": 8
+        },
+        "s1": 8,
+        "s3": 8,
+        "s10": 8,
+        "gained": 4,
+        "lost": 2
+      },
+      "early_hip_+1": {
+        "n": 64,
+        "entered": 7,
+        "guards": 54,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 21,
+          "held_10s": 7
+        },
+        "s1": 7,
+        "s3": 7,
+        "s10": 7,
+        "gained": 4,
+        "lost": 3
+      },
+      "early_wheel_+1": {
+        "n": 64,
+        "entered": 8,
+        "guards": 52,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "held_10s": 8,
+          "high_to_stand": 21
+        },
+        "s1": 8,
+        "s3": 8,
+        "s10": 8,
+        "gained": 4,
+        "lost": 2
+      },
+      "late_knee_-1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 56,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 36,
+          "high_to_stand": 22,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 2,
+        "lost": 2
+      },
+      "early_knee_+1": {
+        "n": 64,
+        "entered": 11,
+        "guards": 51,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 34,
+          "high_to_stand": 19,
+          "held_10s": 11
+        },
+        "s1": 11,
+        "s3": 11,
+        "s10": 11,
+        "gained": 5,
+        "lost": 0
+      },
+      "late_hip_-1": {
+        "n": 64,
+        "entered": 8,
+        "guards": 51,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "held_10s": 8,
+          "high_to_stand": 21
+        },
+        "s1": 8,
+        "s3": 8,
+        "s10": 8,
+        "gained": 5,
+        "lost": 3
+      },
+      "early_hip_-1": {
+        "n": 64,
+        "entered": 7,
+        "guards": 53,
+        "active": 64,
+        "stages": {
+          "high_to_stand": 22,
+          "loaded_ascent": 35,
+          "held_10s": 7
+        },
+        "s1": 7,
+        "s3": 7,
+        "s10": 7,
+        "gained": 3,
+        "lost": 2
+      },
+      "late_knee_+1": {
+        "n": 64,
+        "entered": 6,
+        "guards": 51,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "held_10s": 6,
+          "high_to_stand": 23
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 4,
+        "lost": 4
+      },
+      "late_wheel_+1": {
+        "n": 64,
+        "entered": 7,
+        "guards": 56,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 42,
+          "high_to_stand": 15,
+          "held_10s": 7
+        },
+        "s1": 7,
+        "s3": 7,
+        "s10": 7,
+        "gained": 4,
+        "lost": 3
+      },
+      "repeat": {
+        "n": 64,
+        "entered": 5,
+        "guards": 56,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 37,
+          "high_to_stand": 22,
+          "held_10s": 5
+        },
+        "s1": 5,
+        "s3": 5,
+        "s10": 5,
+        "gained": 2,
+        "lost": 3
+      },
+      "early_wheel_-1": {
+        "n": 64,
+        "entered": 9,
+        "guards": 53,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "held_10s": 9,
+          "high_to_stand": 20
+        },
+        "s1": 9,
+        "s3": 9,
+        "s10": 9,
+        "gained": 4,
+        "lost": 1
+      },
+      "early_wheel_small_pos": {
+        "n": 64,
+        "entered": 6,
+        "guards": 53,
+        "active": 64,
+        "stages": {
+          "loaded_ascent": 35,
+          "high_to_stand": 23,
+          "held_10s": 6
+        },
+        "s1": 6,
+        "s3": 6,
+        "s10": 6,
+        "gained": 3,
+        "lost": 3
+      }
+    }
+  ]
+}

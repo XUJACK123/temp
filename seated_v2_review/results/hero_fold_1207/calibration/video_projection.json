@@ -1,0 +1,15 @@
+{
+  "method": "Manual image-plane center and tyre diameter estimates in the rendered two-panel images. Use as an independent scale check; the two views represent distinct trials and the result is subject to perspective.",
+  "tyre_nominal_mm": 117,
+  "left_video": {
+    "panel_before": {"time_s": 1.30, "hub_px": [714,376], "hip_px": [458,299], "tyre_diameter_px": 79},
+    "panel_folded": {"time_s": 1.76, "hub_px": [555,852], "hip_px": [473,765], "tyre_diameter_px": 80},
+    "projected_reach_mm": [396,175]
+  },
+  "right_video": {
+    "panel_before": {"time_s": 1.95, "hub_px": [148,371], "hip_px": [451,279], "tyre_diameter_px": 100},
+    "panel_folded": {"time_s": 2.41, "hub_px": [331,844], "hip_px": [444,745], "tyre_diameter_px": 98},
+    "projected_reach_mm": [371,179]
+  }
+}
+

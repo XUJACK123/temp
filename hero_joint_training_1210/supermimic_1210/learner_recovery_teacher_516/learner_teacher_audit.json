@@ -1,0 +1,1046 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/support_transition_diverse_15min_recovery/prefit.pt",
+  "captured": 28,
+  "tested": 22,
+  "useful": 2,
+  "seats": {
+    "3": 2
+  },
+  "results": [
+    {
+      "event": {
+        "seed": 516013,
+        "case": 33,
+        "seat": 1,
+        "start_ms": 1120,
+        "height_mm": 37.14871406555176,
+        "pitch_rate": -0.2179291658103466
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 21,
+        "seat": 1,
+        "start_ms": 760,
+        "height_mm": 53.42915654182434,
+        "pitch_rate": -0.24597324430942535
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516017,
+        "case": 9,
+        "seat": 1,
+        "start_ms": 1120,
+        "height_mm": 38.56824338436127,
+        "pitch_rate": -0.7967876642942429
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 27,
+        "seat": 1,
+        "start_ms": 660,
+        "height_mm": 52.3892343044281,
+        "pitch_rate": 1.0849976539611816
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 6,
+        "seat": 1,
+        "start_ms": 1130,
+        "height_mm": 70.15413045883179,
+        "pitch_rate": -1.7104093730449677
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 18,
+        "seat": 1,
+        "start_ms": 1040,
+        "height_mm": 37.443265318870544,
+        "pitch_rate": -2.7811825275421143
+      },
+      "baseline_high_ms": 90,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 90,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 90,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516017,
+        "case": 30,
+        "seat": 1,
+        "start_ms": 1060,
+        "height_mm": 37.46004402637482,
+        "pitch_rate": -3.7360814213752747
+      },
+      "baseline_high_ms": 20,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 20,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516017,
+        "case": 0,
+        "seat": 1,
+        "start_ms": 1530,
+        "height_mm": 56.2940239906311,
+        "pitch_rate": -3.8237839937210083
+      },
+      "baseline_high_ms": 10,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 7,
+        "seat": 2,
+        "start_ms": 1010,
+        "height_mm": 37.354975938797,
+        "pitch_rate": 0.659504234790802
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516017,
+        "case": 19,
+        "seat": 2,
+        "start_ms": 770,
+        "height_mm": 37.17762231826782,
+        "pitch_rate": -2.5394299626350403
+      },
+      "baseline_high_ms": 10,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 10,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 28,
+        "seat": 2,
+        "start_ms": 760,
+        "height_mm": 42.90445148944855,
+        "pitch_rate": -2.9278764128684998
+      },
+      "baseline_high_ms": 10,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 34,
+        "seat": 2,
+        "start_ms": 1050,
+        "height_mm": 45.73555290699005,
+        "pitch_rate": -3.6311563849449158
+      },
+      "baseline_high_ms": 40,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 1,
+        "seat": 2,
+        "start_ms": 840,
+        "height_mm": 41.359707713127136,
+        "pitch_rate": -3.794250190258026
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516017,
+        "case": 7,
+        "seat": 2,
+        "start_ms": 810,
+        "height_mm": 41.45193099975586,
+        "pitch_rate": -4.314144551753998
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 4,
+        "seat": 2,
+        "start_ms": 840,
+        "height_mm": 42.036086320877075,
+        "pitch_rate": -4.332740306854248
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 10,
+        "seat": 2,
+        "start_ms": 840,
+        "height_mm": 71.20855152606964,
+        "pitch_rate": -4.349186420440674
+      },
+      "baseline_high_ms": 20,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 20,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 23,
+        "seat": 3,
+        "start_ms": 840,
+        "height_mm": 40.38713872432709,
+        "pitch_rate": -2.540383040904999
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": "firm_deep",
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 90,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 100,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 860,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516013,
+        "case": 14,
+        "seat": 3,
+        "start_ms": 870,
+        "height_mm": 38.1433367729187,
+        "pitch_rate": -3.224608600139618
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 17,
+        "seat": 3,
+        "start_ms": 850,
+        "height_mm": 41.432857513427734,
+        "pitch_rate": -3.5550138354301453
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 29,
+        "seat": 3,
+        "start_ms": 850,
+        "height_mm": 39.859190583229065,
+        "pitch_rate": -3.6405953764915466
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516011,
+        "case": 2,
+        "seat": 3,
+        "start_ms": 800,
+        "height_mm": 40.657371282577515,
+        "pitch_rate": -3.7422919273376465
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": "medium_smooth",
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 970,
+          "stand_ms": 170
+        },
+        "firm_shallow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 516017,
+        "case": 32,
+        "seat": 3,
+        "start_ms": 820,
+        "height_mm": 71.68137282133102,
+        "pitch_rate": -4.340705573558807
+      },
+      "baseline_high_ms": 10,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "slow_strong": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "medium": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "firm_shallow": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "firm_deep": {
+          "high_ms": 10,
+          "stand_ms": 0
+        }
+      }
+    }
+  ]
+}

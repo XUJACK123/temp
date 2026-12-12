@@ -1,0 +1,406 @@
+{
+  "stage": "pilot only",
+  "stand_entrants_with_unmodified_actions": 17,
+  "hits": {
+    "initial": 2,
+    "updated": 15
+  },
+  "rows": [
+    {
+      "lane": 0,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2180,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1950
+      }
+    },
+    {
+      "lane": 1,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 2,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2470,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 3,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2200,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1940
+      }
+    },
+    {
+      "lane": 4,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 5,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 6,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2280,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 2000
+      }
+    },
+    {
+      "lane": 7,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 8,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 9,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2180,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1940
+      }
+    },
+    {
+      "lane": 10,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2120,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1910
+      }
+    },
+    {
+      "lane": 11,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 12,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2110,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1900
+      }
+    },
+    {
+      "lane": 13,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 14,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2300,
+      "trigger_ms": {
+        "initial": 2070,
+        "updated": 2000
+      }
+    },
+    {
+      "lane": 15,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2180,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1950
+      }
+    },
+    {
+      "lane": 16,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2240,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 17,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": true,
+      "actual_entry_ms": 2240,
+      "trigger_ms": {
+        "initial": 2040,
+        "updated": 1960
+      }
+    },
+    {
+      "lane": 18,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 19,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": true,
+      "actual_entry_ms": 2280,
+      "trigger_ms": {
+        "initial": 2100,
+        "updated": 1990
+      }
+    },
+    {
+      "lane": 20,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": true,
+      "actual_entry_ms": 2240,
+      "trigger_ms": {
+        "initial": 2030,
+        "updated": 1980
+      }
+    },
+    {
+      "lane": 21,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2160,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1930
+      }
+    },
+    {
+      "lane": 22,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2210,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1960
+      }
+    },
+    {
+      "lane": 23,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2260,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1970
+      }
+    },
+    {
+      "lane": 24,
+      "group": 2,
+      "native_route": 1,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2210,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1960
+      }
+    },
+    {
+      "lane": 25,
+      "group": 0,
+      "native_route": 1,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 26,
+      "group": 1,
+      "native_route": 1,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 27,
+      "group": 0,
+      "native_route": 1,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 28,
+      "group": 1,
+      "native_route": 1,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 29,
+      "group": 2,
+      "native_route": 1,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 30,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 31,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 32,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": null,
+      "trigger_ms": {
+        "initial": null,
+        "updated": null
+      }
+    },
+    {
+      "lane": 33,
+      "group": 2,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2210,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1970
+      }
+    },
+    {
+      "lane": 34,
+      "group": 0,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2260,
+      "trigger_ms": {
+        "initial": 2040,
+        "updated": 1990
+      }
+    },
+    {
+      "lane": 35,
+      "group": 1,
+      "native_route": 0,
+      "received_test_pulse": false,
+      "actual_entry_ms": 2210,
+      "trigger_ms": {
+        "initial": null,
+        "updated": 1970
+      }
+    }
+  ]
+}

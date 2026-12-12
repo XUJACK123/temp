@@ -1,0 +1,15 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+
+# Large generated trajectories and replay data
+/hero_joint_training_1210/**/recovery12/confirmRobustEvalFocus2_*/motion.npz
+/hero_joint_training_1210/**/recovery12/confirmRobustSingle*/motion.npz
+/hero_joint_training_1210/**/recovery12/confirmRobustPack1/replay.npz
+
+# Local OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,68 @@
+{
+  "base": {
+    "n": 324,
+    "s1": 18,
+    "s3": 10,
+    "s10": 10,
+    "guard": 307,
+    "added": 0,
+    "lost": 0,
+    "pressure": 0,
+    "belly": 207
+  },
+  "repeat": {
+    "n": 324,
+    "s1": 17,
+    "s3": 12,
+    "s10": 10,
+    "guard": 300,
+    "added": 9,
+    "lost": 10,
+    "pressure": 0,
+    "belly": 209
+  },
+  "ten_native": {
+    "n": 324,
+    "s1": 24,
+    "s3": 19,
+    "s10": 17,
+    "guard": 300,
+    "added": 14,
+    "lost": 8,
+    "pressure": 0,
+    "belly": 196
+  },
+  "single": {
+    "n": 324,
+    "s1": 49,
+    "s3": 49,
+    "s10": 49,
+    "guard": 259,
+    "added": 44,
+    "lost": 13,
+    "pressure": 0,
+    "belly": 205
+  },
+  "single_repeat": {
+    "n": 324,
+    "s1": 45,
+    "s3": 45,
+    "s10": 45,
+    "guard": 271,
+    "added": 37,
+    "lost": 10,
+    "pressure": 0,
+    "belly": 206
+  },
+  "single_no_fold": {
+    "n": 324,
+    "s1": 50,
+    "s3": 50,
+    "s10": 50,
+    "guard": 254,
+    "added": 40,
+    "lost": 8,
+    "pressure": 0,
+    "belly": 197
+  }
+}

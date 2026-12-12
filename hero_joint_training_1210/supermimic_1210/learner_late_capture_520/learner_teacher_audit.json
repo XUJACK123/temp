@@ -1,0 +1,498 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/support_transition_preparation_15min_run/minute_15.pt",
+  "captured": 9,
+  "tested": 9,
+  "useful": 0,
+  "seats": {},
+  "late_capture": true,
+  "early_start_ms": 700,
+  "results": [
+    {
+      "event": {
+        "seed": 520023,
+        "case": 0,
+        "seat": 1,
+        "start_ms": 1320,
+        "height_mm": 90.43063223361969,
+        "pitch_rate": -2.154517024755478,
+        "vertical_speed_mps": 0.8767645359039307,
+        "band": 0
+      },
+      "baseline_high_ms": 10,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 520011,
+        "case": 30,
+        "seat": 1,
+        "start_ms": 870,
+        "height_mm": 79.32642102241516,
+        "pitch_rate": -1.6172690689563751,
+        "vertical_speed_mps": 0.15226396918296814,
+        "band": 0
+      },
+      "baseline_high_ms": 60,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 60,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 60,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 50,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 519101,
+        "case": 15,
+        "seat": 1,
+        "start_ms": 1070,
+        "height_mm": 94.57897394895554,
+        "pitch_rate": 1.8637238442897797,
+        "vertical_speed_mps": -0.1289621740579605,
+        "band": 0
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 90,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 10,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 520011,
+        "case": 0,
+        "seat": 1,
+        "start_ms": 930,
+        "height_mm": 79.23175394535065,
+        "pitch_rate": 3.1521090865135193,
+        "vertical_speed_mps": 0.06754948943853378,
+        "band": 0
+      },
+      "baseline_high_ms": 50,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 30,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 520023,
+        "case": 0,
+        "seat": 1,
+        "start_ms": 1340,
+        "height_mm": 112.26588487625122,
+        "pitch_rate": 0.04927074536681175,
+        "vertical_speed_mps": 0.8586167097091675,
+        "band": 1
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 520017,
+        "case": 24,
+        "seat": 1,
+        "start_ms": 1050,
+        "height_mm": 141.33422076702118,
+        "pitch_rate": 2.7559688687324524,
+        "vertical_speed_mps": 1.0500234365463257,
+        "band": 2
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 519103,
+        "case": 4,
+        "seat": 2,
+        "start_ms": 860,
+        "height_mm": 82.5299546122551,
+        "pitch_rate": -2.6938387751579285,
+        "vertical_speed_mps": 0.27747243642807007,
+        "band": 0
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 520011,
+        "case": 4,
+        "seat": 2,
+        "start_ms": 940,
+        "height_mm": 85.98364889621735,
+        "pitch_rate": -0.41373133659362793,
+        "vertical_speed_mps": -0.18333075940608978,
+        "band": 0
+      },
+      "baseline_high_ms": 20,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 10,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    },
+    {
+      "event": {
+        "seed": 519101,
+        "case": 19,
+        "seat": 2,
+        "start_ms": 1150,
+        "height_mm": 84.62555706501007,
+        "pitch_rate": -4.334368407726288,
+        "vertical_speed_mps": 0.40623530745506287,
+        "band": 0
+      },
+      "baseline_high_ms": 0,
+      "baseline_stand_ms": 0,
+      "winner": null,
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "catch_higher": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "rise_slow": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_soft_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_hold": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "early_handoff_103": {
+          "high_ms": 10,
+          "stand_ms": 0
+        }
+      },
+      "checkpoints": {}
+    }
+  ]
+}

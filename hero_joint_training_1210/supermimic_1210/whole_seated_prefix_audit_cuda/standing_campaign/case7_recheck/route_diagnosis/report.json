@@ -1,0 +1,67 @@
+{
+  "0": {
+    "forced_routes": {
+      "0": {
+        "repeat_success_lanes": [],
+        "stages": {
+          "standing_hold": 10,
+          "loaded_ascent": 8,
+          "high_to_stand": 6
+        }
+      },
+      "1": {
+        "repeat_success_lanes": [],
+        "stages": {
+          "high_to_stand": 18,
+          "loaded_ascent": 5,
+          "held_10s": 1
+        }
+      }
+    },
+    "route_rescue": false
+  },
+  "1": {
+    "forced_routes": {
+      "0": {
+        "repeat_success_lanes": [
+          16
+        ],
+        "stages": {
+          "loaded_ascent": 10,
+          "standing_hold": 6,
+          "high_to_stand": 8
+        }
+      },
+      "1": {
+        "repeat_success_lanes": [],
+        "stages": {
+          "high_to_stand": 9,
+          "loaded_ascent": 15
+        }
+      }
+    },
+    "route_rescue": true
+  },
+  "2": {
+    "forced_routes": {
+      "0": {
+        "repeat_success_lanes": [
+          35
+        ],
+        "stages": {
+          "high_to_stand": 3,
+          "loaded_ascent": 19,
+          "standing_hold": 2
+        }
+      },
+      "1": {
+        "repeat_success_lanes": [],
+        "stages": {
+          "high_to_stand": 13,
+          "loaded_ascent": 11
+        }
+      }
+    },
+    "route_rescue": true
+  }
+}

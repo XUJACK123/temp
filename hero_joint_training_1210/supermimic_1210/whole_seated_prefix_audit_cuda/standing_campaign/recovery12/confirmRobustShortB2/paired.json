@@ -1,0 +1,200 @@
+{
+  "base": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 0,
+    "lost": 0,
+    "guard": 16,
+    "belly": 14
+  },
+  "repeat": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 0,
+    "lost": 0,
+    "guard": 16,
+    "belly": 14
+  },
+  "lead0.015": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 2,
+    "lost": 2,
+    "guard": 15,
+    "belly": 13
+  },
+  "lead0.035": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 2,
+    "lost": 1,
+    "guard": 14,
+    "belly": 12
+  },
+  "lead0.08": {
+    "n": 73,
+    "s1": 54,
+    "total": 58,
+    "rescued": 0,
+    "lost": 1,
+    "guard": 16,
+    "belly": 15
+  },
+  "lead0.12": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 2,
+    "lost": 2,
+    "guard": 17,
+    "belly": 14
+  },
+  "hip-0.135": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 3,
+    "lost": 3,
+    "guard": 16,
+    "belly": 16
+  },
+  "hip-0.045": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 2,
+    "lost": 1,
+    "guard": 13,
+    "belly": 12
+  },
+  "knee0.1": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 1,
+    "lost": 1,
+    "guard": 15,
+    "belly": 12
+  },
+  "knee0.2": {
+    "n": 73,
+    "s1": 54,
+    "total": 58,
+    "rescued": 0,
+    "lost": 1,
+    "guard": 15,
+    "belly": 15
+  },
+  "wheel-0.1": {
+    "n": 73,
+    "s1": 53,
+    "total": 57,
+    "rescued": 3,
+    "lost": 5,
+    "guard": 18,
+    "belly": 15
+  },
+  "wheel-0.05": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 2,
+    "lost": 1,
+    "guard": 15,
+    "belly": 14
+  },
+  "wheel0.05": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 0,
+    "lost": 0,
+    "guard": 15,
+    "belly": 13
+  },
+  "wheel0.1": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 3,
+    "lost": 2,
+    "guard": 14,
+    "belly": 13
+  },
+  "end11": {
+    "n": 73,
+    "s1": 54,
+    "total": 58,
+    "rescued": 0,
+    "lost": 1,
+    "guard": 17,
+    "belly": 15
+  },
+  "end20": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 1,
+    "lost": 0,
+    "guard": 14,
+    "belly": 14
+  },
+  "end24": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 1,
+    "lost": 0,
+    "guard": 15,
+    "belly": 13
+  },
+  "end28": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 1,
+    "lost": 0,
+    "guard": 14,
+    "belly": 13
+  },
+  "begin94": {
+    "n": 73,
+    "s1": 55,
+    "total": 59,
+    "rescued": 3,
+    "lost": 3,
+    "guard": 15,
+    "belly": 15
+  },
+  "begin96": {
+    "n": 73,
+    "s1": 54,
+    "total": 58,
+    "rescued": 3,
+    "lost": 4,
+    "guard": 16,
+    "belly": 15
+  },
+  "begin100": {
+    "n": 73,
+    "s1": 56,
+    "total": 60,
+    "rescued": 2,
+    "lost": 1,
+    "guard": 15,
+    "belly": 14
+  },
+  "begin102": {
+    "n": 73,
+    "s1": 57,
+    "total": 61,
+    "rescued": 3,
+    "lost": 1,
+    "guard": 15,
+    "belly": 13
+  }
+}

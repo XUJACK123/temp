@@ -1,0 +1,162 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "horizon_ms": 120,
+  "counts": {
+    "fit_approach_seen": 83,
+    "fit_high_seen": 13,
+    "fit_approach_qualified": 5,
+    "holdout_high_seen": 6,
+    "holdout_approach_seen": 18
+  },
+  "rows": [
+    {
+      "seed": 503011,
+      "source": "targeted_contacts",
+      "case": 8,
+      "seat": 3,
+      "height_mm": 62.939453125,
+      "kind": "approach",
+      "split": "fit",
+      "variant": 15,
+      "baseline_ms": [
+        10,
+        40
+      ],
+      "chosen_ms": [
+        40,
+        60
+      ],
+      "first_delta": [
+        -0.0699462890625,
+        0.080078125,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "qualifying_variants": [
+        14,
+        15
+      ]
+    },
+    {
+      "seed": 503017,
+      "source": "targeted_contacts",
+      "case": 6,
+      "seat": 1,
+      "height_mm": 72.998046875,
+      "kind": "approach",
+      "split": "fit",
+      "variant": 14,
+      "baseline_ms": [
+        30,
+        40
+      ],
+      "chosen_ms": [
+        70,
+        90
+      ],
+      "first_delta": [
+        0.0,
+        0.0,
+        0.0,
+        -0.0703125,
+        -0.0799713134765625,
+        0.0
+      ],
+      "qualifying_variants": [
+        10,
+        14,
+        16
+      ]
+    },
+    {
+      "seed": 503019,
+      "source": "targeted_contacts",
+      "case": 17,
+      "seat": 3,
+      "height_mm": 62.548828125,
+      "kind": "approach",
+      "split": "fit",
+      "variant": 16,
+      "baseline_ms": [
+        20,
+        40
+      ],
+      "chosen_ms": [
+        40,
+        70
+      ],
+      "first_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0799560546875,
+        -0.09521484375
+      ],
+      "qualifying_variants": [
+        14,
+        16
+      ]
+    },
+    {
+      "seed": 503029,
+      "source": "targeted_contacts",
+      "case": 3,
+      "seat": 1,
+      "height_mm": 65.380859375,
+      "kind": "approach",
+      "split": "fit",
+      "variant": 10,
+      "baseline_ms": [
+        30,
+        40
+      ],
+      "chosen_ms": [
+        50,
+        70
+      ],
+      "first_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.0950927734375,
+        0.0
+      ],
+      "qualifying_variants": [
+        10
+      ]
+    },
+    {
+      "seed": 503047,
+      "source": "targeted_contacts",
+      "case": 17,
+      "seat": 3,
+      "height_mm": 55.126953125,
+      "kind": "approach",
+      "split": "fit",
+      "variant": 7,
+      "baseline_ms": [
+        30,
+        30
+      ],
+      "chosen_ms": [
+        50,
+        50
+      ],
+      "first_delta": [
+        0.0,
+        0.0,
+        0.0,
+        0.0699462890625,
+        -0.080078125,
+        0.0
+      ],
+      "qualifying_variants": [
+        7
+      ]
+    }
+  ]
+}

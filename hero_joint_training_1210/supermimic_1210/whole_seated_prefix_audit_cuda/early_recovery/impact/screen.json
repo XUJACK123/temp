@@ -1,0 +1,2845 @@
+{
+  "phase": "finished",
+  "results": [
+    [
+      {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "capture_ms": null,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2600,
+        "guard": 1,
+        "peak_mm": 50.767242431640625,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.196529865264893
+      },
+      {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 89.23253631591797,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 4.832514762878418
+      },
+      {
+        "lane": 2,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2040,
+        "guard": 1,
+        "peak_mm": 89.50440216064453,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.091416835784912
+      },
+      {
+        "lane": 3,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2330,
+        "guard": 1,
+        "peak_mm": 88.95279693603516,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.188544750213623
+      },
+      {
+        "lane": 4,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1830,
+        "guard": 1,
+        "peak_mm": 87.46328735351562,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 0,
+        "peak_pitch_speed": 4.423059940338135
+      },
+      {
+        "lane": 5,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 3170,
+        "stand_start_ms": 2330,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.81227111816406,
+        "controlled_high_ms": 3930,
+        "impact": [
+          -0.16,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.1927313804626465
+      },
+      {
+        "lane": 6,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1100,
+        "guard": 1,
+        "peak_mm": 89.27123260498047,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 4.2740278244018555
+      },
+      {
+        "lane": 7,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1550,
+        "guard": 1,
+        "peak_mm": 90.70590209960938,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.5234198570251465
+      },
+      {
+        "lane": 8,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1620,
+        "guard": 1,
+        "peak_mm": 91.40718078613281,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.4425368309021
+      },
+      {
+        "lane": 9,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1680,
+        "guard": 1,
+        "peak_mm": 91.69691467285156,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.475454330444336
+      },
+      {
+        "lane": 10,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1890,
+        "guard": 1,
+        "peak_mm": 93.11866760253906,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 0,
+        "peak_pitch_speed": 4.627583980560303
+      },
+      {
+        "lane": 11,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1130,
+        "guard": 8,
+        "peak_mm": 89.52750396728516,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 6,
+        "peak_pitch_speed": 6.219760894775391
+      },
+      {
+        "lane": 12,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1440,
+        "guard": 32,
+        "peak_mm": 89.20991516113281,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 4.583439826965332
+      },
+      {
+        "lane": 13,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1780,
+        "guard": 32,
+        "peak_mm": 88.42720031738281,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 4.659677028656006
+      },
+      {
+        "lane": 14,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1120,
+        "guard": 1,
+        "peak_mm": 90.00456237792969,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 4.791072368621826
+      },
+      {
+        "lane": 15,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2140,
+        "guard": 4,
+        "peak_mm": 88.10166931152344,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 5.008417129516602
+      },
+      {
+        "lane": 16,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3490,
+        "guard": 1,
+        "peak_mm": 90.91985321044922,
+        "controlled_high_ms": 10,
+        "impact": [
+          0.0,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.132496356964111
+      },
+      {
+        "lane": 17,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 3080,
+        "stand_start_ms": 2420,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.59918212890625,
+        "controlled_high_ms": 3830,
+        "impact": [
+          0.0,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.931302547454834
+      },
+      {
+        "lane": 18,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 3030,
+        "stand_start_ms": 2470,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.73529052734375,
+        "controlled_high_ms": 3780,
+        "impact": [
+          0.0,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.084455490112305
+      },
+      {
+        "lane": 19,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 86.0703125,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.814048767089844
+      },
+      {
+        "lane": 20,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 86.41744995117188,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.974470138549805
+      },
+      {
+        "lane": 21,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 87.00908660888672,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.124482154846191
+      },
+      {
+        "lane": 22,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 88.07975006103516,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 8.535216331481934
+      },
+      {
+        "lane": 23,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 88.38966369628906,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 8.330803871154785
+      },
+      {
+        "lane": 24,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 1,
+        "peak_mm": 89.08198547363281,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.251345634460449
+      },
+      {
+        "lane": 25,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 970,
+        "guard": 1,
+        "peak_mm": 89.57112121582031,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 6.410818099975586
+      },
+      {
+        "lane": 26,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 970,
+        "guard": 1,
+        "peak_mm": 89.85971069335938,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 6.398717880249023
+      },
+      {
+        "lane": 27,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1070,
+        "guard": 8,
+        "peak_mm": 90.70339965820312,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 6.104478359222412
+      }
+    ],
+    [
+      {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "capture_ms": null,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1050,
+        "guard": 8,
+        "peak_mm": 56.42422866821289,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 3.927152395248413
+      },
+      {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1810,
+        "guard": 1,
+        "peak_mm": 87.20111846923828,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 6,
+        "peak_pitch_speed": 5.882427215576172
+      },
+      {
+        "lane": 2,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2170,
+        "guard": 8,
+        "peak_mm": 87.03300476074219,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 0,
+        "peak_pitch_speed": 4.338074684143066
+      },
+      {
+        "lane": 3,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1330,
+        "guard": 1,
+        "peak_mm": 86.30925750732422,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.427255153656006
+      },
+      {
+        "lane": 4,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1120,
+        "guard": 16,
+        "peak_mm": 88.84708404541016,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.560629844665527
+      },
+      {
+        "lane": 5,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1760,
+        "guard": 4,
+        "peak_mm": 89.4879379272461,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.418506622314453
+      },
+      {
+        "lane": 6,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3070,
+        "guard": 1,
+        "peak_mm": 90.1181869506836,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.5588178634643555
+      },
+      {
+        "lane": 7,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1130,
+        "guard": 16,
+        "peak_mm": 90.3801498413086,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 0,
+        "peak_pitch_speed": 4.87073278427124
+      },
+      {
+        "lane": 8,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2530,
+        "guard": 1,
+        "peak_mm": 91.63014221191406,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.569939136505127
+      },
+      {
+        "lane": 9,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1880,
+        "guard": 1,
+        "peak_mm": 92.12854766845703,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 4.589508533477783
+      },
+      {
+        "lane": 10,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1750,
+        "guard": 1,
+        "peak_mm": 91.50916290283203,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.860917091369629
+      },
+      {
+        "lane": 11,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1180,
+        "guard": 1,
+        "peak_mm": 87.75131225585938,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 4.8912272453308105
+      },
+      {
+        "lane": 12,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2340,
+        "guard": 4,
+        "peak_mm": 87.41028594970703,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 4.848912715911865
+      },
+      {
+        "lane": 13,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 8,
+        "peak_mm": 86.38059997558594,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 6.176749229431152
+      },
+      {
+        "lane": 14,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1120,
+        "guard": 1,
+        "peak_mm": 87.60047149658203,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 4.921770095825195
+      },
+      {
+        "lane": 15,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1240,
+        "guard": 1,
+        "peak_mm": 86.28215026855469,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 5.6612348556518555
+      },
+      {
+        "lane": 16,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1940,
+        "guard": 1,
+        "peak_mm": 88.9200439453125,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.386577606201172
+      },
+      {
+        "lane": 17,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 3020,
+        "stand_start_ms": 2480,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.65374755859375,
+        "controlled_high_ms": 3770,
+        "impact": [
+          0.0,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 5.130486965179443
+      },
+      {
+        "lane": 18,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 87.41854095458984,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 5.497909069061279
+      },
+      {
+        "lane": 19,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 86.02440643310547,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.001252174377441
+      },
+      {
+        "lane": 20,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 86.29630279541016,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.137482643127441
+      },
+      {
+        "lane": 21,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 87.06636810302734,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.320512771606445
+      },
+      {
+        "lane": 22,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 950,
+        "guard": 1,
+        "peak_mm": 87.64785766601562,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 8.450491905212402
+      },
+      {
+        "lane": 23,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 970,
+        "guard": 1,
+        "peak_mm": 87.95491027832031,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.4371919631958
+      },
+      {
+        "lane": 24,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1090,
+        "guard": 8,
+        "peak_mm": 88.66297912597656,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 6,
+        "peak_pitch_speed": 7.489570617675781
+      },
+      {
+        "lane": 25,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 970,
+        "guard": 1,
+        "peak_mm": 89.32349395751953,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 7.328197002410889
+      },
+      {
+        "lane": 26,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1080,
+        "guard": 8,
+        "peak_mm": 89.69694519042969,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 7.881320476531982
+      },
+      {
+        "lane": 27,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1070,
+        "guard": 8,
+        "peak_mm": 90.18379211425781,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 6.228127479553223
+      }
+    ],
+    [
+      {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "capture_ms": null,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2400,
+        "guard": 34,
+        "peak_mm": 45.76191329956055,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 3.959434986114502
+      },
+      {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1230,
+        "guard": 8,
+        "peak_mm": 87.07010650634766,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.812065601348877
+      },
+      {
+        "lane": 2,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1770,
+        "guard": 32,
+        "peak_mm": 88.38777160644531,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.6273603439331055
+      },
+      {
+        "lane": 3,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1110,
+        "guard": 16,
+        "peak_mm": 88.56588745117188,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 4.9554314613342285
+      },
+      {
+        "lane": 4,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1020,
+        "guard": 16,
+        "peak_mm": 85.79236602783203,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 7,
+        "peak_pitch_speed": 5.181748390197754
+      },
+      {
+        "lane": 5,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1900,
+        "guard": 1,
+        "peak_mm": 88.54243469238281,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 0,
+        "peak_pitch_speed": 4.9033918380737305
+      },
+      {
+        "lane": 6,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1760,
+        "guard": 1,
+        "peak_mm": 87.86384582519531,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 5.122106552124023
+      },
+      {
+        "lane": 7,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1080,
+        "guard": 16,
+        "peak_mm": 86.70124053955078,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 5.507789134979248
+      },
+      {
+        "lane": 8,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2420,
+        "guard": 4,
+        "peak_mm": 89.73027801513672,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.036779880523682
+      },
+      {
+        "lane": 9,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2130,
+        "guard": 8,
+        "peak_mm": 88.70743560791016,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 5.151808738708496
+      },
+      {
+        "lane": 10,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1090,
+        "guard": 17,
+        "peak_mm": 87.60214233398438,
+        "controlled_high_ms": 0,
+        "impact": [
+          -0.16,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.524868011474609
+      },
+      {
+        "lane": 11,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 3010,
+        "stand_start_ms": 2490,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 152.0019989013672,
+        "controlled_high_ms": 3760,
+        "impact": [
+          0.0,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.399184703826904
+      },
+      {
+        "lane": 12,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1920,
+        "guard": 1,
+        "peak_mm": 85.0345458984375,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 5.520427703857422
+      },
+      {
+        "lane": 13,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1050,
+        "guard": 1,
+        "peak_mm": 86.24414825439453,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 7,
+        "peak_pitch_speed": 7.096170902252197
+      },
+      {
+        "lane": 14,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2050,
+        "guard": 8,
+        "peak_mm": 86.62174987792969,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 5.625212669372559
+      },
+      {
+        "lane": 15,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1080,
+        "guard": 16,
+        "peak_mm": 87.76952362060547,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 7,
+        "peak_pitch_speed": 6.065073490142822
+      },
+      {
+        "lane": 16,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 3090,
+        "stand_start_ms": 2410,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.88661193847656,
+        "controlled_high_ms": 3840,
+        "impact": [
+          0.0,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 5.903024196624756
+      },
+      {
+        "lane": 17,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1700,
+        "guard": 1,
+        "peak_mm": 88.40496826171875,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 1,
+        "peak_pitch_speed": 5.840668201446533
+      },
+      {
+        "lane": 18,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1470,
+        "guard": 16,
+        "peak_mm": 89.40193176269531,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.0,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 0,
+        "peak_pitch_speed": 6.203803062438965
+      },
+      {
+        "lane": 19,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 1,
+        "peak_mm": 87.95558166503906,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.480998039245605
+      },
+      {
+        "lane": 20,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 1,
+        "peak_mm": 88.11206817626953,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.677333831787109
+      },
+      {
+        "lane": 21,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 1,
+        "peak_mm": 87.30908966064453,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          -0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 5,
+        "peak_pitch_speed": 7.976816654205322
+      },
+      {
+        "lane": 22,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 1,
+        "peak_mm": 88.54920959472656,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          -0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 8.548935890197754
+      },
+      {
+        "lane": 23,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 960,
+        "guard": 1,
+        "peak_mm": 88.21044921875,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          0.0
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.7722249031066895
+      },
+      {
+        "lane": 24,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1200,
+        "guard": 1,
+        "peak_mm": 87.53559112548828,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.0,
+          0.26
+        ],
+        "dual_unload_ticks": 2,
+        "peak_pitch_speed": 7.9415974617004395
+      },
+      {
+        "lane": 25,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 970,
+        "guard": 1,
+        "peak_mm": 89.1143798828125,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          -0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.73764181137085
+      },
+      {
+        "lane": 26,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1070,
+        "guard": 8,
+        "peak_mm": 88.7353744506836,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          0.0
+        ],
+        "dual_unload_ticks": 3,
+        "peak_pitch_speed": 7.7410502433776855
+      },
+      {
+        "lane": 27,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": false,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1080,
+        "guard": 8,
+        "peak_mm": 87.9488754272461,
+        "controlled_high_ms": 0,
+        "impact": [
+          0.16,
+          0.16,
+          0.26
+        ],
+        "dual_unload_ticks": 4,
+        "peak_pitch_speed": 7.529319763183594
+      }
+    ]
+  ],
+  "ranked": [
+    {
+      "impact": [
+        0.0,
+        0.16,
+        0.0
+      ],
+      "passes": 2,
+      "stand_ms": [
+        3080,
+        3020,
+        0
+      ],
+      "controlled_high_ms": 7600,
+      "unload_ticks": 4
+    },
+    {
+      "impact": [
+        -0.16,
+        0.0,
+        -0.26
+      ],
+      "passes": 1,
+      "stand_ms": [
+        3170,
+        0,
+        0
+      ],
+      "controlled_high_ms": 3930,
+      "unload_ticks": 2
+    },
+    {
+      "impact": [
+        0.0,
+        0.16,
+        -0.26
+      ],
+      "passes": 1,
+      "stand_ms": [
+        0,
+        0,
+        3090
+      ],
+      "controlled_high_ms": 3850,
+      "unload_ticks": 5
+    },
+    {
+      "impact": [
+        0.0,
+        0.16,
+        0.26
+      ],
+      "passes": 1,
+      "stand_ms": [
+        3030,
+        0,
+        0
+      ],
+      "controlled_high_ms": 3780,
+      "unload_ticks": 3
+    },
+    {
+      "impact": [
+        0.0,
+        -0.16,
+        -0.26
+      ],
+      "passes": 1,
+      "stand_ms": [
+        0,
+        0,
+        3010
+      ],
+      "controlled_high_ms": 3760,
+      "unload_ticks": 13
+    },
+    {
+      "impact": [
+        -0.16,
+        -0.16,
+        -0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 3
+    },
+    {
+      "impact": [
+        -0.16,
+        0.16,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 3
+    },
+    {
+      "impact": [
+        -0.16,
+        -0.16,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 4
+    },
+    {
+      "impact": [
+        -0.16,
+        0.0,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 4
+    },
+    {
+      "impact": [
+        -0.16,
+        0.16,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 5
+    },
+    {
+      "impact": [
+        -0.16,
+        0.16,
+        -0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 6
+    },
+    {
+      "impact": [
+        -0.16,
+        0.0,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 8
+    },
+    {
+      "impact": [
+        -0.16,
+        -0.16,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 9
+    },
+    {
+      "impact": [
+        0.0,
+        0.0,
+        -0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 9
+    },
+    {
+      "impact": [
+        0.16,
+        0.0,
+        -0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 10
+    },
+    {
+      "impact": [
+        0.16,
+        0.0,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 11
+    },
+    {
+      "impact": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 12
+    },
+    {
+      "impact": [
+        0.0,
+        -0.16,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 12
+    },
+    {
+      "impact": [
+        0.16,
+        -0.16,
+        -0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 12
+    },
+    {
+      "impact": [
+        0.16,
+        -0.16,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 12
+    },
+    {
+      "impact": [
+        0.16,
+        0.0,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 12
+    },
+    {
+      "impact": [
+        0.16,
+        -0.16,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 13
+    },
+    {
+      "impact": [
+        0.16,
+        0.16,
+        0.0
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 13
+    },
+    {
+      "impact": [
+        0.16,
+        0.16,
+        -0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 14
+    },
+    {
+      "impact": [
+        0.16,
+        0.16,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 14
+    },
+    {
+      "impact": [
+        0.0,
+        0.0,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 15
+    },
+    {
+      "impact": [
+        0.0,
+        -0.16,
+        0.26
+      ],
+      "passes": 0,
+      "stand_ms": [
+        0,
+        0,
+        0
+      ],
+      "controlled_high_ms": 0,
+      "unload_ticks": 16
+    }
+  ]
+}

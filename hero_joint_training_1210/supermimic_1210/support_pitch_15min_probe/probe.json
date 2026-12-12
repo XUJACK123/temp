@@ -1,0 +1,1410 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "fresh_snapshots": 28,
+  "late_pool": 28,
+  "low_pool": 33,
+  "seats": {
+    "2": 15,
+    "1": 9,
+    "3": 4
+  },
+  "probed": 16,
+  "improved": 13,
+  "branches": [
+    {
+      "event": {
+        "seed": 509017,
+        "case": 12,
+        "seat": 1,
+        "phase": "pre_loss",
+        "start_ms": 870,
+        "height_mm": 85.08850336074829,
+        "pitch_deg": 1.3640395402908325,
+        "pitch_rate": -7.539358735084534
+      },
+      "improved": [
+        "knee_-0.12",
+        "hip_and_knee_-0.12",
+        "hip_and_knee_-0.06"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.4754867553711,
+          "mean_projected_pitch_deg": 45.957618713378906
+        },
+        "original_b": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.4754867553711,
+          "mean_projected_pitch_deg": 45.957698822021484
+        },
+        "hip_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.48896789550781,
+          "mean_projected_pitch_deg": 45.84613037109375
+        },
+        "hip_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.48896789550781,
+          "mean_projected_pitch_deg": 45.86096954345703
+        },
+        "hip_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.44200134277344,
+          "mean_projected_pitch_deg": 46.13679885864258
+        },
+        "hip_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.40509796142578,
+          "mean_projected_pitch_deg": 46.777252197265625
+        },
+        "knee_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.45272827148438,
+          "mean_projected_pitch_deg": 42.678672790527344
+        },
+        "knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.46638488769531,
+          "mean_projected_pitch_deg": 44.17420959472656
+        },
+        "knee_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 76.47340393066406,
+          "mean_projected_pitch_deg": 46.4105339050293
+        },
+        "knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.4710922241211,
+          "mean_projected_pitch_deg": 46.37533950805664
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 76.49454498291016,
+          "mean_projected_pitch_deg": 42.558135986328125
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.49174499511719,
+          "mean_projected_pitch_deg": 43.77094268798828
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.44063568115234,
+          "mean_projected_pitch_deg": 46.916648864746094
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 76.40058135986328,
+          "mean_projected_pitch_deg": 47.72187042236328
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509017,
+        "case": 27,
+        "seat": 1,
+        "phase": "pre_loss",
+        "start_ms": 870,
+        "height_mm": 84.99364852905273,
+        "pitch_deg": -1.7125219106674194,
+        "pitch_rate": -5.289129018783569
+      },
+      "improved": [
+        "hip_and_knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.86723327636719,
+          "mean_projected_pitch_deg": 45.277015686035156
+        },
+        "original_b": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.86723327636719,
+          "mean_projected_pitch_deg": 45.40105438232422
+        },
+        "hip_-0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.9395751953125,
+          "mean_projected_pitch_deg": 46.08868408203125
+        },
+        "hip_-0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 80.90933990478516,
+          "mean_projected_pitch_deg": 44.76009750366211
+        },
+        "hip_+0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.82466125488281,
+          "mean_projected_pitch_deg": 46.88407516479492
+        },
+        "hip_+0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.79960632324219,
+          "mean_projected_pitch_deg": 45.52229309082031
+        },
+        "knee_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 41.76365661621094
+        },
+        "knee_-0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.85696411132812,
+          "mean_projected_pitch_deg": 43.98053741455078
+        },
+        "knee_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 80.86509704589844,
+          "mean_projected_pitch_deg": 45.740562438964844
+        },
+        "knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 80.86353302001953,
+          "mean_projected_pitch_deg": 45.84825897216797
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.92034149169922,
+          "mean_projected_pitch_deg": 42.99198913574219
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 80.89864349365234,
+          "mean_projected_pitch_deg": 43.366722106933594
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 80.82238006591797,
+          "mean_projected_pitch_deg": 47.952388763427734
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 80.79444122314453,
+          "mean_projected_pitch_deg": 47.40129089355469
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509011,
+        "case": 12,
+        "seat": 1,
+        "phase": "pre_loss",
+        "start_ms": 890,
+        "height_mm": 80.19195795059204,
+        "pitch_deg": -0.945824146270752,
+        "pitch_rate": -8.199324607849121
+      },
+      "improved": [
+        "knee_-0.12",
+        "hip_and_knee_-0.12",
+        "hip_and_knee_-0.06"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.60135650634766,
+          "mean_projected_pitch_deg": 47.87843322753906
+        },
+        "original_b": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.60135650634766,
+          "mean_projected_pitch_deg": 47.878440856933594
+        },
+        "hip_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.61006164550781,
+          "mean_projected_pitch_deg": 47.65721130371094
+        },
+        "hip_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.60973358154297,
+          "mean_projected_pitch_deg": 47.58914566040039
+        },
+        "hip_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.5927734375,
+          "mean_projected_pitch_deg": 48.123878479003906
+        },
+        "hip_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.58478546142578,
+          "mean_projected_pitch_deg": 46.49652099609375
+        },
+        "knee_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.61156463623047,
+          "mean_projected_pitch_deg": 43.66612243652344
+        },
+        "knee_-0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 70.60494995117188,
+          "mean_projected_pitch_deg": 45.88478088378906
+        },
+        "knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.59800720214844,
+          "mean_projected_pitch_deg": 49.6710319519043
+        },
+        "knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.60063934326172,
+          "mean_projected_pitch_deg": 49.768760681152344
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.62055206298828,
+          "mean_projected_pitch_deg": 43.394466400146484
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.61347198486328,
+          "mean_projected_pitch_deg": 45.27178192138672
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.58924102783203,
+          "mean_projected_pitch_deg": 48.63240432739258
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 70.58383178710938,
+          "mean_projected_pitch_deg": 46.78141403198242
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509017,
+        "case": 18,
+        "seat": 1,
+        "phase": "pre_loss",
+        "start_ms": 940,
+        "height_mm": 80.7909369468689,
+        "pitch_deg": -6.289352893829346,
+        "pitch_rate": -8.280196189880371
+      },
+      "improved": [
+        "hip_and_knee_-0.12",
+        "hip_and_knee_+0.06"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 26.242435455322266,
+          "mean_projected_pitch_deg": 35.86677932739258
+        },
+        "original_b": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 26.242345809936523,
+          "mean_projected_pitch_deg": 35.86656951904297
+        },
+        "hip_-0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 28.365432739257812,
+          "mean_projected_pitch_deg": 33.96927261352539
+        },
+        "hip_-0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 27.499557495117188,
+          "mean_projected_pitch_deg": 34.84352111816406
+        },
+        "hip_+0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 25.013446807861328,
+          "mean_projected_pitch_deg": 35.49331283569336
+        },
+        "hip_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 36.9769172668457
+        },
+        "knee_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 35.212303161621094
+        },
+        "knee_-0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 71.86370086669922,
+          "mean_projected_pitch_deg": 35.45100402832031
+        },
+        "knee_+0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 54.10331344604492,
+          "mean_projected_pitch_deg": 36.578102111816406
+        },
+        "knee_+0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 54.11194610595703,
+          "mean_projected_pitch_deg": 36.85328674316406
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 71.89977264404297,
+          "mean_projected_pitch_deg": 32.70513916015625
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 27.266979217529297,
+          "mean_projected_pitch_deg": 34.02503204345703
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 25.083362579345703,
+          "mean_projected_pitch_deg": 32.96213912963867
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 53.374420166015625,
+          "mean_projected_pitch_deg": 34.13371276855469
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509011,
+        "case": 18,
+        "seat": 1,
+        "phase": "pre_loss",
+        "start_ms": 970,
+        "height_mm": 89.71368074417114,
+        "pitch_deg": 2.3952925205230713,
+        "pitch_rate": 12.682703733444214
+      },
+      "improved": [
+        "hip_+0.12",
+        "hip_and_knee_+0.06",
+        "hip_and_knee_+0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 37.044551849365234
+        },
+        "original_b": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 37.044586181640625
+        },
+        "hip_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 40.46352767944336
+        },
+        "hip_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 38.96623992919922
+        },
+        "hip_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 35.30119323730469
+        },
+        "hip_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 33.585693359375
+        },
+        "knee_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 37.06925964355469
+        },
+        "knee_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 37.18754577636719
+        },
+        "knee_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 36.66681671142578
+        },
+        "knee_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 36.28539276123047
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 39.338096618652344
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 38.80079650878906
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 34.9361572265625
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 32.441986083984375
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509011,
+        "case": 21,
+        "seat": 1,
+        "phase": "pre_loss",
+        "start_ms": 1100,
+        "height_mm": 70.22942304611206,
+        "pitch_deg": -0.6991513967514038,
+        "pitch_rate": -7.607784271240234
+      },
+      "improved": [],
+      "branches": {
+        "original_a": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 8.457651138305664
+        },
+        "original_b": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 8.457447052001953
+        },
+        "hip_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 8.372845649719238
+        },
+        "hip_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 8.372854232788086
+        },
+        "hip_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 9.07177734375
+        },
+        "hip_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 10.645832061767578
+        },
+        "knee_-0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 67.06775665283203,
+          "mean_projected_pitch_deg": 7.031110763549805
+        },
+        "knee_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 7.45127010345459
+        },
+        "knee_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 9.578130722045898
+        },
+        "knee_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 10.085630416870117
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 67.06775665283203,
+          "mean_projected_pitch_deg": 6.73195743560791
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 7.348017692565918
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 10.20102596282959
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 10.919835090637207
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509017,
+        "case": 1,
+        "seat": 2,
+        "phase": "pre_loss",
+        "start_ms": 810,
+        "height_mm": 76.47066116333008,
+        "pitch_deg": -1.83279550075531,
+        "pitch_rate": -7.5597816705703735
+      },
+      "improved": [
+        "knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.74388122558594,
+          "mean_projected_pitch_deg": 44.24346923828125
+        },
+        "original_b": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.74388122558594,
+          "mean_projected_pitch_deg": 44.24358367919922
+        },
+        "hip_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.75558471679688,
+          "mean_projected_pitch_deg": 44.68209457397461
+        },
+        "hip_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.75516510009766,
+          "mean_projected_pitch_deg": 44.56822204589844
+        },
+        "hip_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.73301696777344,
+          "mean_projected_pitch_deg": 44.370361328125
+        },
+        "hip_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.7219467163086,
+          "mean_projected_pitch_deg": 44.496551513671875
+        },
+        "knee_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.75862121582031,
+          "mean_projected_pitch_deg": 40.487300872802734
+        },
+        "knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.75125122070312,
+          "mean_projected_pitch_deg": 42.78734588623047
+        },
+        "knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.74010467529297,
+          "mean_projected_pitch_deg": 45.6093635559082
+        },
+        "knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.73766326904297,
+          "mean_projected_pitch_deg": 45.62345504760742
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.769775390625,
+          "mean_projected_pitch_deg": 40.0117073059082
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.76222229003906,
+          "mean_projected_pitch_deg": 42.344520568847656
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.72933959960938,
+          "mean_projected_pitch_deg": 45.774803161621094
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 66.71595764160156,
+          "mean_projected_pitch_deg": 45.72831726074219
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509011,
+        "case": 10,
+        "seat": 2,
+        "phase": "pre_loss",
+        "start_ms": 830,
+        "height_mm": 84.26110744476318,
+        "pitch_deg": 2.2392523288726807,
+        "pitch_rate": -7.973079085350037
+      },
+      "improved": [
+        "hip_and_knee_+0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.37537384033203,
+          "mean_projected_pitch_deg": 41.173500061035156
+        },
+        "original_b": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.3753433227539,
+          "mean_projected_pitch_deg": 41.17340850830078
+        },
+        "hip_-0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.38617706298828,
+          "mean_projected_pitch_deg": 41.85708999633789
+        },
+        "hip_-0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.38304138183594,
+          "mean_projected_pitch_deg": 41.7789306640625
+        },
+        "hip_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.35051727294922,
+          "mean_projected_pitch_deg": 39.87501525878906
+        },
+        "hip_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.31949615478516,
+          "mean_projected_pitch_deg": 39.26261901855469
+        },
+        "knee_-0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.35494995117188,
+          "mean_projected_pitch_deg": 40.87647247314453
+        },
+        "knee_-0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.36431884765625,
+          "mean_projected_pitch_deg": 41.51695251464844
+        },
+        "knee_+0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.37928009033203,
+          "mean_projected_pitch_deg": 41.446022033691406
+        },
+        "knee_+0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.38439178466797,
+          "mean_projected_pitch_deg": 41.635231018066406
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.3785629272461,
+          "mean_projected_pitch_deg": 42.06680679321289
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 73.37540435791016,
+          "mean_projected_pitch_deg": 42.53343963623047
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.35609436035156,
+          "mean_projected_pitch_deg": 40.493125915527344
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.33035278320312,
+          "mean_projected_pitch_deg": 39.09504699707031
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509011,
+        "case": 34,
+        "seat": 2,
+        "phase": "pre_loss",
+        "start_ms": 840,
+        "height_mm": 59.79008674621582,
+        "pitch_deg": -8.101675987243652,
+        "pitch_rate": -9.984058737754822
+      },
+      "improved": [
+        "knee_-0.12",
+        "hip_and_knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.98626708984375,
+          "mean_projected_pitch_deg": 40.116127014160156
+        },
+        "original_b": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.98626708984375,
+          "mean_projected_pitch_deg": 40.116111755371094
+        },
+        "hip_-0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 47.00054168701172,
+          "mean_projected_pitch_deg": 40.37646484375
+        },
+        "hip_-0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.9989013671875,
+          "mean_projected_pitch_deg": 40.27107620239258
+        },
+        "hip_+0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.97367477416992,
+          "mean_projected_pitch_deg": 40.396446228027344
+        },
+        "hip_+0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.96112823486328,
+          "mean_projected_pitch_deg": 39.66082000732422
+        },
+        "knee_-0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.97440719604492,
+          "mean_projected_pitch_deg": 38.09954833984375
+        },
+        "knee_-0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.98027801513672,
+          "mean_projected_pitch_deg": 38.77622604370117
+        },
+        "knee_+0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.993927001953125,
+          "mean_projected_pitch_deg": 40.826229095458984
+        },
+        "knee_+0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.99654769897461,
+          "mean_projected_pitch_deg": 41.27265167236328
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.98853302001953,
+          "mean_projected_pitch_deg": 37.864524841308594
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.99291229248047,
+          "mean_projected_pitch_deg": 38.958946228027344
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.98134994506836,
+          "mean_projected_pitch_deg": 39.892276763916016
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 46.97140884399414,
+          "mean_projected_pitch_deg": 40.39046859741211
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509013,
+        "case": 1,
+        "seat": 2,
+        "phase": "pre_loss",
+        "start_ms": 860,
+        "height_mm": 62.422603368759155,
+        "pitch_deg": -5.133930683135986,
+        "pitch_rate": -5.399103164672852
+      },
+      "improved": [
+        "knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 33.94099426269531
+        },
+        "original_b": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 33.94102478027344
+        },
+        "hip_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 33.919578552246094
+        },
+        "hip_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 33.749916076660156
+        },
+        "hip_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 33.22344207763672
+        },
+        "hip_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 32.90739059448242
+        },
+        "knee_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 31.80763053894043
+        },
+        "knee_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 32.8828239440918
+        },
+        "knee_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 34.721126556396484
+        },
+        "knee_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 34.87040710449219
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 32.066410064697266
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 32.9084587097168
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 34.43161392211914
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 0.0,
+          "supported_peak_mm": 0.0,
+          "mean_projected_pitch_deg": 34.12078857421875
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509013,
+        "case": 25,
+        "seat": 2,
+        "phase": "pre_loss",
+        "start_ms": 870,
+        "height_mm": 84.69610214233398,
+        "pitch_deg": 2.03570818901062,
+        "pitch_rate": -8.354600071907043
+      },
+      "improved": [
+        "knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.93108367919922,
+          "mean_projected_pitch_deg": 42.537384033203125
+        },
+        "original_b": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.93108367919922,
+          "mean_projected_pitch_deg": 42.55054473876953
+        },
+        "hip_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 74.0022964477539,
+          "mean_projected_pitch_deg": 42.52699279785156
+        },
+        "hip_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.9726333618164,
+          "mean_projected_pitch_deg": 42.623863220214844
+        },
+        "hip_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 73.8902816772461,
+          "mean_projected_pitch_deg": 42.169464111328125
+        },
+        "hip_+0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 73.84867858886719,
+          "mean_projected_pitch_deg": 41.8138542175293
+        },
+        "knee_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.90353393554688,
+          "mean_projected_pitch_deg": 39.623138427734375
+        },
+        "knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.91764068603516,
+          "mean_projected_pitch_deg": 40.95052719116211
+        },
+        "knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.92939758300781,
+          "mean_projected_pitch_deg": 44.289398193359375
+        },
+        "knee_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.92642211914062,
+          "mean_projected_pitch_deg": 44.930274963378906
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 73.97412109375,
+          "mean_projected_pitch_deg": 39.73480987548828
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 73.95848846435547,
+          "mean_projected_pitch_deg": 41.146385192871094
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 73.88868713378906,
+          "mean_projected_pitch_deg": 43.299522399902344
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 73.84400177001953,
+          "mean_projected_pitch_deg": 43.286563873291016
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509013,
+        "case": 28,
+        "seat": 2,
+        "phase": "pre_loss",
+        "start_ms": 880,
+        "height_mm": 76.6528844833374,
+        "pitch_deg": -1.9530353546142578,
+        "pitch_rate": -8.014718890190125
+      },
+      "improved": [
+        "knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 66.32681274414062,
+          "mean_projected_pitch_deg": 41.91615295410156
+        },
+        "original_b": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 66.32681274414062,
+          "mean_projected_pitch_deg": 41.9161262512207
+        },
+        "hip_-0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.3829574584961,
+          "mean_projected_pitch_deg": 41.74394989013672
+        },
+        "hip_-0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.35771942138672,
+          "mean_projected_pitch_deg": 41.65857696533203
+        },
+        "hip_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.30193328857422,
+          "mean_projected_pitch_deg": 41.980255126953125
+        },
+        "hip_+0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.27726745605469,
+          "mean_projected_pitch_deg": 41.388328552246094
+        },
+        "knee_-0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.32978057861328,
+          "mean_projected_pitch_deg": 39.80299377441406
+        },
+        "knee_-0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.32836151123047,
+          "mean_projected_pitch_deg": 41.01259994506836
+        },
+        "knee_+0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.31758880615234,
+          "mean_projected_pitch_deg": 42.29932403564453
+        },
+        "knee_+0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.3142318725586,
+          "mean_projected_pitch_deg": 42.43458557128906
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 10.0,
+          "supported_peak_mm": 66.38223266601562,
+          "mean_projected_pitch_deg": 39.62271499633789
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.35382843017578,
+          "mean_projected_pitch_deg": 41.06279373168945
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 20.0,
+          "supported_peak_mm": 66.28939819335938,
+          "mean_projected_pitch_deg": 42.358375549316406
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 66.25572204589844,
+          "mean_projected_pitch_deg": 42.13388442993164
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509017,
+        "case": 23,
+        "seat": 3,
+        "phase": "pre_loss",
+        "start_ms": 830,
+        "height_mm": 91.45167469978333,
+        "pitch_deg": 1.1661450862884521,
+        "pitch_rate": -7.076374888420105
+      },
+      "improved": [
+        "hip_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 97.20765686035156,
+          "mean_projected_pitch_deg": 12.94265365600586
+        },
+        "original_b": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 97.20760345458984,
+          "mean_projected_pitch_deg": 12.942655563354492
+        },
+        "hip_-0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 106.26175689697266,
+          "mean_projected_pitch_deg": 10.814983367919922
+        },
+        "hip_-0.06": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 103.74552917480469,
+          "mean_projected_pitch_deg": 11.283221244812012
+        },
+        "hip_+0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 88.19561004638672,
+          "mean_projected_pitch_deg": 16.810869216918945
+        },
+        "hip_+0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 88.16304779052734,
+          "mean_projected_pitch_deg": 21.771759033203125
+        },
+        "knee_-0.12": {
+          "supported_ms": 30.0,
+          "supported_peak_mm": 88.22042083740234,
+          "mean_projected_pitch_deg": 16.371532440185547
+        },
+        "knee_-0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 88.21587371826172,
+          "mean_projected_pitch_deg": 14.046796798706055
+        },
+        "knee_+0.06": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 97.85958862304688,
+          "mean_projected_pitch_deg": 13.811502456665039
+        },
+        "knee_+0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 98.10738372802734,
+          "mean_projected_pitch_deg": 13.9803466796875
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 90.04457092285156,
+          "mean_projected_pitch_deg": 8.936176300048828
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 95.0083236694336,
+          "mean_projected_pitch_deg": 10.225322723388672
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 88.70406341552734,
+          "mean_projected_pitch_deg": 16.507923126220703
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 88.17633819580078,
+          "mean_projected_pitch_deg": 20.90648651123047
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509017,
+        "case": 29,
+        "seat": 3,
+        "phase": "pre_loss",
+        "start_ms": 860,
+        "height_mm": 73.93609285354614,
+        "pitch_deg": -0.9846497774124146,
+        "pitch_rate": -6.661137342453003
+      },
+      "improved": [
+        "knee_-0.12",
+        "hip_and_knee_-0.12"
+      ],
+      "branches": {
+        "original_a": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.36762237548828,
+          "mean_projected_pitch_deg": 36.462886810302734
+        },
+        "original_b": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.36762237548828,
+          "mean_projected_pitch_deg": 36.46263885498047
+        },
+        "hip_-0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 64.3842544555664,
+          "mean_projected_pitch_deg": 36.17941665649414
+        },
+        "hip_-0.06": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 64.38047790527344,
+          "mean_projected_pitch_deg": 36.152034759521484
+        },
+        "hip_+0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.35466766357422,
+          "mean_projected_pitch_deg": 36.741966247558594
+        },
+        "hip_+0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.34149932861328,
+          "mean_projected_pitch_deg": 37.33567428588867
+        },
+        "knee_-0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 64.36006927490234,
+          "mean_projected_pitch_deg": 34.048484802246094
+        },
+        "knee_-0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.3638687133789,
+          "mean_projected_pitch_deg": 35.18765640258789
+        },
+        "knee_+0.06": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.37443542480469,
+          "mean_projected_pitch_deg": 37.14760208129883
+        },
+        "knee_+0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.37826538085938,
+          "mean_projected_pitch_deg": 37.2586669921875
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 64.37689971923828,
+          "mean_projected_pitch_deg": 33.77881622314453
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 64.37680053710938,
+          "mean_projected_pitch_deg": 34.94676208496094
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 40.0,
+          "supported_peak_mm": 64.36148071289062,
+          "mean_projected_pitch_deg": 37.38106155395508
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 64.3523941040039,
+          "mean_projected_pitch_deg": 38.47504806518555
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509017,
+        "case": 8,
+        "seat": 3,
+        "phase": "pre_loss",
+        "start_ms": 880,
+        "height_mm": 62.43672966957092,
+        "pitch_deg": -4.030155658721924,
+        "pitch_rate": -6.0271912813186646
+      },
+      "improved": [],
+      "branches": {
+        "original_a": {
+          "supported_ms": 100.0,
+          "supported_peak_mm": 94.4498062133789,
+          "mean_projected_pitch_deg": 17.933692932128906
+        },
+        "original_b": {
+          "supported_ms": 100.0,
+          "supported_peak_mm": 94.44970703125,
+          "mean_projected_pitch_deg": 17.93368911743164
+        },
+        "hip_-0.12": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 76.16883850097656,
+          "mean_projected_pitch_deg": 17.04779624938965
+        },
+        "hip_-0.06": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 76.07199096679688,
+          "mean_projected_pitch_deg": 17.096725463867188
+        },
+        "hip_+0.06": {
+          "supported_ms": 70.0,
+          "supported_peak_mm": 54.08506393432617,
+          "mean_projected_pitch_deg": 19.19792938232422
+        },
+        "hip_+0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 54.074703216552734,
+          "mean_projected_pitch_deg": 20.190933227539062
+        },
+        "knee_-0.12": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 63.887107849121094,
+          "mean_projected_pitch_deg": 16.943103790283203
+        },
+        "knee_-0.06": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 82.0971450805664,
+          "mean_projected_pitch_deg": 17.60884666442871
+        },
+        "knee_+0.06": {
+          "supported_ms": 100.0,
+          "supported_peak_mm": 90.30853271484375,
+          "mean_projected_pitch_deg": 18.3649845123291
+        },
+        "knee_+0.12": {
+          "supported_ms": 100.0,
+          "supported_peak_mm": 89.981689453125,
+          "mean_projected_pitch_deg": 18.36754608154297
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 87.22288513183594,
+          "mean_projected_pitch_deg": 16.46294403076172
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 81.36412811279297,
+          "mean_projected_pitch_deg": 16.520061492919922
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 71.81723022460938,
+          "mean_projected_pitch_deg": 19.589141845703125
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 67.79524993896484,
+          "mean_projected_pitch_deg": 20.817739486694336
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 509011,
+        "case": 2,
+        "seat": 3,
+        "phase": "pre_loss",
+        "start_ms": 930,
+        "height_mm": 66.4207935333252,
+        "pitch_deg": -4.337468147277832,
+        "pitch_rate": -5.12403130531311
+      },
+      "improved": [],
+      "branches": {
+        "original_a": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 108.27981567382812,
+          "mean_projected_pitch_deg": 14.058095932006836
+        },
+        "original_b": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 108.27982330322266,
+          "mean_projected_pitch_deg": 14.058063507080078
+        },
+        "hip_-0.12": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 119.65348815917969,
+          "mean_projected_pitch_deg": 14.56200885772705
+        },
+        "hip_-0.06": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 119.75066375732422,
+          "mean_projected_pitch_deg": 14.621917724609375
+        },
+        "hip_+0.06": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 110.67687225341797,
+          "mean_projected_pitch_deg": 13.244064331054688
+        },
+        "hip_+0.12": {
+          "supported_ms": 50.0,
+          "supported_peak_mm": 76.3497085571289,
+          "mean_projected_pitch_deg": 13.607778549194336
+        },
+        "knee_-0.12": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 96.83879852294922,
+          "mean_projected_pitch_deg": 18.640499114990234
+        },
+        "knee_-0.06": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 110.0723648071289,
+          "mean_projected_pitch_deg": 16.737632751464844
+        },
+        "knee_+0.06": {
+          "supported_ms": 80.0,
+          "supported_peak_mm": 116.96906280517578,
+          "mean_projected_pitch_deg": 12.443492889404297
+        },
+        "knee_+0.12": {
+          "supported_ms": 90.0,
+          "supported_peak_mm": 121.03035736083984,
+          "mean_projected_pitch_deg": 12.122599601745605
+        },
+        "hip_and_knee_-0.12": {
+          "supported_ms": 60.0,
+          "supported_peak_mm": 99.309814453125,
+          "mean_projected_pitch_deg": 19.796749114990234
+        },
+        "hip_and_knee_-0.06": {
+          "supported_ms": 70.0,
+          "supported_peak_mm": 96.35600280761719,
+          "mean_projected_pitch_deg": 17.326757431030273
+        },
+        "hip_and_knee_+0.06": {
+          "supported_ms": 70.0,
+          "supported_peak_mm": 121.32793426513672,
+          "mean_projected_pitch_deg": 11.863519668579102
+        },
+        "hip_and_knee_+0.12": {
+          "supported_ms": 70.0,
+          "supported_peak_mm": 122.04564666748047,
+          "mean_projected_pitch_deg": 12.157179832458496
+        }
+      }
+    }
+  ]
+}

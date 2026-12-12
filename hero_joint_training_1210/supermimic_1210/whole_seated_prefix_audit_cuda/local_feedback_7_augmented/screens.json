@@ -1,0 +1,1522 @@
+{
+  "resets": [
+    [
+      {
+        "settings": [
+          0.0,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2440,
+        "guard": 17,
+        "peak_mm": 89.15509033203125,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2430,
+        "guard": 1,
+        "peak_mm": 88.13114166259766,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3160,
+        "guard": 17,
+        "peak_mm": 87.56817626953125,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3150,
+        "guard": 1,
+        "peak_mm": 88.70889282226562,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 87.67784881591797,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 88.43189239501953,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1640,
+        "guard": 32,
+        "peak_mm": 92.30111694335938,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1430,
+        "guard": 8,
+        "peak_mm": 90.00818634033203,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1520,
+        "guard": 8,
+        "peak_mm": 89.68528747558594,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1970,
+        "guard": 4,
+        "peak_mm": 92.0414810180664,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1970,
+        "guard": 4,
+        "peak_mm": 90.90623474121094,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1510,
+        "guard": 8,
+        "peak_mm": 89.72119140625,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1180,
+        "guard": 1,
+        "peak_mm": 92.56519317626953,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1460,
+        "guard": 1,
+        "peak_mm": 92.4609603881836,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.90367126464844,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2510,
+        "guard": 1,
+        "peak_mm": 129.5022735595703,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2030,
+        "guard": 4,
+        "peak_mm": 117.78154754638672,
+        "controlled_high_ms": 130
+      },
+      {
+        "settings": [
+          0.85,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 90.80320739746094,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 92.3663558959961,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 90.7556381225586,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 93.58926391601562,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 90.79137420654297,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2090,
+        "guard": 4,
+        "peak_mm": 93.29348754882812,
+        "controlled_high_ms": 230
+      },
+      {
+        "settings": [
+          1.0,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 87.5674057006836,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 90.7966079711914,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.9210433959961,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2160,
+        "guard": 4,
+        "peak_mm": 91.61284637451172,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 92.57769775390625,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1400,
+        "guard": 1,
+        "peak_mm": 87.27568054199219,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1310,
+        "guard": 1,
+        "peak_mm": 89.98578643798828,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 83.33531188964844,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1150,
+        "guard": 1,
+        "peak_mm": 86.28050994873047,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1460,
+        "guard": 1,
+        "peak_mm": 85.0840072631836,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1500,
+        "guard": 8,
+        "peak_mm": 93.26725006103516,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1520,
+        "guard": 1,
+        "peak_mm": 88.10298156738281,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1490,
+        "guard": 8,
+        "peak_mm": 83.17890930175781,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "settings": [
+          0.0,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2440,
+        "guard": 17,
+        "peak_mm": 87.94864654541016,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2410,
+        "guard": 1,
+        "peak_mm": 87.62017059326172,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3170,
+        "guard": 17,
+        "peak_mm": 89.2736587524414,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3150,
+        "guard": 16,
+        "peak_mm": 89.41030883789062,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 91.2582015991211,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 87.79317474365234,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1540,
+        "guard": 1,
+        "peak_mm": 88.41702270507812,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2300,
+        "guard": 1,
+        "peak_mm": 90.18133544921875,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1970,
+        "guard": 4,
+        "peak_mm": 93.00164794921875,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2500,
+        "guard": 4,
+        "peak_mm": 91.76570129394531,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2490,
+        "guard": 4,
+        "peak_mm": 92.93119812011719,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1970,
+        "guard": 4,
+        "peak_mm": 92.59548950195312,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 92.2085189819336,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1490,
+        "guard": 1,
+        "peak_mm": 91.87401580810547,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 90.36119079589844,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1440,
+        "guard": 42,
+        "peak_mm": 89.44795989990234,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1410,
+        "guard": 1,
+        "peak_mm": 89.75617218017578,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 89.31842803955078,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2420,
+        "guard": 1,
+        "peak_mm": 88.73678588867188,
+        "controlled_high_ms": 20
+      },
+      {
+        "settings": [
+          1.0,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 87.03042602539062,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 90.43518829345703,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1430,
+        "guard": 1,
+        "peak_mm": 90.48712158203125,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.34097290039062,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.01465606689453,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1430,
+        "guard": 1,
+        "peak_mm": 89.1339340209961,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1410,
+        "guard": 1,
+        "peak_mm": 89.99524688720703,
+        "controlled_high_ms": 20
+      },
+      {
+        "settings": [
+          1.15,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1440,
+        "guard": 1,
+        "peak_mm": 92.11973571777344,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1180,
+        "guard": 1,
+        "peak_mm": 92.26028442382812,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 86.68498992919922,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1430,
+        "guard": 1,
+        "peak_mm": 93.2518081665039,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1510,
+        "guard": 1,
+        "peak_mm": 58.12995147705078,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1450,
+        "guard": 1,
+        "peak_mm": 72.14421081542969,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1250,
+        "guard": 34,
+        "peak_mm": 91.03007507324219,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1480,
+        "guard": 1,
+        "peak_mm": 80.02567291259766,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1430,
+        "guard": 1,
+        "peak_mm": 93.28083801269531,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 84.49959564208984,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "settings": [
+          0.0,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2440,
+        "guard": 16,
+        "peak_mm": 87.91638946533203,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2910,
+        "guard": 1,
+        "peak_mm": 88.92939758300781,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3170,
+        "guard": 17,
+        "peak_mm": 88.69102478027344,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3230,
+        "guard": 1,
+        "peak_mm": 87.67554473876953,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 89.603271484375,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.0,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 88.26304626464844,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1950,
+        "guard": 4,
+        "peak_mm": 92.5360336303711,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2350,
+        "guard": 1,
+        "peak_mm": 91.29904174804688,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2460,
+        "guard": 4,
+        "peak_mm": 91.6263427734375,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1960,
+        "guard": 4,
+        "peak_mm": 91.49989318847656,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1970,
+        "guard": 4,
+        "peak_mm": 91.51421356201172,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.5,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 93.1037368774414,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1530,
+        "guard": 32,
+        "peak_mm": 91.28473663330078,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 89.86604309082031,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 90.91688537597656,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 89.75234985351562,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1180,
+        "guard": 1,
+        "peak_mm": 93.26274871826172,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          0.85,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 93.78032684326172,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1470,
+        "guard": 1,
+        "peak_mm": 93.56449890136719,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2000,
+        "guard": 1,
+        "peak_mm": 89.65656280517578,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 3180,
+        "guard": 1,
+        "peak_mm": 90.94056701660156,
+        "controlled_high_ms": 20
+      },
+      {
+        "settings": [
+          1.0,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2530,
+        "guard": 4,
+        "peak_mm": 90.16091918945312,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 93.6562728881836,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.0,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 92.69465637207031,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.46904754638672,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1440,
+        "guard": 1,
+        "peak_mm": 87.46914672851562,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 90.91194152832031,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.82498168945312,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1320,
+        "guard": 1,
+        "peak_mm": 91.49890899658203,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.15,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1440,
+        "guard": 1,
+        "peak_mm": 92.61512756347656,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          225,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1430,
+        "guard": 1,
+        "peak_mm": 95.00616455078125,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          225,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1150,
+        "guard": 1,
+        "peak_mm": 87.27742767333984,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          300,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1520,
+        "guard": 1,
+        "peak_mm": 66.07749938964844,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          300,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1420,
+        "guard": 1,
+        "peak_mm": 77.65685272216797,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          1500,
+          2.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1160,
+        "guard": 1,
+        "peak_mm": 91.60785675048828,
+        "controlled_high_ms": 0
+      },
+      {
+        "settings": [
+          1.5,
+          1500,
+          12.0
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 93.30056762695312,
+        "controlled_high_ms": 0
+      }
+    ]
+  ]
+}

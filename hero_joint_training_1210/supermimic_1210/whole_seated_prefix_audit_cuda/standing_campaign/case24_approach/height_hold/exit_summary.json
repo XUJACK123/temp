@@ -1,0 +1,21 @@
+{
+  "runtime_target_height_mm": 155.69053831616478,
+  "groups": {
+    "0": {
+      "episodes": 7,
+      "pitch_rate": 6,
+      "total_load": 1
+    },
+    "1": {
+      "episodes": 7,
+      "pitch_rate": 6,
+      "roll_rate": 1
+    },
+    "2": {
+      "episodes": 5,
+      "pitch_rate": 2,
+      "total_load": 2,
+      "roll_rate": 1
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "case7_sha256": "eed4a8cf9226042e156ac5c5f5a13f3c3807a5e71074d8a6c60c723de0a628c6",
+  "training_horizon_ms": 6000,
+  "wall_minutes": 180,
+  "update_budget": null,
+  "initial_checkpoint": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/standing_campaign/case7_ascent_updates_1212/latest.pt",
+  "initial_sha256": "2da42058b0b5ed4c00670eceaa75d7a9e9c1cc3c9a459fac22b86efeb96e58a6",
+  "validation": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/standing_campaign/case7_ascent_updates_1212/review/seat_gate/report.json",
+  "save_every_minutes": 5,
+  "full_rollout_every": 5,
+  "pid": 689,
+  "started_at_utc": "2026-12-11T20:47:45.243190+00:00",
+  "trainable": [
+    "Case 7 ascent correction"
+  ],
+  "status": "training",
+  "seat_gate": {
+    "centers": [
+      [
+        -0.03361427038908005,
+        -0.007110913749784231,
+        -0.9994069933891296,
+        0.5875413417816162,
+        0.7030329704284668,
+        -0.5524476766586304,
+        -0.7371994256973267
+      ],
+      [
+        -0.028612341731786728,
+        -0.005947168916463852,
+        -0.9995710253715515,
+        0.5859066843986511,
+        0.6984505653381348,
+        -0.5511993169784546,
+        -0.7349235415458679
+      ],
+      [
+        -0.02442162111401558,
+        -0.010101636871695518,
+        -0.9996494054794312,
+        0.5870129466056824,
+        0.6959481239318848,
+        -0.5464744567871094,
+        -0.7326998710632324
+      ]
+    ],
+    "scale": [
+      0.004999999888241291,
+      0.004999999888241291,
+      0.004999999888241291,
+      0.004999999888241291,
+      0.004999999888241291,
+      0.004999999888241291,
+      0.004999999888241291
+    ],
+    "margin": 0.15,
+    "enabled_seat": 2
+  }
+}

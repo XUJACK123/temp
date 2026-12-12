@@ -1,0 +1,74 @@
+{
+  "screen": {
+    "supported_high": {
+      "n": 879,
+      "mae_mm": 3.672116756439209,
+      "bias_mm": 1.4809612035751343,
+      "p90_mm": 8.650601387023926,
+      "support_agreement": 0.9965870307167235,
+      "height_threshold_agreement": 0.8361774744027304
+    },
+    "height_crossing": {
+      "n": 557,
+      "mae_mm": 4.551754474639893,
+      "bias_mm": 0.17999038100242615,
+      "p90_mm": 9.071764945983887,
+      "support_agreement": 0.9515260323159784,
+      "height_threshold_agreement": 0.7378815080789947
+    }
+  },
+  "wheel_timing": {
+    "supported_high": {
+      "n": 965,
+      "mae_mm": 3.7882797718048096,
+      "bias_mm": 0.5217355489730835,
+      "p90_mm": 8.108617782592773,
+      "support_agreement": 0.9979274611398964,
+      "height_threshold_agreement": 0.8694300518134715
+    },
+    "height_crossing": {
+      "n": 634,
+      "mae_mm": 5.459377765655518,
+      "bias_mm": 0.5187653303146362,
+      "p90_mm": 10.596761703491211,
+      "support_agreement": 0.9116719242902208,
+      "height_threshold_agreement": 0.7523659305993691
+    }
+  },
+  "servo_confirmation": {
+    "supported_high": {
+      "n": 1156,
+      "mae_mm": 4.943028450012207,
+      "bias_mm": 2.762674570083618,
+      "p90_mm": 11.4788818359375,
+      "support_agreement": 0.9965397923875432,
+      "height_threshold_agreement": 0.7629757785467128
+    },
+    "height_crossing": {
+      "n": 807,
+      "mae_mm": 5.998597621917725,
+      "bias_mm": 2.487311601638794,
+      "p90_mm": 12.679641723632812,
+      "support_agreement": 0.9380421313506815,
+      "height_threshold_agreement": 0.6641883519206939
+    }
+  },
+  "controller_handoff": {
+    "supported_high": {
+      "n": 1554,
+      "mae_mm": 3.249692678451538,
+      "bias_mm": 1.2255803346633911,
+      "p90_mm": 7.011019706726074,
+      "support_agreement": 1.0,
+      "height_threshold_agreement": 0.823037323037323
+    },
+    "height_crossing": {
+      "n": 1176,
+      "mae_mm": 3.7707581520080566,
+      "bias_mm": 1.2530410289764404,
+      "p90_mm": 7.444648742675781,
+      "support_agreement": 0.9659863945578231,
+      "height_threshold_agreement": 0.7551020408163265
+    }
+  }
+}

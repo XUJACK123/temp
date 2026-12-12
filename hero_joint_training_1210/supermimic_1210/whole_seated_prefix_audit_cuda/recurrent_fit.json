@@ -1,0 +1,155 @@
+{
+  "phase": "finished",
+  "records": [
+    {
+      "checkpoint": "recurrent_02",
+      "net_seconds": 120.00592156300013,
+      "updates": 12891,
+      "mse": 3.961370748584159e-05,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 850,
+            "guard": 1,
+            "peak_mm": 42.48011016845703,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1130,
+            "guard": 8,
+            "peak_mm": 50.27705383300781,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 770,
+            "guard": 1,
+            "peak_mm": 5.540534973144531,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 840,
+            "guard": 1,
+            "peak_mm": 99.93950653076172,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 910,
+            "guard": 16,
+            "peak_mm": 63.12310791015625,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 850,
+            "guard": 1,
+            "peak_mm": 78.34227752685547,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "checkpoint": "recurrent_05",
+      "net_seconds": 300.00374019800006,
+      "updates": 30066,
+      "mse": 1.295780748478137e-05,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 920,
+            "guard": 1,
+            "peak_mm": 86.76496124267578,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 870,
+            "guard": 8,
+            "peak_mm": 5.0424041748046875,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1230,
+            "guard": 16,
+            "peak_mm": 85.62738037109375,
+            "controlled_high_ms": 10
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 870,
+            "guard": 8,
+            "peak_mm": 5.435824394226074,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1090,
+            "guard": 1,
+            "peak_mm": 80.03807067871094,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 980,
+            "guard": 1,
+            "peak_mm": 13.980552673339844,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515087,
+  "checkpoint_sha256": "3ba6951caf12f2fb03dd6b07984572aefb8c4e1686d4183e8c38d55a976b5942",
+  "counts": {
+    "nominal_a": {
+      "entered": 4,
+      "guards": 12,
+      "recovered": 4,
+      "s1": 2,
+      "s3": 1,
+      "s10": 0
+    },
+    "nominal_b": {
+      "entered": 2,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 1,
+      "s3": 1,
+      "s10": 0
+    },
+    "both_a": {
+      "entered": 3,
+      "guards": 10,
+      "recovered": 2,
+      "s1": 2,
+      "s3": 1,
+      "s10": 1
+    },
+    "both_b": {
+      "entered": 3,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 2,
+      "s3": 1,
+      "s10": 0
+    }
+  },
+  "route0_starts": 10,
+  "learned_enabled": {
+    "nominal_a": {
+      "entry": 0,
+      "hold": 0
+    },
+    "nominal_b": {
+      "entry": 0,
+      "hold": 0
+    },
+    "both_a": {
+      "entry": 2,
+      "hold": 2
+    },
+    "both_b": {
+      "entry": 3,
+      "hold": 3
+    }
+  },
+  "continuous_ms": {
+    "nominal_a": [
+      1560,
+      0,
+      190,
+      0,
+      6270,
+      0,
+      0,
+      0,
+      0,
+      0,
+      240,
+      0
+    ],
+    "nominal_b": [
+      10,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      5550
+    ],
+    "both_a": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1980,
+      0,
+      0,
+      0,
+      12480,
+      560,
+      0
+    ],
+    "both_b": [
+      0,
+      1120,
+      0,
+      0,
+      6020,
+      0,
+      510,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "control": {
+    "entered": 6,
+    "guards": 24,
+    "recovered": 6,
+    "s1": 3,
+    "s3": 2,
+    "s10": 0
+  },
+  "candidate": {
+    "entered": 6,
+    "guards": 22,
+    "recovered": 5,
+    "s1": 4,
+    "s3": 2,
+    "s10": 1
+  },
+  "replicated_gains": {
+    "s1": [],
+    "s3": [],
+    "s10": []
+  },
+  "replicated_losses": {
+    "s1": [],
+    "s3": [],
+    "s10": []
+  },
+  "suitable_for_long_training": false
+}

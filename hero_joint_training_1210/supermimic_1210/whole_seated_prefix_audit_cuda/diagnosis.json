@@ -1,0 +1,290 @@
+{
+  "records": [
+    {
+      "checkpoint": "diagnostic_02",
+      "updates": 13188,
+      "net_seconds": 120.0039176109999,
+      "mse": 1.0345332157157827e-05,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 910,
+            "guard": 1,
+            "peak_mm": 103.37470245361328,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1480,
+            "guard": 1,
+            "peak_mm": 97.19659423828125,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 890,
+            "guard": 1,
+            "peak_mm": 103.37041473388672,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 960,
+            "guard": 8,
+            "peak_mm": 80.58677673339844,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 910,
+            "guard": 1,
+            "peak_mm": 105.67465209960938,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 880,
+            "guard": 1,
+            "peak_mm": 53.528934478759766,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false,
+      "divergences": [
+        {
+          "case": 24,
+          "first_ms": {
+            "wheel_position": 470,
+            "pitch_rate": 400,
+            "height": 830,
+            "wheel_load": 360
+          }
+        },
+        {
+          "case": 7,
+          "first_ms": {
+            "wheel_position": 500,
+            "pitch_rate": 340,
+            "height": 890,
+            "wheel_load": 380
+          }
+        }
+      ]
+    },
+    {
+      "checkpoint": "diagnostic_05",
+      "updates": 31665,
+      "net_seconds": 300.0036228509998,
+      "mse": 7.674503285670653e-05,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 780,
+            "guard": 1,
+            "peak_mm": 43.73379135131836,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2160,
+            "guard": 16,
+            "peak_mm": 78.33769989013672,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 780,
+            "guard": 1,
+            "peak_mm": 46.1190185546875,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 990,
+            "guard": 1,
+            "peak_mm": 78.6447525024414,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 780,
+            "guard": 1,
+            "peak_mm": 44.845863342285156,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2100,
+            "guard": 1,
+            "peak_mm": 81.45637512207031,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false,
+      "divergences": [
+        {
+          "case": 24,
+          "first_ms": {
+            "wheel_position": 430,
+            "pitch_rate": 370,
+            "height": 650,
+            "wheel_load": 340
+          }
+        },
+        {
+          "case": 7,
+          "first_ms": {
+            "wheel_position": 340,
+            "pitch_rate": 340,
+            "height": 870,
+            "wheel_load": 370
+          }
+        }
+      ]
+    },
+    {
+      "checkpoint": "diagnostic_10",
+      "updates": 64175,
+      "net_seconds": 600.0005534459997,
+      "mse": 2.3452234927390236e-06,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 830,
+            "guard": 1,
+            "peak_mm": 91.37161254882812,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1370,
+            "guard": 1,
+            "peak_mm": 15.598773956298828,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 840,
+            "guard": 1,
+            "peak_mm": 92.13140869140625,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1350,
+            "guard": 1,
+            "peak_mm": 11.801227569580078,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 850,
+            "guard": 1,
+            "peak_mm": 80.78956604003906,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1250,
+            "guard": 1,
+            "peak_mm": 19.038244247436523,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false,
+      "divergences": [
+        {
+          "case": 24,
+          "first_ms": {
+            "wheel_position": 460,
+            "pitch_rate": 400,
+            "height": 670,
+            "wheel_load": 360
+          }
+        },
+        {
+          "case": 7,
+          "first_ms": {
+            "wheel_position": 550,
+            "pitch_rate": 540,
+            "height": 770,
+            "wheel_load": 620
+          }
+        }
+      ]
+    }
+  ],
+  "phase": "finished"
+}

@@ -1,0 +1,157 @@
+{
+  "phase": "finished",
+  "records": [
+    {
+      "checkpoint": "dagger_02",
+      "net_seconds": 120.01209489400003,
+      "updates": 11744,
+      "mse": 5.415850318968296e-05,
+      "estimator_loss": 0.004271036479622126,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1310,
+            "guard": 1,
+            "peak_mm": 78.41378784179688,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 610,
+            "guard": 32,
+            "peak_mm": 31.39580726623535,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1290,
+            "guard": 2,
+            "peak_mm": 82.33304595947266,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 860,
+            "guard": 8,
+            "peak_mm": 47.43263244628906,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1530,
+            "guard": 34,
+            "peak_mm": 77.95002746582031,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 840,
+            "guard": 8,
+            "peak_mm": 49.274444580078125,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false
+    },
+    {
+      "checkpoint": "dagger_05",
+      "net_seconds": 300.00268023900003,
+      "updates": 28356,
+      "mse": 3.711059980560094e-05,
+      "estimator_loss": 0.002964064944535494,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1540,
+            "guard": 8,
+            "peak_mm": 72.55558776855469,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 880,
+            "guard": 1,
+            "peak_mm": 74.84420776367188,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1580,
+            "guard": 50,
+            "peak_mm": 71.75908660888672,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 800,
+            "guard": 1,
+            "peak_mm": 14.047026634216309,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1320,
+            "guard": 41,
+            "peak_mm": 75.0832290649414,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 800,
+            "guard": 1,
+            "peak_mm": 14.16291332244873,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false
+    }
+  ]
+}

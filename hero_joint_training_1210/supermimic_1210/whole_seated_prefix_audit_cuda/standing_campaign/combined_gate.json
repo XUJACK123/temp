@@ -1,0 +1,10 @@
+{
+  "selected": {
+    "7": {
+      "relative": "selective_fold/minute_15.pt",
+      "sha256": "eed4a8cf9226042e156ac5c5f5a13f3c3807a5e71074d8a6c60c723de0a628c6"
+    }
+  },
+  "joint_allowed": false,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc"
+}

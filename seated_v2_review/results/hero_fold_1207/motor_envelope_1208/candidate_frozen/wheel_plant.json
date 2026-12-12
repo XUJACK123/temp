@@ -1,0 +1,210 @@
+{
+  "mode": "board-field",
+  "board_axes": true,
+  "post_ramp_history": true,
+  "calibrated_drive": true,
+  "measured_tyre": true,
+  "bench_sha256": "2c621cc3225cc7b497af491540e32bbb271c6bac785d9e0ec593d12cadd113ce",
+  "low_current_source": "2cbf26f923af3dcb382184301b373ca90aa9317c46f686fe94be191d6cc1a276",
+  "reverse_curve": true,
+  "low_gain_nm_per_a": [
+    0.07726948366520241,
+    0.08176899284118622
+  ],
+  "reverse_gain_ratio": [
+    2.0498020705725475,
+    2.4230400026792536
+  ],
+  "locked_inertia_kg_m2": [
+    0.0023354262271351157,
+    0.002335426227142949
+  ],
+  "forward": [
+    -1.0,
+    -1.0
+  ],
+  "board_encoder_ratio": [
+    0.9355751633343828,
+    0.8989540695843828
+  ],
+  "measured_tyre_mm": [
+    117,
+    25
+  ],
+  "peak_friction": 0.75,
+  "traction": [
+    0.1,
+    0.25
+  ],
+  "static_friction_nm": [
+    0.05006670157408379,
+    0.05559732545476163
+  ],
+  "static_transition_rad_s": 0.12,
+  "field_mechanics": {
+    "com": [
+      -0.04352369661645868,
+      0.0248956573921839,
+      -0.038475832607688804
+    ],
+    "knee_contact": {
+      "friction": 0.0,
+      "normal_arm_m": 0.02907168313731367,
+      "normal_damping_ns_m": 7099.2242924926395,
+      "normal_stiffness_n_m": 828242.8341241414,
+      "signed_threshold_rad": [
+        -2.667416147761869,
+        -2.6
+      ],
+      "source": "shared_knee_stop_full_h723_replay",
+      "tangent_arm_m": 0.024000000000168845
+    },
+    "knee_peaks_nm": [
+      0.0,
+      0.0
+    ],
+    "knee_centres_rad": [
+      2.6569795896265833,
+      2.555795935572291
+    ],
+    "knee_width_rad": 0.04363323129985824,
+    "knee_contact_relief": {
+      "peaks_nm": [
+        16.0,
+        0.0
+      ],
+      "centres_rad": [
+        2.6569795896265833,
+        2.555795935572291
+      ],
+      "width_rad": 0.04363323129985824,
+      "soft_cap_nm": 10.0,
+      "soft_onset_nm": 12.0,
+      "softening_bend_rad": [
+        2.596,
+        2.618
+      ]
+    },
+    "mirrored_knee_flexion_rad": 3.77,
+    "chassis_support_roll_trim_deg": -1.25,
+    "chassis_support_pitch_trim_deg": -0.38,
+    "chassis_torsional_friction_m": 0.03
+  },
+  "wheel_joint": [
+    {
+      "name": "r_wheel_Joint",
+      "armature": 0.002,
+      "friction_loss": 0.0164297360817508,
+      "damping": 0.0001
+    },
+    {
+      "name": "l_wheel_Joint",
+      "armature": 0.002,
+      "friction_loss": 0.018338288963417826,
+      "damping": 0.0001
+    }
+  ],
+  "contact_update_ms": 2,
+  "right_knee_loaded_response": {
+    "knee_gate_nm": [
+      2.0,
+      8.0
+    ],
+    "hip_viscous_nm_s": 0.0,
+    "right_forward_gain_scale": 2.0,
+    "hip_positive_speed_full_rad_s": 0.5
+  },
+  "reverse_speed_taper_rad_s": [
+    14.0,
+    24.0
+  ],
+  "left_knee_compressed_spring": [
+    2.81,
+    3.03,
+    0.8,
+    3.25,
+    3.4
+  ],
+  "right_knee_compressed_spring": [
+    2.81,
+    3.03,
+    0.8,
+    3.25,
+    3.4
+  ],
+  "imu_position_body_m": [
+    -0.29,
+    0.0,
+    -0.1
+  ],
+  "h723_support_impact_gain_scale": 0.0,
+  "right_hip_drive_delay_steps": 0,
+  "hero_fold_profile": {
+    "knee_bound_rad": 3.95,
+    "spring_free_pin_m": 0.24540657317855852,
+    "lateral_com_scale": 0.0,
+    "cushion": [
+      [
+        3.4,
+        0.18,
+        4.0
+      ],
+      [
+        3.7,
+        0.16,
+        28.0
+      ]
+    ],
+    "hero_delay_steps": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "hero_time_constants_s": [
+      0.019440000000000002,
+      0.014400000000000001,
+      0.019440000000000002,
+      0.00768,
+      0.0,
+      0.0
+    ],
+    "hero_driver_gain": [
+      0.9285913696491458,
+      0.9842029301242267,
+      0.930787177764345,
+      0.99395574946206,
+      1.1092723999680385,
+      1.111780848454147
+    ],
+    "wheel_cap_nm": 2.0,
+    "hip_guard_rad": [
+      [
+        2.0476879119873046,
+        -3.774514933220394
+      ],
+      [
+        3.779881668169753,
+        -2.0755740642547607
+      ]
+    ],
+    "motor_speed_slope": [
+      0.4,
+      0.2,
+      0.4,
+      0.2,
+      0.0,
+      0.0
+    ],
+    "motor_speed_onset": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

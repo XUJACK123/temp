@@ -1,0 +1,119 @@
+<mujoco model="fifty_closed_skeleton">
+  <compiler angle="radian" autolimits="true" />
+  <default>
+    <joint damping="0.05" frictionloss="0.01" />
+    <geom type="capsule" contype="0" conaffinity="0" />
+  </default>
+  <visual>
+    <global offwidth="1280" offheight="720" />
+  </visual>
+  <worldbody>
+    <body name="trunk" pos="0.0 0.0 0.4647513721610853">
+      <freejoint name="root" />
+      <geom name="trunk_box" type="box" size="0.10 0.20 0.08" pos="0 0 0.06" />
+      <inertial pos="0 0 0.06" mass="21.2114" diaginertia="0.4 0.4 0.4" />
+      <body name="r_thigh" pos="0.0 -0.227697766952964 0.0">
+        <inertial pos="0.10500000000017053 0.0 0.0" mass="0.5520112087360362" diaginertia="1.766435867955316e-05 0.0020374733714512987 0.0020374733714512987" />
+        <joint name="rf0_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+        <geom name="r_thigh_cap" fromto="0.0 0.0 0.0 0.21000000000034105 0.0 0.0" size="0.008" />
+        <site name="r_thigh_KNEE" pos="-0.158971947144 0.0 0.137214868077" size="0.004" />
+        <site name="r_thigh_LINK_PIN_A" pos="-0.085844851458 0.0 0.074096028762" size="0.004" />
+        <body name="r_shin" pos="-0.158971947144 0.011499999999986887 0.137214868077">
+          <inertial pos="0.03349999999974086 0.0 0.0" mass="0.12468879126396386" diaginertia="3.990041320446844e-06 4.863901932482961e-05 4.863901932482961e-05" />
+          <joint name="r_knee_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+          <geom name="r_shin_cap" fromto="0.0 0.0 0.0 0.06699999999948172 0.0 0.0" size="0.008" />
+          <site name="r_shin_END_PIN_A" pos="0.048664157847 0.0 0.046052141546" size="0.004" />
+          <site name="r_shin_WHEEL" pos="-0.13167586029300002 0.0 -0.21251227686000002" size="0.004" />
+          <body name="r_wheel" pos="-0.13167586029300002 -0.04459999999999359 -0.21251227686000002">
+            <inertial pos="0 0 0" mass="0.2242" diaginertia="5.73952e-06 5.73952e-06 5.73952e-06" />
+            <joint name="r_wheel_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+            <geom type="sphere" name="r_wheel_sph" size="0.055" />
+          </body>
+        </body>
+      </body>
+      <body name="r_crank" pos="0.0 -0.227697766952964 0.0">
+        <inertial pos="0.056699999999764016 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 3.2628899999732394e-05 3.2628899999732394e-05" />
+        <joint name="rf1_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+        <geom name="r_crank_cap" fromto="0.0 0.0 0.0 0.11339999999952803 0.0 0.0" size="0.008" />
+        <site name="r_crank_CRANK_PIN" pos="-0.039069361287000004 0.0 -0.10645724497900001" size="0.004" />
+        <body name="r_push_rod" pos="-0.039069361287000004 0.0 -0.10645724497900001">
+          <inertial pos="0.06749999999969364 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 4.604249999958641e-05 4.604249999958641e-05" />
+          <joint name="r_pushrod_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+          <geom name="r_push_rod_cap" fromto="0.0 0.0 0.0 0.13499999999938728 0.0 0.0" size="0.008" />
+          <site name="r_push_rod_ROD_PIN" pos="-0.117880454729 0.0 0.06579664423600001" size="0.004" />
+          <body name="r_ternary" pos="-0.117880454729 0.0 0.06579664423600001">
+            <inertial pos="0.06750000000026347 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 4.604250000035569e-05 4.604250000035569e-05" />
+            <joint name="r_ternary_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+            <geom name="r_ternary_cap" fromto="0.0 0.0 0.0 0.13500000000052695 0.0 0.0" size="0.008" />
+            <site name="r_ternary_LINK_PIN_A" pos="0.071104964558 0.0 0.11475662950500001" size="0.004" />
+            <site name="r_ternary_LINK_PIN_C" pos="0.11976912240499998 0.0 0.160808771051" size="0.004" />
+            <body name="r_end_link" pos="0.11976912240499998 0.0 0.160808771051">
+              <inertial pos="0.048299999999850386 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 2.380889999985547e-05 2.380889999985547e-05" />
+              <joint name="r_endlink_Joint" type="hinge" axis="0.0 1.0 0.0" range="-3.2 3.2" />
+              <geom name="r_end_link_cap" fromto="0.0 0.0 0.0 0.09659999999970077 0.0 0.0" size="0.008" />
+              <site name="r_end_link_END_PIN_A" pos="-0.073127095686 0.011499999999986887 0.06311883931500002" size="0.004" />
+            </body>
+          </body>
+        </body>
+      </body>
+      <body name="l_thigh" pos="0.0 0.227697766952964 0.0">
+        <inertial pos="0.10500000000017053 0.0 0.0" mass="0.5256578259245424" diaginertia="1.6821050429585353e-05 0.0019402030354937604 0.0019402030354937604" />
+        <joint name="lf0_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+        <geom name="l_thigh_cap" fromto="0.0 0.0 0.0 0.21000000000034105 0.0 0.0" size="0.008" />
+        <site name="l_thigh_KNEE" pos="-0.158971947144 0.0 0.137214868077" size="0.004" />
+        <site name="l_thigh_LINK_PIN_A" pos="-0.085844851458 0.0 0.074096028762" size="0.004" />
+        <body name="l_shin" pos="-0.158971947144 0.012045533905933286 0.137214868077">
+          <inertial pos="0.03349999999974086 0.0 0.0" mass="0.1574421740754576" diaginertia="5.038149570414643e-06 6.141556806969024e-05 6.141556806969024e-05" />
+          <joint name="l_knee_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+          <geom name="l_shin_cap" fromto="0.0 0.0 0.0 0.06699999999948172 0.0 0.0" size="0.008" />
+          <site name="l_shin_END_PIN_A" pos="0.048664157847 0.0 0.046052141546" size="0.004" />
+          <site name="l_shin_WHEEL" pos="-0.13167586029300002 0.0 -0.21251227686000002" size="0.004" />
+          <body name="l_wheel" pos="-0.13167586029300002 0.052549999999992034 -0.21251227686000002">
+            <inertial pos="0 0 0" mass="0.2242" diaginertia="5.73952e-06 5.73952e-06 5.73952e-06" />
+            <joint name="l_wheel_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+            <geom type="sphere" name="l_wheel_sph" size="0.055" />
+          </body>
+        </body>
+      </body>
+      <body name="l_crank" pos="0.0 0.227697766952964 0.0">
+        <inertial pos="0.056699999999764016 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 3.2628899999732394e-05 3.2628899999732394e-05" />
+        <joint name="lf1_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+        <geom name="l_crank_cap" fromto="0.0 0.0 0.0 0.11339999999952803 0.0 0.0" size="0.008" />
+        <site name="l_crank_CRANK_PIN" pos="-0.039069361287000004 0.0 -0.10645724497900001" size="0.004" />
+        <body name="l_push_rod" pos="-0.039069361287000004 0.0 -0.10645724497900001">
+          <inertial pos="0.06749999999969364 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 4.604249999958641e-05 4.604249999958641e-05" />
+          <joint name="l_pushrod_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+          <geom name="l_push_rod_cap" fromto="0.0 0.0 0.0 0.13499999999938728 0.0 0.0" size="0.008" />
+          <site name="l_push_rod_ROD_PIN" pos="-0.117880454729 0.0 0.06579664423600001" size="0.004" />
+          <body name="l_ternary" pos="-0.117880454729 0.0 0.06579664423600001">
+            <inertial pos="0.06750000000026347 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 4.604250000035569e-05 4.604250000035569e-05" />
+            <joint name="l_ternary_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+            <geom name="l_ternary_cap" fromto="0.0 0.0 0.0 0.13500000000052695 0.0 0.0" size="0.008" />
+            <site name="l_ternary_LINK_PIN_A" pos="0.071104964558 0.0 0.11475662950500001" size="0.004" />
+            <site name="l_ternary_LINK_PIN_C" pos="0.11976912240499998 0.0 0.160808771051" size="0.004" />
+            <body name="l_end_link" pos="0.11976912240499998 0.0 0.160808771051">
+              <inertial pos="0.048299999999850386 0.0 0.0" mass="0.03" diaginertia="9.600000000000001e-07 2.380889999985547e-05 2.380889999985547e-05" />
+              <joint name="l_endlink_Joint" type="hinge" axis="0.0 -1.0 0.0" range="-3.2 3.2" />
+              <geom name="l_end_link_cap" fromto="0.0 0.0 0.0 0.09659999999970077 0.0 0.0" size="0.008" />
+              <site name="l_end_link_END_PIN_A" pos="-0.073127095686 0.012045533905933286 0.06311883931500002" size="0.004" />
+            </body>
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <equality>
+    <connect name="r_ternary_LINK_PIN_A_to_thigh" site1="r_ternary_LINK_PIN_A" site2="r_thigh_LINK_PIN_A" solref="0.004 1" />
+    <connect name="r_end_link_END_PIN_A_to_shin" site1="r_end_link_END_PIN_A" site2="r_shin_END_PIN_A" solref="0.004 1" />
+    <connect name="l_ternary_LINK_PIN_A_to_thigh" site1="l_ternary_LINK_PIN_A" site2="l_thigh_LINK_PIN_A" solref="0.004 1" />
+    <connect name="l_end_link_END_PIN_A_to_shin" site1="l_end_link_END_PIN_A" site2="l_shin_END_PIN_A" solref="0.004 1" />
+  </equality>
+  <actuator>
+    <motor name="r_thigh_motor" joint="rf0_Joint" />
+    <motor name="r_crank_motor" joint="rf1_Joint" />
+    <motor name="r_wheel_motor" joint="r_wheel_Joint" />
+    <motor name="l_thigh_motor" joint="lf0_Joint" />
+    <motor name="l_crank_motor" joint="lf1_Joint" />
+    <motor name="l_wheel_motor" joint="l_wheel_Joint" />
+  </actuator>
+</mujoco>

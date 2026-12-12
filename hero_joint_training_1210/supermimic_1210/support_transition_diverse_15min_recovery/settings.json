@@ -1,0 +1,33 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 506091,
+  "worlds": 256,
+  "rollout_steps": 72,
+  "mix": [
+    0.5,
+    0.15,
+    0.15,
+    0.2
+  ],
+  "action_authority": 0.18,
+  "residual_latent_std": 0.065,
+  "sync_max": 0.002,
+  "sync_deadband_mm": 20.0,
+  "sync_full_mm": 80.0,
+  "start_height_mm": 35.0,
+  "full_height_mm": 80.0,
+  "budget_seconds": 900,
+  "approach_room": [
+    0.36,
+    0.38,
+    0.61,
+    0.36,
+    0.38,
+    0.72
+  ],
+  "noise_normalized_command": 0.065,
+  "handoff_confirmation_ticks": 3,
+  "eager_contact": true,
+  "optimization_scope": "transition policy; fixed seated and stable-standing reference",
+  "residual_start_sha": "ec6e181fac8814f90d2205b89a601cc95fedbe880909e92cbd7727f021fb8008"
+}

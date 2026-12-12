@@ -1,0 +1,23 @@
+[
+  {
+    "update": 1,
+    "seconds": 105.83611379000013,
+    "steps": 535,
+    "selected": 33,
+    "return_mean": -0.40082284808158875
+  },
+  {
+    "update": 2,
+    "seconds": 391.82918049,
+    "steps": 1500,
+    "selected": 30,
+    "return_mean": 0.5801098346710205
+  },
+  {
+    "update": 3,
+    "seconds": 761.2492479420002,
+    "steps": 1500,
+    "selected": 34,
+    "return_mean": 1.7881137132644653
+  }
+]

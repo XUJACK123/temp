@@ -1,0 +1,34 @@
+{
+  "groups": {
+    "legacy": {
+      "entered": 5,
+      "guards": 12,
+      "recovered": 4,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "rate_servo_started": 0
+    },
+    "board_gate": {
+      "entered": 7,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 1,
+      "s3": 0,
+      "s10": 0,
+      "rate_servo_started": 7
+    },
+    "fixed_time_diagnostic": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 4,
+      "s1": 1,
+      "s3": 0,
+      "s10": 0,
+      "rate_servo_started": 11
+    }
+  },
+  "chosen": null,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013
+}

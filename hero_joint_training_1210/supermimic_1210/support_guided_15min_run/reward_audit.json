@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "checks": {
+    "base_reward_audit": true,
+    "stable_target_and_settling_untouched": true,
+    "anticipates_while_both_loaded": true,
+    "suppresses_hold": true,
+    "single_and_dual_loss_ordered": true,
+    "no_artificial_drop_on_snapshot": true,
+    "stronger_sync_at_observed_skew": true,
+    "sync_cap": true,
+    "no_change_stable_low_and_pre_gate": true,
+    "recovery_penalty_smaller": true,
+    "mirrored_sign": true,
+    "early_actual_warning": true,
+    "bounded_pitch": true
+  },
+  "synthetic": {
+    "stable": [
+      0.0,
+      1.0
+    ],
+    "tip_early": [
+      0.002323617460206151,
+      0.33994072675704956
+    ],
+    "recovery": [
+      3.0000019251019694e-05,
+      0.9249999523162842
+    ],
+    "too_low": [
+      0.0,
+      1.0
+    ],
+    "pre_gate": [
+      0.0,
+      1.0
+    ],
+    "opposite_sign": [
+      0.002323617460206151,
+      0.33994072675704956
+    ]
+  },
+  "old_best_60ms": {
+    "1000": {
+      "height_mm": 105.03016662597656,
+      "pitch_deg": 0.65778648853302,
+      "rate_rad_s": -4.823272228240967,
+      "cost": 0.0,
+      "hold_weight": 1.0
+    },
+    "1010": {
+      "height_mm": 104.34125518798828,
+      "pitch_deg": -2.360616683959961,
+      "rate_rad_s": -5.735874652862549,
+      "cost": 0.0005342164076864719,
+      "hold_weight": 0.6835105419158936
+    },
+    "1020": {
+      "height_mm": 102.55419921875,
+      "pitch_deg": -5.847161293029785,
+      "rate_rad_s": -6.410356521606445,
+      "cost": 0.0023580468259751797,
+      "hold_weight": 0.33506858348846436
+    },
+    "1030": {
+      "height_mm": 101.1579360961914,
+      "pitch_deg": -9.76370620727539,
+      "rate_rad_s": -7.256506443023682,
+      "cost": 0.003000000026077032,
+      "hold_weight": 0.25
+    },
+    "1040": {
+      "height_mm": 99.78176879882812,
+      "pitch_deg": -14.230621337890625,
+      "rate_rad_s": -8.325303077697754,
+      "cost": 0.003000000026077032,
+      "hold_weight": 0.25
+    },
+    "1060": {
+      "height_mm": 80.30331420898438,
+      "pitch_deg": -24.507858276367188,
+      "rate_rad_s": -9.108927726745605,
+      "cost": 0.003000000026077032,
+      "hold_weight": 0.25
+    },
+    "1070": {
+      "height_mm": 74.74336242675781,
+      "pitch_deg": -29.22979164123535,
+      "rate_rad_s": -7.3470540046691895,
+      "cost": 0.002948892768472433,
+      "hold_weight": 0.25641584396362305
+    }
+  },
+  "demonstrations": {
+    "phase": "low",
+    "window_ms": 320,
+    "candidates": 33,
+    "verified": 15,
+    "seats": {
+      "2": 7,
+      "1": 4,
+      "3": 4
+    },
+    "label_frames": 567
+  },
+  "restored_snapshots_baseline_sync": {
+    "low": {
+      "snapshots": 33,
+      "median_mm": 64.2175064086914,
+      "max_mm": 215.85997009277344,
+      "mean_initial_cost": 1.3614444469567388e-06
+    },
+    "pre_loss": {
+      "snapshots": 28,
+      "median_mm": 53.676815032958984,
+      "max_mm": 246.6744384765625,
+      "mean_initial_cost": 0.0006642909138463438
+    }
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "trials": [
+    {
+      "settings": [
+        1.0,
+        1500,
+        2.0
+      ],
+      "independent": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 430,
+            "stand_start_ms": 2240,
+            "first_guard_ms": 3060,
+            "guard": 1,
+            "peak_mm": 159.72100830078125,
+            "controlled_high_ms": 1170
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 20,
+            "stand_start_ms": 2390,
+            "first_guard_ms": 2690,
+            "guard": 4,
+            "peak_mm": 146.40203857421875,
+            "controlled_high_ms": 730
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 620,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3520,
+            "guard": 1,
+            "peak_mm": 157.36495971679688,
+            "controlled_high_ms": 1360
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1410,
+            "guard": 1,
+            "peak_mm": 88.76505279541016,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 830,
+            "stand_start_ms": 2260,
+            "first_guard_ms": 3590,
+            "guard": 8,
+            "peak_mm": 172.2476348876953,
+            "controlled_high_ms": 1830
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1460,
+            "guard": 40,
+            "peak_mm": 89.21524810791016,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "checkpoint": "candidate_22.pt",
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "settings": [
+        0.85,
+        1500,
+        2.0
+      ],
+      "independent": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 500,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3260,
+            "guard": 32,
+            "peak_mm": 159.49917602539062,
+            "controlled_high_ms": 1240
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": null,
+            "guard": 0,
+            "peak_mm": 88.1461181640625,
+            "controlled_high_ms": 30
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 520,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3230,
+            "guard": 1,
+            "peak_mm": 159.1786346435547,
+            "controlled_high_ms": 1260
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1450,
+            "guard": 40,
+            "peak_mm": 88.95933532714844,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 470,
+            "stand_start_ms": 2240,
+            "first_guard_ms": 3590,
+            "guard": 8,
+            "peak_mm": 158.45816040039062,
+            "controlled_high_ms": 1210
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1410,
+            "guard": 1,
+            "peak_mm": 89.14989471435547,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "checkpoint": "candidate_16.pt",
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "settings": [
+        1.0,
+        225,
+        2.0
+      ],
+      "independent": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1150,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 4280,
+            "guard": 34,
+            "peak_mm": 156.27664184570312,
+            "controlled_high_ms": 1890
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1400,
+            "guard": 42,
+            "peak_mm": 88.43341827392578,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1150,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 4790,
+            "guard": 1,
+            "peak_mm": 156.2221221923828,
+            "controlled_high_ms": 1890
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1670,
+            "guard": 32,
+            "peak_mm": 89.61084747314453,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 520,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3230,
+            "guard": 1,
+            "peak_mm": 159.17274475097656,
+            "controlled_high_ms": 1260
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1440,
+            "guard": 1,
+            "peak_mm": 89.2496566772461,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "checkpoint": "candidate_18.pt",
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "min_examples": 2
+}

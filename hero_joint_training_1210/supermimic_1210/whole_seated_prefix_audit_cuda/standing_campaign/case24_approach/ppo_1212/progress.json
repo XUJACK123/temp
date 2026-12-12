@@ -1,0 +1,58 @@
+[
+  {
+    "iteration": 1,
+    "seconds": 227.86566188000006,
+    "updates": [
+      1,
+      1
+    ],
+    "active_frames": [
+      287,
+      440
+    ],
+    "controlled_lanes": 24,
+    "return_mean": -0.13978028297424316
+  },
+  {
+    "iteration": 2,
+    "seconds": 270.0505960270002,
+    "updates": [
+      2,
+      2
+    ],
+    "active_frames": [
+      406,
+      709
+    ],
+    "controlled_lanes": 31,
+    "return_mean": -0.1934768110513687
+  },
+  {
+    "iteration": 3,
+    "seconds": 446.3799442569998,
+    "updates": [
+      3,
+      3
+    ],
+    "active_frames": [
+      250,
+      568
+    ],
+    "controlled_lanes": 28,
+    "return_mean": -0.16877014935016632
+  },
+  {
+    "iteration": 4,
+    "seconds": 489.2146144360004,
+    "updates": [
+      4,
+      4
+    ],
+    "active_frames": [
+      335,
+      392
+    ],
+    "controlled_lanes": 31,
+    "return_mean": -0.25364911556243896
+  }
+]

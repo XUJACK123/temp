@@ -1,0 +1,76 @@
+{
+  "acceptance": "2 new batches, 20 per seat x floor tertile x tyre tertile. At least 432/540 per batch. Full reset, no guard, 500 consecutive 10ms intervals satisfying standing_baseline.metrics.",
+  "axle_rmse_mm": {
+    "legacy": 25.824773132165685,
+    "native": 26.38553489352399,
+    "native_vs_warp": 13.01752869958569,
+    "warp": 26.79828286721928
+  },
+  "controller": "6d57268253a52ecbb6fdaaef6584567c39e5f4b23b01c9b5d891cdf342d14473",
+  "evidence": {
+    "audit.json": "a23b634b70119b2b32f601a7e2ac8e3f2b2f077019428780012b9ddb5e9ba343",
+    "damping1_audit.json": "70fd6506fa694818e1233eb2e0a15bb3e0aab2d825f2aefa6d8ea53c78364d97",
+    "plant.json": "91dfe95db488a027323688b7ab683681a752aeb30430fd153ebf57284e2c13e1",
+    "prefix400.json": "638b1fed38e8215ca0a74c0650b6d4983ea7b0f372b38facc866d1cdf0231a46",
+    "warp.json": "307c1b6c8d0263298cd59485042d7ecfa0e705c937799b6a5a8be14947c1e345",
+    "work.json": "9bda8b82f37ec2a6128982c3fee5282c5dd41d5b0426415fa8f9a20f98293067"
+  },
+  "limitations": [
+    "Engineering stress ranges, not estimates of field frequencies.",
+    "Known contact and numerical uncertainty. Historical cases are regression checks only."
+  ],
+  "ms": {
+    "board": 10.0,
+    "damping": 1.0,
+    "episode": 15000,
+    "motor": 2.0,
+    "physics": 0.5
+  },
+  "phase": "seated_contraction only, measured CAN replay 0..400ms; later motion not validated on hardware",
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "pose": "Equal weights of the 3 seat templates with original jitter, interpolate to one of 13 headings-corrected initial tuples, fraction U[0,1]",
+  "profile": "retain 2ms baseline separately, no refit of physical parameters",
+  "randomization": {
+    "delay_discrete_ms": [
+      0,
+      2
+    ],
+    "driver_gain": [
+      0.95,
+      1.05
+    ],
+    "floor": [
+      0.85,
+      1.15
+    ],
+    "gyro": "independent simulator noise plus empirical pre-enable 100ms mean, sampled per episode",
+    "initial_wheel_rad_s": [
+      0,
+      0
+    ],
+    "joint_dry_loss_and_plant": [
+      0.9,
+      1.1
+    ],
+    "tyre": [
+      0.85,
+      1.15
+    ]
+  },
+  "source": {
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/recovery12_substep.py": "82d3b05459eb7ef63bd561404612a6f2d094daa468720b2319999250ce345419",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/robust12.py": "dbe7fff66162831818563063e329d47ff3e198c3752345170efd7dcfc194cbcc",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/robust12_eval.py": "4731e8f54419c9e6b8961d15cf2609c238ff129c4f5951caf62d9f2da2954948",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/robust12_real.py": "bdbcaefaf6e4b90c0c7d490db693b4471862a3b3aa57430c85c3532ee1236016",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/robust12_trials.py": "776eb54bcd41f0d33d5311a0ead172b35df9d6cfc46f9203290a48c5270f2f59",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/robust12_warp.py": "5a03ece75715726580322bbe737a4633551915e8792e6a4b2300a0aeda8f3349",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/standing_baseline.py": "1189e4a8e512d2b6e8a6cc65158b5dc31de8b654af2d2939bccd1131f8ca1b99",
+    "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_observer.py": "18d6598f65cbbd2b174f5b18b7f9468f1c0eb449d65dba2c62143a3c5ccd9a04",
+    "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/board_field_env.py": "c70fc151e46ae89b4541ee06cf56e2ee89d2c8a0bef30c20d91c5070016ad684",
+    "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/coordination_target_control.py": "33c3632e4b3e1e18ef1191ebc6660a9e7789b9ff8485bcdf2d58436979b27ec4",
+    "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/hero_fold_plant.py": "b8f8bc7a6ff060c366ffd95ec7bd8cdc244b3022216d7e154f2e9fe24fa92edc",
+    "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/train_hero_fold_1207.py": "40b78abdbf070e65c9836f5b00cff38b165ccbee20ad56367787f9e770e831bb",
+    "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/wheel_brake_closed_loop.py": "e3882a2c2c6bb41e8ec8e6711ad8387b7a0c8cc5e5b87eb2b5889c9bfcfce108"
+  },
+  "wheel_controller": "legacy FoldTargets position feedback, explicitly not a speed command. Evaluate rate servo separately."
+}

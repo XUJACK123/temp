@@ -1,0 +1,11 @@
+{
+  "complete": 2,
+  "corrections": {
+    "24": 28,
+    "7": 6
+  },
+  "failed_observations": {
+    "24": 36,
+    "7": 36
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "iteration": 1,
+    "updates": 1,
+    "seconds": 103.6963116220004,
+    "active_frames": 1601,
+    "route1_lanes": 28
+  },
+  {
+    "iteration": 2,
+    "updates": 2,
+    "seconds": 202.89578693800013,
+    "active_frames": 1380,
+    "route1_lanes": 27
+  },
+  {
+    "iteration": 3,
+    "updates": 3,
+    "seconds": 308.4228323330003,
+    "active_frames": 1530,
+    "route1_lanes": 27
+  },
+  {
+    "iteration": 4,
+    "updates": 4,
+    "seconds": 414.7466778760004,
+    "active_frames": 1434,
+    "route1_lanes": 27
+  },
+  {
+    "iteration": 5,
+    "updates": 5,
+    "seconds": 585.2847438220001,
+    "active_frames": 1605,
+    "route1_lanes": 28
+  }
+]

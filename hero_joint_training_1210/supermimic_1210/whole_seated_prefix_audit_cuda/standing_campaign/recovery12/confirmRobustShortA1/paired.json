@@ -1,0 +1,146 @@
+{
+  "base": {
+    "n": 20,
+    "s1": 7,
+    "total": 89,
+    "rescued": 0,
+    "lost": 0,
+    "guard": 12,
+    "belly": 12
+  },
+  "repeat": {
+    "n": 20,
+    "s1": 7,
+    "total": 88,
+    "rescued": 0,
+    "lost": 0,
+    "guard": 13,
+    "belly": 12
+  },
+  "hip_0.025_-1": {
+    "n": 20,
+    "s1": 13,
+    "total": 95,
+    "rescued": 6,
+    "lost": 0,
+    "guard": 6,
+    "belly": 7
+  },
+  "hip_0.025_1": {
+    "n": 20,
+    "s1": 3,
+    "total": 85,
+    "rescued": 0,
+    "lost": 4,
+    "guard": 14,
+    "belly": 14
+  },
+  "knee_0.025_-1": {
+    "n": 20,
+    "s1": 9,
+    "total": 91,
+    "rescued": 2,
+    "lost": 0,
+    "guard": 11,
+    "belly": 10
+  },
+  "knee_0.025_1": {
+    "n": 20,
+    "s1": 5,
+    "total": 87,
+    "rescued": 0,
+    "lost": 2,
+    "guard": 14,
+    "belly": 14
+  },
+  "wheel_0.025_-1": {
+    "n": 20,
+    "s1": 5,
+    "total": 86,
+    "rescued": 0,
+    "lost": 2,
+    "guard": 15,
+    "belly": 13
+  },
+  "wheel_0.025_1": {
+    "n": 20,
+    "s1": 8,
+    "total": 89,
+    "rescued": 3,
+    "lost": 2,
+    "guard": 11,
+    "belly": 11
+  },
+  "hip_0.055_-1": {
+    "n": 20,
+    "s1": 10,
+    "total": 92,
+    "rescued": 6,
+    "lost": 3,
+    "guard": 8,
+    "belly": 10
+  },
+  "hip_0.055_1": {
+    "n": 20,
+    "s1": 2,
+    "total": 84,
+    "rescued": 0,
+    "lost": 5,
+    "guard": 18,
+    "belly": 7
+  },
+  "knee_0.055_-1": {
+    "n": 20,
+    "s1": 8,
+    "total": 90,
+    "rescued": 1,
+    "lost": 0,
+    "guard": 12,
+    "belly": 10
+  },
+  "knee_0.055_1": {
+    "n": 20,
+    "s1": 5,
+    "total": 87,
+    "rescued": 0,
+    "lost": 2,
+    "guard": 15,
+    "belly": 14
+  },
+  "wheel_0.055_-1": {
+    "n": 20,
+    "s1": 4,
+    "total": 85,
+    "rescued": 0,
+    "lost": 3,
+    "guard": 15,
+    "belly": 15
+  },
+  "wheel_0.055_1": {
+    "n": 20,
+    "s1": 10,
+    "total": 92,
+    "rescued": 5,
+    "lost": 2,
+    "guard": 9,
+    "belly": 10
+  },
+  "mix_plus": {
+    "n": 20,
+    "s1": 11,
+    "total": 93,
+    "rescued": 6,
+    "lost": 2,
+    "guard": 9,
+    "belly": 9
+  },
+  "mix_minus": {
+    "n": 20,
+    "s1": 2,
+    "total": 84,
+    "rescued": 0,
+    "lost": 5,
+    "guard": 18,
+    "belly": 13
+  }
+}

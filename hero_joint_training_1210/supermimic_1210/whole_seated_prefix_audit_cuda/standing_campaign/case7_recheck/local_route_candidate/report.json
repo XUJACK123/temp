@@ -1,0 +1,46 @@
+{
+  "source_development_seed": 561219,
+  "source_lanes": [
+    16,
+    35
+  ],
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "fresh_seed": 561223,
+  "selective": {
+    "s1": [
+      0,
+      0,
+      2
+    ],
+    "s3": [
+      0,
+      0,
+      2
+    ],
+    "s10": [
+      0,
+      0,
+      2
+    ]
+  },
+  "with_override": {
+    "s1": [
+      1,
+      1,
+      0
+    ],
+    "s3": [
+      0,
+      1,
+      0
+    ],
+    "s10": [
+      0,
+      1,
+      0
+    ]
+  },
+  "switched_lanes": [],
+  "switched_s1_gain": 0,
+  "chosen": false
+}

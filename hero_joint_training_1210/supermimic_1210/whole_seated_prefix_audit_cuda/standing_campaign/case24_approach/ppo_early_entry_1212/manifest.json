@@ -1,0 +1,12 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "mode": "onboard_approach_gate",
+  "training_seed": 617411,
+  "horizon_ms": 6000,
+  "budget_updates": 5,
+  "wall_minutes": 12,
+  "trainable": [
+    "Case 24 correction before strict entry"
+  ],
+  "hold_correction": "zero"
+}

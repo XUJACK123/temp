@@ -1,0 +1,62 @@
+[
+  {
+    "reset": "floor_1",
+    "first_half_ms": 590,
+    "entry_ms": 2240,
+    "exit_ms": 2670,
+    "gate_at_entry": 0.9842395782470703,
+    "gate_at_exit": 0.0,
+    "early_half_active": 145,
+    "active_in_hold": 0.13636364042758942
+  },
+  {
+    "reset": "floor_2",
+    "first_half_ms": 590,
+    "entry_ms": 2240,
+    "exit_ms": 2680,
+    "gate_at_entry": 0.9902015328407288,
+    "gate_at_exit": 0.0,
+    "early_half_active": 145,
+    "active_in_hold": 0.13333334028720856
+  },
+  {
+    "reset": "floor_3",
+    "first_half_ms": 590,
+    "entry_ms": 2230,
+    "exit_ms": 3370,
+    "gate_at_entry": 1.0,
+    "gate_at_exit": 0.9124547243118286,
+    "early_half_active": 144,
+    "active_in_hold": 0.4434782564640045
+  },
+  {
+    "reset": "floor_4",
+    "first_half_ms": 590,
+    "entry_ms": 2280,
+    "exit_ms": 3700,
+    "gate_at_entry": 0.9742856025695801,
+    "gate_at_exit": 1.0,
+    "early_half_active": 149,
+    "active_in_hold": 0.8041958212852478
+  },
+  {
+    "reset": "floor_5",
+    "first_half_ms": 590,
+    "entry_ms": 2260,
+    "exit_ms": 3630,
+    "gate_at_entry": 0.9934529662132263,
+    "gate_at_exit": 0.9950250387191772,
+    "early_half_active": 147,
+    "active_in_hold": 0.804347813129425
+  },
+  {
+    "reset": "floor_6",
+    "first_half_ms": 590,
+    "entry_ms": 2230,
+    "exit_ms": 2640,
+    "gate_at_entry": 1.0,
+    "gate_at_exit": 0.0,
+    "early_half_active": 144,
+    "active_in_hold": 0.1428571492433548
+  }
+]

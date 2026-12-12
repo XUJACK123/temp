@@ -1,0 +1,33 @@
+{
+  "groups": {
+    "A": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0
+    },
+    "B": {
+      "entered": 5,
+      "guards": 12,
+      "recovered": 0,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0
+    },
+    "C": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 1,
+      "s3": 1,
+      "s10": 0
+    }
+  },
+  "selected": null,
+  "pitch_direction": -1.0,
+  "wheel_direction": 1.0,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013
+}

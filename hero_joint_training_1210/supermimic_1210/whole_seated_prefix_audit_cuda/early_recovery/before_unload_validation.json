@@ -1,0 +1,500 @@
+{
+  "phase": "finished",
+  "results": [
+    {
+      "case": 24,
+      "status": "passed",
+      "attempts": [
+        {
+          "candidate": {
+            "lane": 20,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "case": 24,
+            "stand_ms": 2190,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 5580,
+            "guard": 1,
+            "peak_mm": 154.5917205810547,
+            "controlled_high_ms": 3050,
+            "switch_ms": 260
+          },
+          "passed": true,
+          "repeats": [
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": -10,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1750,
+                "guard": 1,
+                "peak_mm": 71.97181701660156,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "track",
+                  0.35,
+                  -0.16,
+                  false
+                ],
+                "capture_ms": 860,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 2080,
+                "stand_start_ms": 2250,
+                "first_guard_ms": 5570,
+                "guard": 1,
+                "peak_mm": 154.63917541503906,
+                "controlled_high_ms": 2940
+              },
+              "path": "validate_case_24_candidate_1_repeat_1"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": -10,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1260,
+                "guard": 16,
+                "peak_mm": 69.68296813964844,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "track",
+                  0.35,
+                  -0.16,
+                  false
+                ],
+                "capture_ms": 860,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 2040,
+                "stand_start_ms": 2250,
+                "first_guard_ms": 5590,
+                "guard": 1,
+                "peak_mm": 154.5740509033203,
+                "controlled_high_ms": 2900
+              },
+              "path": "validate_case_24_candidate_1_repeat_2"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": -10,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1110,
+                "guard": 1,
+                "peak_mm": 72.3912124633789,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "track",
+                  0.35,
+                  -0.16,
+                  false
+                ],
+                "capture_ms": 860,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 2060,
+                "stand_start_ms": 2250,
+                "first_guard_ms": 4740,
+                "guard": 1,
+                "peak_mm": 154.52708435058594,
+                "controlled_high_ms": 2920
+              },
+              "path": "validate_case_24_candidate_1_repeat_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "status": "failed",
+      "attempts": [
+        {
+          "candidate": {
+            "lane": 5,
+            "settings": [
+              "closed",
+              0.0,
+              0.0,
+              false,
+              1.2,
+              0.75,
+              0.0,
+              5,
+              -0.28,
+              86.0
+            ],
+            "capture_ms": 850,
+            "settled_ms": 1050,
+            "reanchored": false,
+            "case": 7,
+            "stand_ms": 3590,
+            "stand_start_ms": 2910,
+            "first_guard_ms": null,
+            "guard": 0,
+            "peak_mm": 151.9236602783203,
+            "controlled_high_ms": 4600,
+            "switch_ms": 70
+          },
+          "passed": false,
+          "repeats": [
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1290,
+                "guard": 8,
+                "peak_mm": 46.448768615722656,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.2,
+                  0.75,
+                  0.0,
+                  5,
+                  -0.28,
+                  86.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1910,
+                "guard": 1,
+                "peak_mm": 87.01272583007812,
+                "controlled_high_ms": 0
+              },
+              "path": "validate_before_unload_case_7_candidate_1_repeat_1"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1280,
+                "guard": 40,
+                "peak_mm": 51.51310729980469,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.2,
+                  0.75,
+                  0.0,
+                  5,
+                  -0.28,
+                  86.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1830,
+                "guard": 8,
+                "peak_mm": 87.05753326416016,
+                "controlled_high_ms": 0
+              },
+              "path": "validate_before_unload_case_7_candidate_1_repeat_2"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1270,
+                "guard": 40,
+                "peak_mm": 26.20983123779297,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.2,
+                  0.75,
+                  0.0,
+                  5,
+                  -0.28,
+                  86.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 2650,
+                "guard": 8,
+                "peak_mm": 87.5628433227539,
+                "controlled_high_ms": 0
+              },
+              "path": "validate_before_unload_case_7_candidate_1_repeat_3"
+            }
+          ]
+        },
+        {
+          "candidate": {
+            "lane": 11,
+            "settings": [
+              "closed",
+              0.0,
+              0.0,
+              false,
+              1.2,
+              0.75,
+              0.0,
+              5,
+              0.28,
+              86.0
+            ],
+            "capture_ms": 850,
+            "settled_ms": 1060,
+            "reanchored": false,
+            "case": 7,
+            "stand_ms": 3580,
+            "stand_start_ms": 2920,
+            "first_guard_ms": null,
+            "guard": 0,
+            "peak_mm": 151.79112243652344,
+            "controlled_high_ms": 4600,
+            "switch_ms": 70
+          },
+          "passed": false,
+          "repeats": [
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1100,
+                "guard": 32,
+                "peak_mm": 26.428565979003906,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.2,
+                  0.75,
+                  0.0,
+                  5,
+                  0.28,
+                  86.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1340,
+                "guard": 1,
+                "peak_mm": 86.2472915649414,
+                "controlled_high_ms": 0
+              },
+              "path": "validate_before_unload_case_7_candidate_2_repeat_1"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1320,
+                "guard": 1,
+                "peak_mm": 66.8250503540039,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.2,
+                  0.75,
+                  0.0,
+                  5,
+                  0.28,
+                  86.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1210,
+                "guard": 1,
+                "peak_mm": 86.10942840576172,
+                "controlled_high_ms": 0
+              },
+              "path": "validate_before_unload_case_7_candidate_2_repeat_2"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1050,
+                "guard": 8,
+                "peak_mm": 56.0612678527832,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.2,
+                  0.75,
+                  0.0,
+                  5,
+                  0.28,
+                  86.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1090,
+                "guard": 17,
+                "peak_mm": 86.70960235595703,
+                "controlled_high_ms": 0
+              },
+              "path": "validate_before_unload_case_7_candidate_2_repeat_3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

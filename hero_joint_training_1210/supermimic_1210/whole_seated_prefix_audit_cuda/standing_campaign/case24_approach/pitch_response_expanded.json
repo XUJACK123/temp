@@ -1,0 +1,68 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "groups": {
+    "wheels": {
+      "eligible": {
+        "0": 7,
+        "1": 6,
+        "2": 5
+      },
+      "pairs": [
+        {
+          "positive_lane": 44,
+          "negative_lane": 6,
+          "match_cost": 0.8118312954902649,
+          "response_rad_s": -0.014715850353240967,
+          "placebo_changes_rad_s": [
+            0.07612461596727371
+          ]
+        }
+      ],
+      "median_response_rad_s": -0.014715850353240967,
+      "agreeing_pairs": 1,
+      "direction_confirmed": false
+    },
+    "hips": {
+      "eligible": {
+        "0": 6,
+        "1": 6,
+        "2": 8
+      },
+      "pairs": [
+        {
+          "positive_lane": 28,
+          "negative_lane": 15,
+          "match_cost": 0.576890766620636,
+          "response_rad_s": -0.0768606960773468,
+          "placebo_changes_rad_s": [
+            -0.13289010524749756,
+            -0.038236863911151886
+          ]
+        },
+        {
+          "positive_lane": 21,
+          "negative_lane": 22,
+          "match_cost": 1.4427990913391113,
+          "response_rad_s": -0.24757538735866547,
+          "placebo_changes_rad_s": [
+            -0.2626594603061676,
+            -0.019947782158851624,
+            -0.13289010524749756
+          ]
+        },
+        {
+          "positive_lane": 17,
+          "negative_lane": 33,
+          "match_cost": 1.9518585205078125,
+          "response_rad_s": 0.8345026969909668,
+          "placebo_changes_rad_s": [
+            -0.019947782158851624
+          ]
+        }
+      ],
+      "median_response_rad_s": -0.0768606960773468,
+      "agreeing_pairs": 2,
+      "direction_confirmed": false
+    }
+  }
+}

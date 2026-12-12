@@ -1,0 +1,37 @@
+{
+  "groups": {
+    "legacy": {
+      "entered": 5,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 2410,
+      "capture_started": 0
+    },
+    "bounded_capture": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 550,
+      "capture_started": 6
+    },
+    "wide_capture": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 1,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 550,
+      "capture_started": 5
+    }
+  },
+  "chosen": null,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013
+}

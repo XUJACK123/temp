@@ -1,0 +1,108 @@
+{
+  "resets": [
+    {
+      "folder": "reset_1",
+      "standing": 17,
+      "teacher": {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 8540,
+        "stand_start_ms": 2460,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.5365753173828,
+        "controlled_high_ms": 9280
+      }
+    },
+    {
+      "folder": "reset_2",
+      "standing": 21,
+      "teacher": {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 8600,
+        "stand_start_ms": 2400,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.6623992919922,
+        "controlled_high_ms": 9360
+      }
+    },
+    {
+      "folder": "reset_3",
+      "standing": 10,
+      "teacher": {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 8480,
+        "stand_start_ms": 2520,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.59947204589844,
+        "controlled_high_ms": 9210
+      }
+    },
+    {
+      "folder": "reset_4",
+      "standing": 9,
+      "teacher": {
+        "lane": 1,
+        "settings": [
+          "closed",
+          0.0,
+          0.0,
+          false,
+          1.35,
+          1.0,
+          98.0
+        ],
+        "capture_ms": 850,
+        "settled_ms": null,
+        "reanchored": true,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2130,
+        "guard": 1,
+        "peak_mm": 88.40676879882812,
+        "controlled_high_ms": 0
+      }
+    }
+  ]
+}

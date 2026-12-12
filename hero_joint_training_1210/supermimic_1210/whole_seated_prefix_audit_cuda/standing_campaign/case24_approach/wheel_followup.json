@@ -1,0 +1,131 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013,
+  "verdict": "diagnostic",
+  "checks": {
+    "wheel_split": {
+      "baseline": {
+        "entered": 5,
+        "guards": 9,
+        "recovered": 2,
+        "s1": 1,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 0,
+        "best_ms": 2400,
+        "stages": {
+          "high_to_stand": 2,
+          "loaded_ascent": 2,
+          "standing_hold": 5
+        }
+      },
+      "combined": {
+        "entered": 3,
+        "guards": 9,
+        "recovered": 2,
+        "s1": 0,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 3,
+        "best_ms": 310,
+        "stages": {
+          "high_to_stand": 4,
+          "loaded_ascent": 2,
+          "standing_hold": 3
+        }
+      },
+      "speed_only": {
+        "entered": 4,
+        "guards": 9,
+        "recovered": 1,
+        "s1": 1,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 4,
+        "best_ms": 1690,
+        "stages": {
+          "high_to_stand": 3,
+          "loaded_ascent": 2,
+          "standing_hold": 4
+        }
+      },
+      "pitch_only": {
+        "entered": 5,
+        "guards": 9,
+        "recovered": 3,
+        "s1": 1,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 4,
+        "best_ms": 2090,
+        "stages": {
+          "high_to_stand": 3,
+          "loaded_ascent": 1,
+          "standing_hold": 5
+        }
+      }
+    },
+    "wheel_timing": {
+      "baseline": {
+        "entered": 4,
+        "guards": 9,
+        "recovered": 2,
+        "s1": 2,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 0,
+        "best_ms": 1670,
+        "stages": {
+          "high_to_stand": 3,
+          "loaded_ascent": 2,
+          "standing_hold": 4
+        }
+      },
+      "detector": {
+        "entered": 3,
+        "guards": 9,
+        "recovered": 0,
+        "s1": 0,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 2,
+        "best_ms": 320,
+        "stages": {
+          "high_to_stand": 4,
+          "loaded_ascent": 2,
+          "standing_hold": 3
+        }
+      },
+      "fixed_1950ms": {
+        "entered": 6,
+        "guards": 9,
+        "recovered": 5,
+        "s1": 1,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 9,
+        "best_ms": 1810,
+        "stages": {
+          "high_to_stand": 1,
+          "loaded_ascent": 2,
+          "standing_hold": 6
+        }
+      },
+      "fixed_2050ms": {
+        "entered": 6,
+        "guards": 9,
+        "recovered": 1,
+        "s1": 1,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 9,
+        "best_ms": 1090,
+        "stages": {
+          "high_to_stand": 2,
+          "loaded_ascent": 1,
+          "standing_hold": 6
+        }
+      }
+    }
+  }
+}

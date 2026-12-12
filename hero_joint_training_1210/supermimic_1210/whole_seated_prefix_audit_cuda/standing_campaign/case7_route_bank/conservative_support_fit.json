@@ -1,0 +1,147 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "threshold": -0.75,
+  "held_passed": false,
+  "fit_lanes": [
+    2,
+    3,
+    5,
+    6,
+    8,
+    9,
+    37,
+    38,
+    40,
+    41,
+    44,
+    47,
+    72,
+    73,
+    76,
+    79,
+    82,
+    83,
+    108,
+    111,
+    114,
+    115,
+    117,
+    118
+  ],
+  "calibration_lanes": [
+    12,
+    15,
+    18,
+    19,
+    21,
+    22,
+    50,
+    51,
+    53,
+    54,
+    56,
+    57,
+    85,
+    86,
+    88,
+    89,
+    92,
+    95,
+    120,
+    121,
+    124,
+    127,
+    130,
+    131
+  ],
+  "held_lanes": [
+    24,
+    25,
+    28,
+    31,
+    34,
+    35,
+    60,
+    63,
+    66,
+    67,
+    69,
+    70,
+    98,
+    99,
+    101,
+    102,
+    104,
+    105,
+    133,
+    134,
+    136,
+    137,
+    140,
+    143
+  ],
+  "held_frozen": {
+    "frames": 1073,
+    "safe_frames": 555,
+    "unsafe_frames": 518,
+    "false_support": 257,
+    "false_unload": 43
+  },
+  "held_conservative": {
+    "frames": 1073,
+    "safe_frames": 555,
+    "unsafe_frames": 518,
+    "false_support": 110,
+    "false_unload": 70
+  },
+  "held_by_seat": [
+    {
+      "frozen": {
+        "frames": 346,
+        "safe_frames": 191,
+        "unsafe_frames": 155,
+        "false_support": 72,
+        "false_unload": 19
+      },
+      "conservative": {
+        "frames": 346,
+        "safe_frames": 191,
+        "unsafe_frames": 155,
+        "false_support": 23,
+        "false_unload": 34
+      }
+    },
+    {
+      "frozen": {
+        "frames": 353,
+        "safe_frames": 182,
+        "unsafe_frames": 171,
+        "false_support": 81,
+        "false_unload": 9
+      },
+      "conservative": {
+        "frames": 353,
+        "safe_frames": 182,
+        "unsafe_frames": 171,
+        "false_support": 31,
+        "false_unload": 17
+      }
+    },
+    {
+      "frozen": {
+        "frames": 374,
+        "safe_frames": 182,
+        "unsafe_frames": 192,
+        "false_support": 104,
+        "false_unload": 15
+      },
+      "conservative": {
+        "frames": 374,
+        "safe_frames": 182,
+        "unsafe_frames": 192,
+        "false_support": 56,
+        "false_unload": 19
+      }
+    }
+  ]
+}

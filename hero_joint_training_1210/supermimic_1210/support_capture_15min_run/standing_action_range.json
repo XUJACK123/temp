@@ -1,0 +1,62 @@
+{
+  "approach_and_standing_bank_late_gate.pt": {
+    "source": "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/results/hero_fold_1207/standing_campaign_1208/grounded_2976_standing_goal_1209/approach_and_standing_bank_late_gate.pt",
+    "n": 192,
+    "height_mm": [
+      124.73635375499725,
+      149.7320830821991
+    ],
+    "within": {
+      "cap018": 0,
+      "cap030": 0,
+      "cap045": 0,
+      "cap055": 0
+    },
+    "requested_max_p50_p90_p99": [
+      0.8341056108474731,
+      0.8753860592842102,
+      0.8957824110984802
+    ],
+    "per_axis_requested_p90": [
+      0.033491622656583786,
+      0.14451546967029572,
+      0.64705890417099,
+      0.016237299889326096,
+      0.13237647712230682,
+      0.8753860592842102
+    ],
+    "rms_parent": 0.4243334233760834,
+    "rms_policy": 0.3609175682067871,
+    "rms_best_cap018": 0.3163481652736664
+  },
+  "standing_bank.pt": {
+    "source": "/mnt/c/Users/xuyue/zhongzhuang-local/seated_v2_review/results/hero_fold_1207/standing_campaign_1208/grounded_2976_standing_goal_1209/short_test_60_controller_bank/standing_bank.pt",
+    "n": 319,
+    "height_mm": [
+      123.40012192726135,
+      152.89349853992462
+    ],
+    "within": {
+      "cap018": 319,
+      "cap030": 319,
+      "cap045": 319,
+      "cap055": 319
+    },
+    "requested_max_p50_p90_p99": [
+      0.02746260166168213,
+      0.05509798973798752,
+      0.06919868290424347
+    ],
+    "per_axis_requested_p90": [
+      0.007201135158538818,
+      0.016002733260393143,
+      0.04565196484327316,
+      0.006416170857846737,
+      0.02165237069129944,
+      0.04973690211772919
+    ],
+    "rms_parent": 0.0177462100982666,
+    "rms_policy": 0.07785823941230774,
+    "rms_best_cap018": 0.0
+  }
+}

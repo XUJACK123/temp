@@ -1,0 +1,747 @@
+{
+  "groups": {
+    "0": {
+      "n": 24,
+      "high_before_failure": 7,
+      "reached_strict_1s": 0,
+      "wheel_unload_during_ascent": 13,
+      "limited_to_loaded_ascent": 17
+    },
+    "1": {
+      "n": 24,
+      "high_before_failure": 10,
+      "reached_strict_1s": 0,
+      "wheel_unload_during_ascent": 11,
+      "limited_to_loaded_ascent": 14
+    },
+    "2": {
+      "n": 24,
+      "high_before_failure": 14,
+      "reached_strict_1s": 2,
+      "wheel_unload_during_ascent": 11,
+      "limited_to_loaded_ascent": 10
+    }
+  },
+  "by_lane": [
+    {
+      "lane": 2,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 79.00788116455078,
+      "peak_pitch_rate": 5.101363658905029
+    },
+    {
+      "lane": 3,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 75.41279602050781,
+      "peak_pitch_rate": 7.452081680297852
+    },
+    {
+      "lane": 5,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 73.77053833007812,
+      "peak_pitch_rate": 6.20096492767334
+    },
+    {
+      "lane": 6,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1120,
+      "peak_loaded_mm": 76.91339874267578,
+      "peak_pitch_rate": 5.549824237823486
+    },
+    {
+      "lane": 8,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1240,
+      "peak_loaded_mm": 91.01644134521484,
+      "peak_pitch_rate": 11.248478889465332
+    },
+    {
+      "lane": 9,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 85.80620574951172,
+      "peak_pitch_rate": 5.774007797241211
+    },
+    {
+      "lane": 12,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1130,
+      "peak_loaded_mm": 78.07296752929688,
+      "peak_pitch_rate": 6.116208553314209
+    },
+    {
+      "lane": 15,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1500,
+      "peak_loaded_mm": 79.07876586914062,
+      "peak_pitch_rate": 5.118409156799316
+    },
+    {
+      "lane": 18,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1160,
+      "peak_loaded_mm": 85.83689880371094,
+      "peak_pitch_rate": 10.773184776306152
+    },
+    {
+      "lane": 19,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1200,
+      "peak_loaded_mm": 87.50343322753906,
+      "peak_pitch_rate": 8.492321014404297
+    },
+    {
+      "lane": 21,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 85.88479614257812,
+      "peak_pitch_rate": 6.258117198944092
+    },
+    {
+      "lane": 22,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1120,
+      "peak_loaded_mm": 76.06929779052734,
+      "peak_pitch_rate": 5.640965461730957
+    },
+    {
+      "lane": 24,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 73.2190170288086,
+      "peak_pitch_rate": 5.3950090408325195
+    },
+    {
+      "lane": 25,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1060,
+      "peak_loaded_mm": 73.19475555419922,
+      "peak_pitch_rate": 4.965141296386719
+    },
+    {
+      "lane": 28,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 70.86502075195312,
+      "peak_pitch_rate": 5.474804878234863
+    },
+    {
+      "lane": 31,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 950,
+      "peak_loaded_mm": 74.53909301757812,
+      "peak_pitch_rate": 5.225729942321777
+    },
+    {
+      "lane": 34,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 78.21076965332031,
+      "peak_pitch_rate": 5.816703796386719
+    },
+    {
+      "lane": 35,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1180,
+      "peak_loaded_mm": 84.64698791503906,
+      "peak_pitch_rate": 11.003936767578125
+    },
+    {
+      "lane": 37,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 78.38258361816406,
+      "peak_pitch_rate": 4.950932502746582
+    },
+    {
+      "lane": 38,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1050,
+      "peak_loaded_mm": 71.67668914794922,
+      "peak_pitch_rate": 5.373068332672119
+    },
+    {
+      "lane": 40,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1150,
+      "peak_loaded_mm": 75.53433227539062,
+      "peak_pitch_rate": 5.628749847412109
+    },
+    {
+      "lane": 41,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 75.431884765625,
+      "peak_pitch_rate": 5.382574558258057
+    },
+    {
+      "lane": 44,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 72.63079071044922,
+      "peak_pitch_rate": 5.460082054138184
+    },
+    {
+      "lane": 47,
+      "seat": 2,
+      "long_stand": true,
+      "stage": "held_10s",
+      "first_high_ms": 1700,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 152.36109924316406,
+      "peak_pitch_rate": 5.640628337860107
+    },
+    {
+      "lane": 50,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 940,
+      "peak_loaded_mm": 68.68721771240234,
+      "peak_pitch_rate": 5.497678756713867
+    },
+    {
+      "lane": 51,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 78.99510955810547,
+      "peak_pitch_rate": 5.512752056121826
+    },
+    {
+      "lane": 53,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 71.99861145019531,
+      "peak_pitch_rate": 5.3496012687683105
+    },
+    {
+      "lane": 54,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 1060,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 82.85711669921875,
+      "peak_pitch_rate": 6.013031482696533
+    },
+    {
+      "lane": 56,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 78.82612609863281,
+      "peak_pitch_rate": 6.334753036499023
+    },
+    {
+      "lane": 57,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1140,
+      "peak_loaded_mm": 75.77139282226562,
+      "peak_pitch_rate": 9.675891876220703
+    },
+    {
+      "lane": 60,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 2390,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 80.44174194335938,
+      "peak_pitch_rate": 5.520160675048828
+    },
+    {
+      "lane": 63,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 1030,
+      "first_unload_ms": 1290,
+      "peak_loaded_mm": 80.39344787597656,
+      "peak_pitch_rate": 5.090051174163818
+    },
+    {
+      "lane": 66,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 67.16809844970703,
+      "peak_pitch_rate": 5.351044178009033
+    },
+    {
+      "lane": 67,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 88.31228637695312,
+      "peak_pitch_rate": 7.251141548156738
+    },
+    {
+      "lane": 69,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 1150,
+      "first_unload_ms": 1190,
+      "peak_loaded_mm": 83.84011840820312,
+      "peak_pitch_rate": 6.559077262878418
+    },
+    {
+      "lane": 70,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 73.60784912109375,
+      "peak_pitch_rate": 5.73870849609375
+    },
+    {
+      "lane": 72,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1110,
+      "peak_loaded_mm": 72.28462219238281,
+      "peak_pitch_rate": 5.26986837387085
+    },
+    {
+      "lane": 73,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 1090,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 80.12053680419922,
+      "peak_pitch_rate": 5.641833305358887
+    },
+    {
+      "lane": 76,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 70.7558822631836,
+      "peak_pitch_rate": 4.968006610870361
+    },
+    {
+      "lane": 79,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 87.39424896240234,
+      "peak_pitch_rate": 5.8445844650268555
+    },
+    {
+      "lane": 82,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 74.81893920898438,
+      "peak_pitch_rate": 6.354401111602783
+    },
+    {
+      "lane": 83,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1480,
+      "peak_loaded_mm": 75.52388000488281,
+      "peak_pitch_rate": 5.767210483551025
+    },
+    {
+      "lane": 85,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 79.72351837158203,
+      "peak_pitch_rate": 5.4112677574157715
+    },
+    {
+      "lane": 86,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1050,
+      "peak_loaded_mm": 85.65630340576172,
+      "peak_pitch_rate": 5.786432266235352
+    },
+    {
+      "lane": 88,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1230,
+      "peak_loaded_mm": 87.18624877929688,
+      "peak_pitch_rate": 8.702056884765625
+    },
+    {
+      "lane": 89,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1480,
+      "peak_loaded_mm": 74.44749450683594,
+      "peak_pitch_rate": 5.608370780944824
+    },
+    {
+      "lane": 92,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1390,
+      "peak_loaded_mm": 85.46025848388672,
+      "peak_pitch_rate": 5.978044033050537
+    },
+    {
+      "lane": 95,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": 1150,
+      "peak_loaded_mm": 85.01889038085938,
+      "peak_pitch_rate": 7.4185709953308105
+    },
+    {
+      "lane": 98,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 940,
+      "peak_loaded_mm": 67.66925811767578,
+      "peak_pitch_rate": 5.864075660705566
+    },
+    {
+      "lane": 99,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1090,
+      "peak_loaded_mm": 70.44781494140625,
+      "peak_pitch_rate": 5.881744384765625
+    },
+    {
+      "lane": 101,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 940,
+      "peak_loaded_mm": 70.42272186279297,
+      "peak_pitch_rate": 5.457764625549316
+    },
+    {
+      "lane": 102,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 72.27152252197266,
+      "peak_pitch_rate": 5.948340892791748
+    },
+    {
+      "lane": 104,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 1040,
+      "first_unload_ms": 1120,
+      "peak_loaded_mm": 80.18550109863281,
+      "peak_pitch_rate": 5.209287166595459
+    },
+    {
+      "lane": 105,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 87.97705078125,
+      "peak_pitch_rate": 6.085899829864502
+    },
+    {
+      "lane": 108,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1500,
+      "peak_loaded_mm": 74.82467651367188,
+      "peak_pitch_rate": 5.6262125968933105
+    },
+    {
+      "lane": 111,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 71.51911926269531,
+      "peak_pitch_rate": 5.164945602416992
+    },
+    {
+      "lane": 114,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 86.08067321777344,
+      "peak_pitch_rate": 5.704331874847412
+    },
+    {
+      "lane": 115,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 1050,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 82.19287109375,
+      "peak_pitch_rate": 5.2890777587890625
+    },
+    {
+      "lane": 117,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 85.48411560058594,
+      "peak_pitch_rate": 7.298170566558838
+    },
+    {
+      "lane": 118,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 87.10767364501953,
+      "peak_pitch_rate": 6.497951507568359
+    },
+    {
+      "lane": 120,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1180,
+      "peak_loaded_mm": 74.3894271850586,
+      "peak_pitch_rate": 7.725283145904541
+    },
+    {
+      "lane": 121,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 88.23430633544922,
+      "peak_pitch_rate": 6.2369890213012695
+    },
+    {
+      "lane": 124,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1170,
+      "peak_loaded_mm": 75.88261413574219,
+      "peak_pitch_rate": 5.990850448608398
+    },
+    {
+      "lane": 127,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1160,
+      "peak_loaded_mm": 87.37395477294922,
+      "peak_pitch_rate": 7.305552005767822
+    },
+    {
+      "lane": 130,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 82.31033325195312,
+      "peak_pitch_rate": 6.7078351974487305
+    },
+    {
+      "lane": 131,
+      "seat": 2,
+      "long_stand": true,
+      "stage": "held_10s",
+      "first_high_ms": 1690,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 152.3930206298828,
+      "peak_pitch_rate": 5.561173915863037
+    },
+    {
+      "lane": 133,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 82.55049896240234,
+      "peak_pitch_rate": 8.233724594116211
+    },
+    {
+      "lane": 134,
+      "seat": 0,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 900,
+      "first_unload_ms": 1100,
+      "peak_loaded_mm": 83.32857513427734,
+      "peak_pitch_rate": 9.247430801391602
+    },
+    {
+      "lane": 136,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "high_to_stand",
+      "first_high_ms": 910,
+      "first_unload_ms": 1150,
+      "peak_loaded_mm": 84.82994079589844,
+      "peak_pitch_rate": 5.570562362670898
+    },
+    {
+      "lane": 137,
+      "seat": 1,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": null,
+      "peak_loaded_mm": 74.15774536132812,
+      "peak_pitch_rate": 5.466994762420654
+    },
+    {
+      "lane": 140,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1240,
+      "peak_loaded_mm": 70.86192321777344,
+      "peak_pitch_rate": 5.992678165435791
+    },
+    {
+      "lane": 143,
+      "seat": 2,
+      "long_stand": false,
+      "stage": "loaded_ascent",
+      "first_high_ms": null,
+      "first_unload_ms": 1200,
+      "peak_loaded_mm": 75.03150177001953,
+      "peak_pitch_rate": 9.520657539367676
+    }
+  ]
+}

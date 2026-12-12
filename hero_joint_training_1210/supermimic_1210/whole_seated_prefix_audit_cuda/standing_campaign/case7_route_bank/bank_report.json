@@ -1,0 +1,652 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "case7_sha256": "eed4a8cf9226042e156ac5c5f5a13f3c3807a5e71074d8a6c60c723de0a628c6",
+  "seed": 561229,
+  "poses": [
+    {
+      "case": 0,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 1,
+          "standing_hold": 1
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 1,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 2,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 2
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 3,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 4,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 5,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        }
+      ]
+    },
+    {
+      "case": 6,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 1,
+          "high_to_stand": 1
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 8,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 9,
+      "seat": 0,
+      "held_1s": [
+        1,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 1,
+          "high_to_stand": 1
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 10,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 11,
+      "seat": 2,
+      "held_1s": [
+        0,
+        1
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 1,
+          "held_10s": 1
+        }
+      ]
+    },
+    {
+      "case": 12,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 13,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 14,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 15,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 16,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 17,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 2
+        },
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        }
+      ]
+    },
+    {
+      "case": 18,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 2
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 19,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 20,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 21,
+      "seat": 0,
+      "held_1s": [
+        1,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 2
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 22,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        }
+      ]
+    },
+    {
+      "case": 23,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 24,
+      "seat": 0,
+      "held_1s": [
+        2,
+        0
+      ],
+      "verified_route": 0,
+      "by_branch_stages": [
+        {
+          "standing_hold": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 25,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 26,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 27,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    },
+    {
+      "case": 28,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 29,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 2
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 30,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 1,
+          "standing_hold": 1
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 31,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        },
+        {
+          "loaded_ascent": 1,
+          "high_to_stand": 1
+        }
+      ]
+    },
+    {
+      "case": 32,
+      "seat": 2,
+      "held_1s": [
+        0,
+        1
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "high_to_stand": 1,
+          "held_10s": 1
+        }
+      ]
+    },
+    {
+      "case": 33,
+      "seat": 0,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "high_to_stand": 2
+        }
+      ]
+    },
+    {
+      "case": 34,
+      "seat": 1,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "standing_hold": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        }
+      ]
+    },
+    {
+      "case": 35,
+      "seat": 2,
+      "held_1s": [
+        0,
+        0
+      ],
+      "verified_route": null,
+      "by_branch_stages": [
+        {
+          "high_to_stand": 1,
+          "loaded_ascent": 1
+        },
+        {
+          "loaded_ascent": 2
+        }
+      ]
+    }
+  ],
+  "unambiguous": 1,
+  "both_routes_failed": 31
+}

@@ -1,0 +1,3107 @@
+{
+  "physical_control_period_ms": 10,
+  "starts_analyzed": 59,
+  "phases": {
+    "low": {
+      "states": 33,
+      "first_loss_from_start_median_ms": 100.0,
+      "category": {
+        "one_wheel_below_12pct": 25,
+        "body_or_other_contact": 7,
+        "both_wheels_below_12pct": 1
+      },
+      "mean_weaker_load_at_loss_bw": 0.05083714267521194,
+      "pulses": 792,
+      "changed_target": 695,
+      "changed_request_before_loss": 628,
+      "changed_effort_before_loss": 620,
+      "command_to_effort_median_ms": 0.0
+    },
+    "pre_loss": {
+      "states": 26,
+      "first_loss_from_start_median_ms": 40.0,
+      "category": {
+        "one_wheel_below_12pct": 22,
+        "body_or_other_contact": 4
+      },
+      "mean_weaker_load_at_loss_bw": 0.016533357736009818,
+      "pulses": 624,
+      "changed_target": 512,
+      "changed_request_before_loss": 502,
+      "changed_effort_before_loss": 487,
+      "command_to_effort_median_ms": 0.0
+    }
+  },
+  "repeated_confirmed": [
+    {
+      "seed": 506017,
+      "case": 18,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 860,
+      "height_mm": 31.404048919677734,
+      "weak_side": 1,
+      "pulse": {
+        "joint": 1,
+        "delta": 0.08,
+        "ticks": 8
+      },
+      "baseline": [
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        },
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        }
+      ],
+      "modified": [
+        {
+          "low_ms": 220,
+          "high_ms": 130,
+          "first_loss_ms": 1090,
+          "first_high_loss_ms": 1090,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 220,
+          "high_ms": 130,
+          "first_loss_ms": 1090,
+          "first_high_loss_ms": 1090,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 506017,
+      "case": 18,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 860,
+      "height_mm": 31.404048919677734,
+      "weak_side": 1,
+      "pulse": {
+        "joint": 1,
+        "delta": 0.15,
+        "ticks": 8
+      },
+      "baseline": [
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        },
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        }
+      ],
+      "modified": [
+        {
+          "low_ms": 220,
+          "high_ms": 110,
+          "first_loss_ms": null,
+          "first_high_loss_ms": null,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 220,
+          "high_ms": 110,
+          "first_loss_ms": null,
+          "first_high_loss_ms": null,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 3,
+      "seat": 1,
+      "initial_height_mm": 33.648834228515625,
+      "identified_weak": 1,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8723136782646179,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6680265069007874,
+          1.0780916213989258
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 3,
+      "seat": 1,
+      "initial_height_mm": 72.23701477050781,
+      "identified_weak": 1,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8723281621932983,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6679892539978027,
+          1.078102707862854
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 4,
+      "seat": 2,
+      "initial_height_mm": 35.80188751220703,
+      "identified_weak": 0,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 8,
+        "elapsed_from_snapshot_ms": 80,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.28553998470306396,
+          0.11477749794721603
+        ],
+        "gaps_mm": [
+          0.5656592845916748,
+          0.9695179462432861
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 4,
+      "seat": 2,
+      "initial_height_mm": 74.5097427368164,
+      "identified_weak": 1,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.2855428457260132,
+          0.11477808654308319
+        ],
+        "gaps_mm": [
+          0.5656517744064331,
+          0.969428539276123
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 8,
+      "seat": 3,
+      "initial_height_mm": 30.96415138244629,
+      "identified_weak": 0,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 12,
+        "elapsed_from_snapshot_ms": 120,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          1.537138819694519
+        ],
+        "gaps_mm": [
+          1.4089196920394897,
+          0.9762383699417114
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 18,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 8,
+      "seat": 3,
+      "initial_height_mm": 69.553466796875,
+      "identified_weak": 0,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          1.5371376276016235
+        ],
+        "gaps_mm": [
+          1.4089494943618774,
+          0.9761340618133545
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 12,
+        "lag_ms": [
+          20,
+          20,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 9,
+      "seat": 1,
+      "initial_height_mm": 31.94820785522461,
+      "identified_weak": 1,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 1,
+        "elapsed_from_snapshot_ms": 10,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.49115046858787537,
+          0.0
+        ],
+        "gaps_mm": [
+          0.8410327434539795,
+          1.041587471961975
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 18,
+        "reached_executed": 18,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 9,
+      "seat": 1,
+      "initial_height_mm": 74.26127624511719,
+      "identified_weak": 1,
+      "source": "probe_00",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.49113065004348755,
+          0.0
+        ],
+        "gaps_mm": [
+          0.8409582376480103,
+          1.0414868593215942
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 10,
+      "seat": 2,
+      "initial_height_mm": 31.184926986694336,
+      "identified_weak": 1,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 6,
+        "elapsed_from_snapshot_ms": 60,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.06828092038631439,
+          0.5535693764686584
+        ],
+        "gaps_mm": [
+          0.990558385848999,
+          0.6759762763977051
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 10,
+      "seat": 2,
+      "initial_height_mm": 57.80671691894531,
+      "identified_weak": 0,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 2,
+        "elapsed_from_snapshot_ms": 20,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.06828716397285461,
+          0.5535825490951538
+        ],
+        "gaps_mm": [
+          0.9905434846878052,
+          0.6759352684020996
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 15,
+      "seat": 1,
+      "initial_height_mm": 34.197391510009766,
+      "identified_weak": 0,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7470470666885376,
+          0.0
+        ],
+        "gaps_mm": [
+          0.9835027456283569,
+          1.0476969480514526
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 15,
+      "seat": 1,
+      "initial_height_mm": 72.1534652709961,
+      "identified_weak": 1,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7470473647117615,
+          0.0
+        ],
+        "gaps_mm": [
+          0.9834803342819214,
+          1.0479166507720947
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 18,
+      "seat": 1,
+      "initial_height_mm": 32.621368408203125,
+      "identified_weak": 1,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 13,
+        "elapsed_from_snapshot_ms": 130,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.8624067306518555
+        ],
+        "gaps_mm": [
+          1.073516845703125,
+          0.5905330181121826
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 18,
+      "seat": 1,
+      "initial_height_mm": 65.8361587524414,
+      "identified_weak": 0,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.8624083399772644
+        ],
+        "gaps_mm": [
+          1.0737404823303223,
+          0.5903244018554688
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 19,
+      "seat": 2,
+      "initial_height_mm": 31.355201721191406,
+      "identified_weak": 1,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 2,
+        "elapsed_from_snapshot_ms": 20,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.9702944159507751
+        ],
+        "gaps_mm": [
+          1.7022714614868164,
+          0.5371533632278442
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 19,
+      "seat": 2,
+      "initial_height_mm": 65.8204574584961,
+      "identified_weak": 0,
+      "source": "probe_01",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.9702842235565186
+        ],
+        "gaps_mm": [
+          1.7023310661315918,
+          0.5372241139411926
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 9,
+        "lag_ms": [
+          30,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 27,
+      "seat": 1,
+      "initial_height_mm": 33.51041793823242,
+      "identified_weak": 0,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.41012752056121826,
+          0.0
+        ],
+        "gaps_mm": [
+          0.7524006366729736,
+          1.1120326519012451
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 18,
+        "reached_executed": 18,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506011,
+      "case": 27,
+      "seat": 1,
+      "initial_height_mm": 77.969970703125,
+      "identified_weak": 1,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.4101255238056183,
+          0.0
+        ],
+        "gaps_mm": [
+          0.7524080276489258,
+          1.1117160320281982
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506011,
+      "case": 34,
+      "seat": 2,
+      "initial_height_mm": 32.34575653076172,
+      "identified_weak": 1,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 3,
+        "elapsed_from_snapshot_ms": 30,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.707887589931488,
+          1.1085902452468872
+        ],
+        "gaps_mm": [
+          -0.4493929445743561,
+          0.4512220621109009
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 24,
+        "reached_executed": 24,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 1,
+      "seat": 2,
+      "initial_height_mm": 32.03788375854492,
+      "identified_weak": 0,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 9,
+        "elapsed_from_snapshot_ms": 90,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7449023723602295,
+          0.0
+        ],
+        "gaps_mm": [
+          0.09722262620925903,
+          1.0066256523132324
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 18,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506013,
+      "case": 1,
+      "seat": 2,
+      "initial_height_mm": 60.88200378417969,
+      "identified_weak": 1,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7449103593826294,
+          0.0
+        ],
+        "gaps_mm": [
+          0.09716302156448364,
+          1.0066256523132324
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 7,
+      "seat": 2,
+      "initial_height_mm": 32.689361572265625,
+      "identified_weak": 1,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 8,
+        "elapsed_from_snapshot_ms": 80,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.8652507662773132
+        ],
+        "gaps_mm": [
+          1.112006664276123,
+          0.46559423208236694
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 24,
+        "reached_executed": 24,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 9,
+      "seat": 1,
+      "initial_height_mm": 31.314685821533203,
+      "identified_weak": 1,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 6,
+        "elapsed_from_snapshot_ms": 60,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.7488387823104858
+        ],
+        "gaps_mm": [
+          1.002561330795288,
+          0.2424679696559906
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 11,
+      "seat": 3,
+      "initial_height_mm": 33.234031677246094,
+      "identified_weak": 0,
+      "source": "probe_02",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          1.3488270044326782,
+          0.4459333121776581
+        ],
+        "gaps_mm": [
+          0.5348101258277893,
+          0.9712204337120056
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 19,
+        "reached_submitted": 18,
+        "reached_executed": 18,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 13,
+      "seat": 2,
+      "initial_height_mm": 34.01564025878906,
+      "identified_weak": 1,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 11,
+        "elapsed_from_snapshot_ms": 110,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.5983136892318726,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6333068013191223,
+          1.0997281074523926
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 22,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506013,
+      "case": 13,
+      "seat": 2,
+      "initial_height_mm": 67.64012908935547,
+      "identified_weak": 1,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.5983083844184875,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6333664059638977,
+          1.0997354984283447
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 16,
+      "seat": 2,
+      "initial_height_mm": 32.578617095947266,
+      "identified_weak": 0,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 13,
+        "elapsed_from_snapshot_ms": 130,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.3636058568954468
+        ],
+        "gaps_mm": [
+          2.1998212337493896,
+          0.7738098502159119
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 18,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506013,
+      "case": 16,
+      "seat": 2,
+      "initial_height_mm": 70.64297485351562,
+      "identified_weak": 0,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.29731327295303345
+        ],
+        "gaps_mm": [
+          1.0109282732009888,
+          0.9364299774169922
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 27,
+      "seat": 1,
+      "initial_height_mm": 33.075927734375,
+      "identified_weak": 1,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 12,
+        "elapsed_from_snapshot_ms": 120,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8169057369232178,
+          0.0
+        ],
+        "gaps_mm": [
+          0.9649581909179688,
+          1.1373646259307861
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506013,
+      "case": 27,
+      "seat": 1,
+      "initial_height_mm": 78.21355438232422,
+      "identified_weak": 1,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 6,
+        "elapsed_from_snapshot_ms": 60,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8169082999229431,
+          0.0
+        ],
+        "gaps_mm": [
+          0.9649097919464111,
+          1.137375831604004
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 28,
+      "seat": 2,
+      "initial_height_mm": 34.23100662231445,
+      "identified_weak": 0,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8897635340690613,
+          0.0
+        ],
+        "gaps_mm": [
+          0.936251163482666,
+          1.02351975440979
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506013,
+      "case": 28,
+      "seat": 2,
+      "initial_height_mm": 73.57640838623047,
+      "identified_weak": 1,
+      "source": "probe_03",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.889764130115509,
+          0.0
+        ],
+        "gaps_mm": [
+          0.9361915588378906,
+          1.0234825611114502
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506013,
+      "case": 33,
+      "seat": 1,
+      "initial_height_mm": 32.96995162963867,
+      "identified_weak": 0,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 9,
+        "elapsed_from_snapshot_ms": 90,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.4785231351852417,
+          0.0
+        ],
+        "gaps_mm": [
+          0.47043338418006897,
+          1.0149962902069092
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506013,
+      "case": 33,
+      "seat": 1,
+      "initial_height_mm": 58.3509521484375,
+      "identified_weak": 1,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.47855091094970703,
+          0.0
+        ],
+        "gaps_mm": [
+          0.47032907605171204,
+          1.0148696899414062
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 3,
+      "seat": 1,
+      "initial_height_mm": 34.548179626464844,
+      "identified_weak": 0,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7397595643997192,
+          0.0
+        ],
+        "gaps_mm": [
+          0.5826019048690796,
+          1.0087006092071533
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 3,
+      "seat": 1,
+      "initial_height_mm": 79.99524688720703,
+      "identified_weak": 1,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.73971027135849,
+          0.0
+        ],
+        "gaps_mm": [
+          0.5826875567436218,
+          1.0086371898651123
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 5,
+      "seat": 3,
+      "initial_height_mm": 34.94028854370117,
+      "identified_weak": 1,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.9299993515014648,
+          0.044367752969264984
+        ],
+        "gaps_mm": [
+          0.2624131739139557,
+          0.7087029218673706
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 5,
+      "seat": 3,
+      "initial_height_mm": 72.38861846923828,
+      "identified_weak": 1,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.929994523525238,
+          0.044366028159856796
+        ],
+        "gaps_mm": [
+          0.2624206244945526,
+          0.7087253332138062
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 6,
+      "seat": 1,
+      "initial_height_mm": 35.208984375,
+      "identified_weak": 0,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 7,
+        "elapsed_from_snapshot_ms": 70,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.3768918514251709,
+          0.0
+        ],
+        "gaps_mm": [
+          0.2920590341091156,
+          1.0121538639068604
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 6,
+      "seat": 1,
+      "initial_height_mm": 58.56257629394531,
+      "identified_weak": 1,
+      "source": "probe_04",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.37688836455345154,
+          0.0
+        ],
+        "gaps_mm": [
+          0.29208138585090637,
+          1.0121352672576904
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 7,
+      "seat": 2,
+      "initial_height_mm": 31.795143127441406,
+      "identified_weak": 1,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 15,
+        "elapsed_from_snapshot_ms": 150,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.7029151916503906
+        ],
+        "gaps_mm": [
+          1.0567679405212402,
+          0.7990077137947083
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 7,
+      "seat": 2,
+      "initial_height_mm": 68.91246032714844,
+      "identified_weak": 0,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.7028985023498535
+        ],
+        "gaps_mm": [
+          1.0568015575408936,
+          0.7990114688873291
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 24,
+        "reached_executed": 24,
+        "lag_ms": [
+          20,
+          20,
+          20,
+          20,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          20,
+          20,
+          20,
+          20,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 9,
+      "seat": 1,
+      "initial_height_mm": 33.59562301635742,
+      "identified_weak": 1,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 16,
+        "elapsed_from_snapshot_ms": 160,
+        "category": "both_wheels_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.0
+        ],
+        "gaps_mm": [
+          1.3132915496826172,
+          1.0939464569091797
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 22,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 16,
+      "seat": 2,
+      "initial_height_mm": 32.96284484863281,
+      "identified_weak": 0,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 13,
+        "elapsed_from_snapshot_ms": 130,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.6070699691772461,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6288923025131226,
+          1.0024495124816895
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 22,
+        "reached_submitted": 18,
+        "reached_executed": 18,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          60,
+          60,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 16,
+      "seat": 2,
+      "initial_height_mm": 78.54641723632812,
+      "identified_weak": 1,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.607076108455658,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6288998126983643,
+          1.0023713111877441
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 17,
+      "seat": 3,
+      "initial_height_mm": 34.15757369995117,
+      "identified_weak": 1,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7422326803207397,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6863586902618408,
+          1.0491572618484497
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 24,
+        "reached_executed": 24,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          20,
+          20,
+          20,
+          20,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 18,
+      "seat": 1,
+      "initial_height_mm": 31.404048919677734,
+      "identified_weak": 1,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 22,
+        "elapsed_from_snapshot_ms": 220,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          1.6434783935546875,
+          0.09394518285989761
+        ],
+        "gaps_mm": [
+          0.08907169103622437,
+          0.9054467082023621
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 24,
+        "reached_executed": 24,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          140,
+          80,
+          140,
+          80,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 19,
+      "seat": 2,
+      "initial_height_mm": 33.7379264831543,
+      "identified_weak": 0,
+      "source": "probe_05",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.40470051765441895,
+          0.0
+        ],
+        "gaps_mm": [
+          0.608187198638916,
+          1.0134763717651367
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 19,
+      "seat": 2,
+      "initial_height_mm": 73.48771667480469,
+      "identified_weak": 1,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.40468737483024597,
+          0.0
+        ],
+        "gaps_mm": [
+          0.6083436012268066,
+          1.013424277305603
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 20,
+      "seat": 3,
+      "initial_height_mm": 29.337629318237305,
+      "identified_weak": 0,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 8,
+        "elapsed_from_snapshot_ms": 80,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.30109089612960815,
+          0.11677699536085129
+        ],
+        "gaps_mm": [
+          0.6443970203399658,
+          0.9751878976821899
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 16,
+        "reached_submitted": 16,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 20,
+      "seat": 3,
+      "initial_height_mm": 58.40818405151367,
+      "identified_weak": 1,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.30109232664108276,
+          0.11678022146224976
+        ],
+        "gaps_mm": [
+          0.6443970203399658,
+          0.9750611782073975
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 22,
+      "seat": 2,
+      "initial_height_mm": 33.49606704711914,
+      "identified_weak": 1,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.48341891169548035
+        ],
+        "gaps_mm": [
+          1.069676160812378,
+          0.7525458931922913
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 22,
+      "seat": 2,
+      "initial_height_mm": 55.0662727355957,
+      "identified_weak": 1,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          1.0499892234802246,
+          0.0
+        ],
+        "gaps_mm": [
+          -0.394970178604126,
+          1.0230765342712402
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 23,
+      "seat": 3,
+      "initial_height_mm": 29.24083137512207,
+      "identified_weak": 0,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 12,
+        "elapsed_from_snapshot_ms": 120,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          1.2349414825439453
+        ],
+        "gaps_mm": [
+          1.7848536968231201,
+          0.7060952186584473
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 16,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 23,
+      "seat": 3,
+      "initial_height_mm": 68.51254272460938,
+      "identified_weak": 0,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "body_or_other_contact",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          1.234946846961975
+        ],
+        "gaps_mm": [
+          1.7899460792541504,
+          0.7044636011123657
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 16,
+        "reached_executed": 12,
+        "lag_ms": [
+          20,
+          20,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 25,
+      "seat": 2,
+      "initial_height_mm": 32.5823860168457,
+      "identified_weak": 1,
+      "source": "probe_06",
+      "first_loss": {
+        "index": 10,
+        "elapsed_from_snapshot_ms": 100,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8290264010429382,
+          0.08565645664930344
+        ],
+        "gaps_mm": [
+          0.4670843482017517,
+          0.9681209921836853
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 25,
+      "seat": 2,
+      "initial_height_mm": 78.70240783691406,
+      "identified_weak": 1,
+      "source": "probe_07",
+      "first_loss": {
+        "index": 4,
+        "elapsed_from_snapshot_ms": 40,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.8290400505065918,
+          0.08565580099821091
+        ],
+        "gaps_mm": [
+          0.46703219413757324,
+          0.9681396484375
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 20,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "phase": "low",
+      "seed": 506017,
+      "case": 35,
+      "seat": 3,
+      "initial_height_mm": 31.47193717956543,
+      "identified_weak": 1,
+      "source": "probe_07",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 0,
+        "loads_bw": [
+          0.0,
+          0.4634832441806793
+        ],
+        "gaps_mm": [
+          1.0284483432769775,
+          0.9019672870635986
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 20,
+        "reached_executed": 20,
+        "lag_ms": [
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          0,
+          0,
+          10,
+          10,
+          0,
+          0,
+          10,
+          10
+        ]
+      }
+    },
+    {
+      "phase": "pre_loss",
+      "seed": 506017,
+      "case": 35,
+      "seat": 3,
+      "initial_height_mm": 57.02625274658203,
+      "identified_weak": 1,
+      "source": "probe_07",
+      "first_loss": {
+        "index": 5,
+        "elapsed_from_snapshot_ms": 50,
+        "category": "one_wheel_below_12pct",
+        "weak_at_loss": 1,
+        "loads_bw": [
+          0.7478493452072144,
+          0.0
+        ],
+        "gaps_mm": [
+          0.5092993378639221,
+          1.015782356262207
+        ]
+      },
+      "response": {
+        "pulses": 24,
+        "reached_target": 24,
+        "reached_submitted": 22,
+        "reached_executed": 22,
+        "lag_ms": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          20,
+          20,
+          10,
+          10,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1051 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "tested": 18,
+  "complete": true,
+  "results": [
+    {
+      "event": {
+        "seed": 517017,
+        "case": 27,
+        "seat": 1,
+        "start_ms": 820,
+        "height_mm": 40.03119468688965,
+        "pitch_rate": -2.751443088054657,
+        "vertical_speed_mps": 0.0607072189450264,
+        "band": 0
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517013,
+        "case": 24,
+        "seat": 1,
+        "start_ms": 880,
+        "height_mm": 41.45058989524841,
+        "pitch_rate": -2.5364279747009277,
+        "vertical_speed_mps": 0.03666474670171738,
+        "band": 0
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517013,
+        "case": 24,
+        "seat": 1,
+        "start_ms": 910,
+        "height_mm": 55.671244859695435,
+        "pitch_rate": -3.140656352043152,
+        "vertical_speed_mps": 0.1677085906267166,
+        "band": 1
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 20,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517017,
+        "case": 27,
+        "seat": 1,
+        "start_ms": 850,
+        "height_mm": 55.4242730140686,
+        "pitch_rate": -3.5804903507232666,
+        "vertical_speed_mps": 0.1915421187877655,
+        "band": 1
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 20,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 30,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517013,
+        "case": 24,
+        "seat": 1,
+        "start_ms": 950,
+        "height_mm": 78.52724194526672,
+        "pitch_rate": -0.9194774925708771,
+        "vertical_speed_mps": 0.09609834849834442,
+        "band": 2
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 70,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517023,
+        "case": 12,
+        "seat": 1,
+        "start_ms": 1110,
+        "height_mm": 79.87218350172043,
+        "pitch_rate": -3.0185943841934204,
+        "vertical_speed_mps": 0.3246132433414459,
+        "band": 2
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 60,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 60,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 50,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517019,
+        "case": 4,
+        "seat": 2,
+        "start_ms": 860,
+        "height_mm": 38.18462789058685,
+        "pitch_rate": -2.469417154788971,
+        "vertical_speed_mps": 0.01165956910699606,
+        "band": 0
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517023,
+        "case": 34,
+        "seat": 2,
+        "start_ms": 1050,
+        "height_mm": 40.077343583106995,
+        "pitch_rate": -3.172898590564728,
+        "vertical_speed_mps": -0.0002280996850458905,
+        "band": 0
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517019,
+        "case": 19,
+        "seat": 2,
+        "start_ms": 800,
+        "height_mm": 60.270845890045166,
+        "pitch_rate": -3.1991031765937805,
+        "vertical_speed_mps": 0.5009987950325012,
+        "band": 1
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517023,
+        "case": 34,
+        "seat": 2,
+        "start_ms": 1090,
+        "height_mm": 54.620563983917236,
+        "pitch_rate": -1.1640753597021103,
+        "vertical_speed_mps": 0.06983907520771027,
+        "band": 1
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517019,
+        "case": 4,
+        "seat": 2,
+        "start_ms": 930,
+        "height_mm": 78.92446964979172,
+        "pitch_rate": -1.5809346735477448,
+        "vertical_speed_mps": 0.15541867911815643,
+        "band": 2
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 30,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517017,
+        "case": 13,
+        "seat": 2,
+        "start_ms": 850,
+        "height_mm": 81.94601535797119,
+        "pitch_rate": -3.4566226601600647,
+        "vertical_speed_mps": 0.30213260650634766,
+        "band": 2
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 10,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517019,
+        "case": 32,
+        "seat": 3,
+        "start_ms": 840,
+        "height_mm": 41.05791449546814,
+        "pitch_rate": -3.8504359126091003,
+        "vertical_speed_mps": 0.08357121795415878,
+        "band": 0
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517013,
+        "case": 20,
+        "seat": 3,
+        "start_ms": 930,
+        "height_mm": 38.32833468914032,
+        "pitch_rate": -3.215204179286957,
+        "vertical_speed_mps": 0.08853258192539215,
+        "band": 0
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517019,
+        "case": 2,
+        "seat": 3,
+        "start_ms": 1180,
+        "height_mm": 54.38797548413277,
+        "pitch_rate": -3.0613303184509277,
+        "vertical_speed_mps": 0.1947026252746582,
+        "band": 1
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 130,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 130,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517011,
+        "case": 14,
+        "seat": 3,
+        "start_ms": 860,
+        "height_mm": 73.76568764448166,
+        "pitch_rate": -4.338085353374481,
+        "vertical_speed_mps": 0.2347363978624344,
+        "band": 1
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517019,
+        "case": 2,
+        "seat": 3,
+        "start_ms": 1250,
+        "height_mm": 81.89788460731506,
+        "pitch_rate": -2.081490606069565,
+        "vertical_speed_mps": 0.29388436675071716,
+        "band": 2
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 120,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 120,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 40,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 50,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 40,
+          "stand_ms": 0
+        }
+      }
+    },
+    {
+      "event": {
+        "seed": 517013,
+        "case": 20,
+        "seat": 3,
+        "start_ms": 990,
+        "height_mm": 81.35056495666504,
+        "pitch_rate": -4.219293296337128,
+        "vertical_speed_mps": 0.09210130572319031,
+        "band": 2
+      },
+      "branches": {
+        "learner": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "learner_repeat": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "existing_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "full_projected_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_slow_strong": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_medium_smooth": {
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        "direct_firm_deep": {
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+"""Replay the complete seated approach and transfer actions as a single episode."""
+import argparse
+import json
+from pathlib import Path
+
+import torch
+
+import coordination_target_control as pd
+from fudan_recover import HORIZON, SIDE_ORDER
+from probe_fudan_contact_path_capture import ContactPathTargets
+from search_fudan_seated_transfer import spawn
+from train_fudan_tail_first_v9 import CONFIG, TailEnv, action, load_policy, save_json, setup, status
+from verify_fudan_stitched_lift import evaluate_interpolation
+
+
+def active_plans(frontier,path,continued):
+    first=json.loads((path/"screened.json").read_text())[:7]
+    second=json.loads((continued/"paired_review.json").read_text())
+    result=[]
+    for i,possible in enumerate(second):
+        src=json.loads((frontier/f"seated_origins_{i}.json").read_text())
+        if len(src)!=3:
+            raise RuntimeError("Each seated panel must contain the three templates")
+        table=[]
+        for j,slot in enumerate(src):
+            ranked=max(possible[1:],key=lambda r:(r["cases"][j]["stop_reason"]==0,
+                                                   r["cases"][j]["transfer_ms"]>=50,
+                                                   r["cases"][j]["transfer_ms"],
+                                                   r["cases"][j]["peak_support_percent"]))
+            table.append(dict(original_row=slot["row"]%36,switch=slot["enabled_ticks"],
+                              contact_recipe=first[slot["row"]//36]["recipe"],
+                              transfer_recipe=ranked["recipe"],candidate=ranked["cases"][j]))
+        result.append(table)
+    return result
+
+
+@torch.no_grad()
+def replay(factory,actor,state,paths,plans,seed,expected=None,record=False,capture=False,brake=0.):
+    count=len(state["history"])
+    env=TailEnv(factory,count,seed,CONFIG["ordered"],False)
+    e=env.e
+    c=e.coordination_target_controller
+    env.restore(env.ids,{k:v.to(env.device) for k,v in state.items()},env.ids)
+    if len(plans)!=3:
+        raise RuntimeError("Missing a template-specific prefix or transfer motion")
+    targets=ContactPathTargets(env,paths,e.tensor([p["contact_recipe"] for p in plans])[env.seat])
+    continuation=e.tensor([p["transfer_recipe"] for p in plans])[env.seat]
+    switch=e.tensor([p["switch"] for p in plans])[env.seat].long()
+    if expected is not None:
+        compare=expected.to(env.device)[env.seat]
+    late=torch.zeros_like(env.done)
+    at_switch=c.action.clone()
+    plant=e.wheel_plant
+    wheels,legs=list(pd.WHEELS),list(pd.LEGS)
+    joints=[plant.joints[j] for j in wheels]
+    sign=torch.zeros_like(c.action[:,wheels])
+    gap=torch.zeros_like(env.peak)
+    error=torch.zeros_like(env.peak)
+    share_best=torch.zeros_like(env.peak)
+    avg=torch.zeros_like(env.peak)
+    stop_ms=torch.full_like(env.elapsed,-1)
+    replay_states=[]
+    anchors={}
+    continued_duration=torch.zeros_like(env.elapsed)
+    continued_best=torch.zeros_like(continued_duration)
+    for step in range(int(e.pre_enable_wait.max())+int(switch.max())+140):
+        new=(~late)&(e.phase>0)&~env.done&(env.elapsed>=switch)
+        late|=new
+        at_switch.copy_(torch.where(new[:,None],c.action,at_switch))
+        rotation=(plant.axes[:,joints]*plant.xmat[:,plant.base,:,1][:,None]).sum(2).sign()
+        sign.copy_(torch.where(new[:,None],rotation,sign))
+        if expected is not None:
+            gap.copy_(torch.where(new,1000.*(e.qpos[:,2]-compare[:,2]).abs(),gap))
+            error.copy_(torch.where(new,(e.qpos[:,7:][:,legs]-compare[:,7:][:,legs]).abs().amax(1),error))
+        reference=targets.command(action(actor,env)[:,SIDE_ORDER])
+        offsets=evaluate_interpolation(continuation,env.elapsed-switch,env.ids)
+        corrected=at_switch.clone()
+        corrected[:,legs]+=offsets[:,:4]/c.scale[legs]
+        corrected[:,wheels]+=sign*offsets[:,4:]/c.scale[wheels]
+        if brake:
+            hips=list(pd.HIPS)
+            q=e.qpos[:,[7,10]]
+            forecast=q+.12*e.qvel[:,[6,9]]
+            safe=forecast.clamp(env.hip_range[0]+.035,env.hip_range[1]-.035)
+            enabled=late&(env.elapsed-switch>=15)
+            corrected[:,hips]+=brake*(safe-forecast)*enabled[:,None]/c.scale[hips]
+        command=torch.where(late[:,None],corrected,reference).clamp(c.minimum,c.maximum)[:,SIDE_ORDER]
+        if record:
+            hips=e.qpos[:,[7,10]]
+            margin=torch.minimum(hips-env.hip_range[0],env.hip_range[1]-hips).amin(1)
+            accepted=(e.phase>0)&~env.done&(margin>.014)
+            replay_states.append((env.history.cpu(),command.cpu(),accepted.cpu(),(10*env.elapsed).cpu()))
+        _,ended,_=env.step(command,HORIZON)
+        stop_ms.copy_(torch.where(ended&(stop_ms<0),10*env.elapsed,stop_ms))
+        wheels_load,_,forbidden=e._contact_values()
+        n=env.belly_force()
+        good=late&~env.done&~forbidden&(wheels_load.amin(1)>=.12)&(env.wheel_ground_gap().amax(1)<=.003)
+        loaded=torch.minimum(wheels_load.sum(1),1.-n).clamp(0.,1.)
+        avg.lerp_(torch.where(good,loaded,0.),.25)
+        share_best.copy_(share_best.maximum(avg))
+        yes=good&(loaded>=.5)
+        continued_duration.copy_(torch.where(yes,continued_duration+1,0))
+        continued_best.copy_(continued_best.maximum(continued_duration))
+        if capture and step%4==3:
+            hips=e.qpos[:,[7,10]]
+            margin=torch.minimum(hips-env.hip_range[0],env.hip_range[1]-hips).amin(1)
+            ready=good&(avg>=.447)&(margin>=.01)&(env.sequence.times[:,0]>=0)
+            quality=avg+.04*(env.sequence.times[:,1]>=0)-.003*e.qvel[:,3:6].norm(dim=1)
+            for seat in range(3):
+                scores=torch.where(ready&(env.seat==seat),quality,-100.)
+                index=scores.argmax()
+                value=float(scores[index])
+                if value>-1 and (seat not in anchors or value>anchors[seat]["quality"]):
+                    current=env.capture(index.reshape(1))
+                    anchors[seat]=dict(quality=value,share=float(avg[index]),row=int(index),
+                        enabled_ticks=int(env.elapsed[index]),transfer=bool(env.sequence.times[index,1]>=0),
+                        state={k:v.cpu() for k,v in current.items()})
+    times=env.sequence.times.cpu().tolist()
+    rows=[]
+    demos=[]
+    if record:
+        history,commands,active,times_recorded=(torch.stack(k,dim=1) for k in zip(*replay_states,strict=True))
+    for i,t in enumerate(times):
+        stopped=int(stop_ms[i])
+        successful=t[0]>=0 and t[1]>=0 and (stopped<0 or stopped-t[1]>=50)
+        rows.append(dict(seat=int(env.seat[i])+1,tail=t[0]>=0,transfer=t[1]>=0,lift=t[2]>=0,
+                         peak_support_percent=100.*float(share_best[i]),stop_reason=int(env.reason[i]),
+                         transfer_ms=10*int(continued_best[i]),switch_vertical_error_mm=float(gap[i]),stop_ms=stopped,
+                         switch_joint_error_rad=float(error[i])))
+        if record and successful:
+            finish=min(t[1]+80,stopped-40) if stopped>=0 else t[1]+80
+            elapsed=times_recorded[i]
+            live=active[i]&(elapsed<=finish)&((elapsed>=t[1]-650)|(elapsed<1200)|(elapsed%40==0))
+            demos.append(dict(seat=int(env.seat[i]),history=history[i,live],action=commands[i,live],
+                              time_ms=elapsed[live],transfer_at_ms=t[1],score=rows[-1]))
+    env.e.close()
+    return rows,demos,anchors
+
+
+def main():
+    args=argparse.ArgumentParser(description=__doc__)
+    for k in ("inputs","checkpoint","paths","frontier","continuation","out"):
+        args.add_argument("--"+k,required=True,type=Path)
+    args.add_argument("--export-frontier",action="store_true")
+    args.add_argument("--skip-matched",action="store_true")
+    args.add_argument("--brake",type=float,default=0.)
+    args.add_argument("--collect-only",action="store_true")
+    opt=args.parse_args()
+    opt.out.mkdir(parents=True,exist_ok=True)
+    torch.set_num_threads(1)
+    plans=active_plans(opt.frontier,opt.paths,opt.continuation)
+    paths=json.loads((opt.paths/"contact_path.json").read_text())
+    save_json(opt.out/"candidate_recipes.json",plans)
+    with torch.cuda.stream(torch.cuda.Stream()):
+        factory=setup(opt.inputs,opt.out)
+        actor=load_policy(opt.checkpoint)
+        if opt.collect_only:
+            examples=[]
+            for seed in (657151,657153):
+                status(opt.out,"collecting_seated_transfer_examples",seed=seed)
+                state=spawn(factory,seed,18)
+                for plan in plans:
+                    _,fresh,_=replay(factory,actor,state,paths,plan,seed,record=True,brake=opt.brake)
+                    examples.extend(fresh)
+            if examples:
+                torch.save(examples,opt.out/"seated_transfer_demos.pt")
+            status(opt.out,"seated_transfer_examples_checked",trajectories=len(examples),
+                   covered_templates=sorted({r["seat"]+1 for r in examples}))
+            return
+        matched=[]
+        independent=[]
+        demonstrations=[]
+        matched_seeds=() if opt.skip_matched else (657017,657019)
+        for i,seed in enumerate(matched_seeds):
+            status(opt.out,"matching_seated_changeover",seed=seed)
+            state=spawn(factory,seed,36)
+            selected=[r["original_row"] for r in plans[i]]
+            initial={k:v[selected] for k,v in state.items()}
+            exact=torch.load(opt.frontier/f"complete_seated_bank_{i}.pt",map_location="cpu",weights_only=True)
+            actual,demos,_=replay(factory,actor,initial,paths,plans[i],seed,expected=exact["sim.qpos"],record=True,
+                                  brake=opt.brake)
+            matched.append(dict(seed=seed,rows=actual))
+            demonstrations.extend(demos)
+        save_json(opt.out/"matched.json",matched)
+        if demonstrations:
+            torch.save(demonstrations,opt.out/"seated_transfer_demos.pt")
+        for index,seed in enumerate((657101,657103)):
+            status(opt.out,"independent_complete_seated",seed=seed)
+            state=spawn(factory,seed,36)
+            rows=[]
+            bank={}
+            for plan_index,plan in enumerate(plans):
+                actual,_,anchors=replay(factory,actor,state,paths,plan,seed,capture=opt.export_frontier,brake=opt.brake)
+                rows.append(actual)
+                for seat,entry in anchors.items():
+                    if seat not in bank or entry["quality"]>bank[seat]["quality"]:
+                        bank[seat]=dict(entry,plan=plan_index)
+            independent.append(dict(seed=seed,rows=rows))
+            save_json(opt.out/"independent.json",independent)
+            if len(bank)==3:
+                merged={k:torch.cat([bank[j]["state"][k] for j in range(3)]) for k in bank[0]["state"]}
+                torch.save(merged,opt.out/f"complete_seated_bank_{index}.pt")
+                save_json(opt.out/f"seated_origins_{index}.json",[dict(seat=j+1,seed=seed,
+                          **{k:v for k,v in item.items() if k!="state"}) for j,item in sorted(bank.items())])
+    status(opt.out,"seated_transfer_replay_checked")
+
+
+if __name__=="__main__":
+    main()

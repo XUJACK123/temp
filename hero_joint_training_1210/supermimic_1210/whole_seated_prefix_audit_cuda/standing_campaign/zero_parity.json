@@ -1,0 +1,17 @@
+{
+  "frames": 420,
+  "lanes": 2,
+  "route": [
+    0,
+    1
+  ],
+  "max_abs_by_channel": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ],
+  "passed": true
+}

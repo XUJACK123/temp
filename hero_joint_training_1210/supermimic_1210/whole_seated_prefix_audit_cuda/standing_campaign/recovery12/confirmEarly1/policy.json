@@ -1,0 +1,34 @@
+{
+  "source": "f50114465fff6c6b5f6c51089209dde7ff22e1106411ec6e445e5e0893955e0a",
+  "minute": 10,
+  "seed": 585613,
+  "arms": {
+    "base": [
+      0,
+      0
+    ],
+    "repeat": [
+      0,
+      0
+    ],
+    "right": [
+      0.032,
+      0
+    ],
+    "right_repeat": [
+      0.032,
+      0
+    ],
+    "pair": [
+      0.032,
+      0.032
+    ],
+    "small": [
+      0.016,
+      0
+    ]
+  },
+  "period_ms": 1.0,
+  "primary": "right",
+  "implementation": "4bca4f52fdba9bc57e91abbe7d9ae9060895a63bddac29ff73357e6c71ba09c8"
+}

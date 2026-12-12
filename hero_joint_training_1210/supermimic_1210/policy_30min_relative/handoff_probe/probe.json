@@ -1,0 +1,65 @@
+{
+  "phase": "finished",
+  "seeds": [
+    {
+      "seed": 502251,
+      "policies": {
+        "parent": {
+          "n": 36,
+          "low100": 11,
+          "high120": 0,
+          "high_any": 5,
+          "longest_high": 20,
+          "stopped": 36
+        },
+        "minute_30": {
+          "n": 36,
+          "low100": 0,
+          "high120": 0,
+          "high_any": 9,
+          "longest_high": 30,
+          "stopped": 36
+        },
+        "handoff": {
+          "n": 36,
+          "low100": 14,
+          "high120": 0,
+          "high_any": 14,
+          "longest_high": 70,
+          "stopped": 35
+        }
+      },
+      "switched": 19
+    },
+    {
+      "seed": 502257,
+      "policies": {
+        "parent": {
+          "n": 36,
+          "low100": 7,
+          "high120": 0,
+          "high_any": 3,
+          "longest_high": 40,
+          "stopped": 36
+        },
+        "minute_30": {
+          "n": 36,
+          "low100": 0,
+          "high120": 0,
+          "high_any": 7,
+          "longest_high": 10,
+          "stopped": 36
+        },
+        "handoff": {
+          "n": 36,
+          "low100": 7,
+          "high120": 0,
+          "high_any": 10,
+          "longest_high": 60,
+          "stopped": 36
+        }
+      },
+      "switched": 16
+    }
+  ]
+}

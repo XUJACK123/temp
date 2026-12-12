@@ -1,0 +1,72 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013,
+  "verdict": "diagnostic",
+  "checks": {
+    "wheel_servo": {
+      "legacy": {
+        "entered": 5,
+        "guards": 9,
+        "recovered": 2,
+        "s1": 0,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 0,
+        "rate_servo_started": 0,
+        "best_ms": 420,
+        "stages": {
+          "high_to_stand": 2,
+          "loaded_ascent": 2,
+          "standing_hold": 5
+        }
+      },
+      "legacy_with_feedback": {
+        "entered": 3,
+        "guards": 9,
+        "recovered": 1,
+        "s1": 0,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 9,
+        "rate_servo_started": 0,
+        "best_ms": 850,
+        "stages": {
+          "high_to_stand": 5,
+          "loaded_ascent": 1,
+          "standing_hold": 3
+        }
+      },
+      "rate": {
+        "entered": 5,
+        "guards": 9,
+        "recovered": 3,
+        "s1": 0,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 0,
+        "rate_servo_started": 9,
+        "best_ms": 970,
+        "stages": {
+          "high_to_stand": 2,
+          "loaded_ascent": 2,
+          "standing_hold": 5
+        }
+      },
+      "rate_with_feedback": {
+        "entered": 7,
+        "guards": 9,
+        "recovered": 5,
+        "s1": 2,
+        "s3": 0,
+        "s10": 0,
+        "corrected": 9,
+        "rate_servo_started": 9,
+        "best_ms": 1250,
+        "stages": {
+          "high_to_stand": 2,
+          "standing_hold": 7
+        }
+      }
+    }
+  }
+}

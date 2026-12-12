@@ -1,0 +1,767 @@
+{
+  "train": [
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225156/run_01",
+      "contract_ms": 222.0,
+      "balance_ms": 406.0,
+      "start_pitch_deg": -3.0940253213706472,
+      "leg_mm": [
+        [
+          407.83,
+          404.2
+        ],
+        [
+          230.99,
+          231.88
+        ],
+        [
+          178.64,
+          179.54
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.83,
+            -119.83
+          ],
+          [
+            -387.12,
+            -116.24
+          ]
+        ],
+        [
+          [
+            -177.96,
+            -147.27
+          ],
+          [
+            -179.32,
+            -147.01
+          ]
+        ],
+        [
+          [
+            -115.24,
+            -136.5
+          ],
+          [
+            -116.51,
+            -136.61
+          ]
+        ]
+      ],
+      "reference_rows": 279,
+      "actual_tx_period_ms": 2.0035
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225156/run_02",
+      "contract_ms": 224.0,
+      "balance_ms": 410.0,
+      "start_pitch_deg": -3.296632424371909,
+      "leg_mm": [
+        [
+          407.54,
+          404.42
+        ],
+        [
+          232.33,
+          232.44
+        ],
+        [
+          178.14,
+          179.24
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.0,
+            -121.54
+          ],
+          [
+            -387.47,
+            -115.86
+          ]
+        ],
+        [
+          [
+            -177.39,
+            -150.04
+          ],
+          [
+            -179.7,
+            -147.44
+          ]
+        ],
+        [
+          [
+            -113.82,
+            -137.04
+          ],
+          [
+            -116.78,
+            -135.98
+          ]
+        ]
+      ],
+      "reference_rows": 281,
+      "actual_tx_period_ms": 2.004
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225156/run_03",
+      "contract_ms": 224.0,
+      "balance_ms": 408.0,
+      "start_pitch_deg": -3.2310352875831065,
+      "leg_mm": [
+        [
+          407.76,
+          405.84
+        ],
+        [
+          231.44,
+          232.89
+        ],
+        [
+          179.24,
+          179.85
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -390.08,
+            -118.77
+          ],
+          [
+            -389.93,
+            -112.54
+          ]
+        ],
+        [
+          [
+            -176.82,
+            -149.32
+          ],
+          [
+            -180.27,
+            -147.45
+          ]
+        ],
+        [
+          [
+            -114.79,
+            -137.66
+          ],
+          [
+            -117.38,
+            -136.26
+          ]
+        ]
+      ],
+      "reference_rows": 280,
+      "actual_tx_period_ms": 2.014
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225156/run_04",
+      "contract_ms": 226.0,
+      "balance_ms": 414.0,
+      "start_pitch_deg": -3.420233021696341,
+      "leg_mm": [
+        [
+          407.61,
+          403.59
+        ],
+        [
+          231.88,
+          233.45
+        ],
+        [
+          177.84,
+          179.14
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.39,
+            -120.52
+          ],
+          [
+            -386.09,
+            -117.55
+          ]
+        ],
+        [
+          [
+            -177.28,
+            -149.48
+          ],
+          [
+            -180.42,
+            -148.15
+          ]
+        ],
+        [
+          [
+            -113.47,
+            -136.94
+          ],
+          [
+            -116.66,
+            -135.95
+          ]
+        ]
+      ],
+      "reference_rows": 283,
+      "actual_tx_period_ms": 2.008
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225156/run_05",
+      "contract_ms": 218.0,
+      "balance_ms": 398.0,
+      "start_pitch_deg": -3.2487397782420144,
+      "leg_mm": [
+        [
+          407.32,
+          403.29
+        ],
+        [
+          229.65,
+          231.32
+        ],
+        [
+          178.54,
+          179.85
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -388.27,
+            -123.11
+          ],
+          [
+            -385.72,
+            -117.76
+          ]
+        ],
+        [
+          [
+            -176.47,
+            -146.96
+          ],
+          [
+            -179.06,
+            -146.45
+          ]
+        ],
+        [
+          [
+            -115.54,
+            -136.11
+          ],
+          [
+            -117.59,
+            -136.08
+          ]
+        ]
+      ],
+      "reference_rows": 275,
+      "actual_tx_period_ms": 2.0315
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225156/run_06",
+      "contract_ms": 220.0,
+      "balance_ms": 404.0,
+      "start_pitch_deg": -3.2582847541636957,
+      "leg_mm": [
+        [
+          407.54,
+          404.65
+        ],
+        [
+          229.65,
+          231.88
+        ],
+        [
+          177.44,
+          179.14
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -390.01,
+            -118.25
+          ],
+          [
+            -387.64,
+            -116.08
+          ]
+        ],
+        [
+          [
+            -177.49,
+            -145.73
+          ],
+          [
+            -179.1,
+            -147.29
+          ]
+        ],
+        [
+          [
+            -114.47,
+            -135.58
+          ],
+          [
+            -115.93,
+            -136.57
+          ]
+        ]
+      ],
+      "reference_rows": 278,
+      "actual_tx_period_ms": 2.015
+    }
+  ],
+  "held": [
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225902/run_01",
+      "contract_ms": 226.0,
+      "balance_ms": 414.0,
+      "start_pitch_deg": -3.193759530187762,
+      "leg_mm": [
+        [
+          407.83,
+          404.42
+        ],
+        [
+          232.33,
+          233.9
+        ],
+        [
+          178.54,
+          179.34
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.46,
+            -121.03
+          ],
+          [
+            -387.74,
+            -114.97
+          ]
+        ],
+        [
+          [
+            -177.27,
+            -150.17
+          ],
+          [
+            -180.88,
+            -148.29
+          ]
+        ],
+        [
+          [
+            -114.07,
+            -137.35
+          ],
+          [
+            -116.58,
+            -136.28
+          ]
+        ]
+      ],
+      "reference_rows": 283,
+      "actual_tx_period_ms": 2.0305
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225902/run_02",
+      "contract_ms": 220.0,
+      "balance_ms": 404.0,
+      "start_pitch_deg": -3.318392339850512,
+      "leg_mm": [
+        [
+          407.17,
+          403.06
+        ],
+        [
+          229.76,
+          231.77
+        ],
+        [
+          177.24,
+          179.44
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.15,
+            -119.79
+          ],
+          [
+            -385.36,
+            -118.14
+          ]
+        ],
+        [
+          [
+            -177.4,
+            -146.01
+          ],
+          [
+            -179.29,
+            -146.87
+          ]
+        ],
+        [
+          [
+            -114.65,
+            -135.16
+          ],
+          [
+            -116.49,
+            -136.49
+          ]
+        ]
+      ],
+      "reference_rows": 278,
+      "actual_tx_period_ms": 2.019
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225902/run_03",
+      "contract_ms": 222.0,
+      "balance_ms": 408.0,
+      "start_pitch_deg": -3.532051115815677,
+      "leg_mm": [
+        [
+          407.1,
+          405.84
+        ],
+        [
+          230.76,
+          232.33
+        ],
+        [
+          177.94,
+          179.24
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.22,
+            -119.32
+          ],
+          [
+            -389.49,
+            -114.03
+          ]
+        ],
+        [
+          [
+            -176.99,
+            -148.08
+          ],
+          [
+            -179.67,
+            -147.3
+          ]
+        ],
+        [
+          [
+            -114.21,
+            -136.45
+          ],
+          [
+            -116.68,
+            -136.07
+          ]
+        ]
+      ],
+      "reference_rows": 280,
+      "actual_tx_period_ms": 2.016
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225902/run_04",
+      "contract_ms": 226.0,
+      "balance_ms": 414.0,
+      "start_pitch_deg": -3.373555935795297,
+      "leg_mm": [
+        [
+          407.83,
+          404.95
+        ],
+        [
+          232.89,
+          233.23
+        ],
+        [
+          179.04,
+          179.85
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.46,
+            -121.03
+          ],
+          [
+            -388.28,
+            -114.97
+          ]
+        ],
+        [
+          [
+            -178.22,
+            -149.92
+          ],
+          [
+            -180.48,
+            -147.73
+          ]
+        ],
+        [
+          [
+            -114.87,
+            -137.33
+          ],
+          [
+            -117.07,
+            -136.53
+          ]
+        ]
+      ],
+      "reference_rows": 283,
+      "actual_tx_period_ms": 2.002
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225902/run_05",
+      "contract_ms": 226.0,
+      "balance_ms": 416.0,
+      "start_pitch_deg": -3.3001632052859824,
+      "leg_mm": [
+        [
+          406.95,
+          404.05
+        ],
+        [
+          232.11,
+          234.79
+        ],
+        [
+          178.34,
+          179.34
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.44,
+            -118.08
+          ],
+          [
+            -387.59,
+            -114.12
+          ]
+        ],
+        [
+          [
+            -177.45,
+            -149.62
+          ],
+          [
+            -181.57,
+            -148.86
+          ]
+        ],
+        [
+          [
+            -113.95,
+            -137.19
+          ],
+          [
+            -116.38,
+            -136.46
+          ]
+        ]
+      ],
+      "reference_rows": 284,
+      "actual_tx_period_ms": 2.003
+    },
+    {
+      "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_六次起身_20261207_225902/run_06",
+      "contract_ms": 226.0,
+      "balance_ms": 414.0,
+      "start_pitch_deg": -3.163125064543197,
+      "leg_mm": [
+        [
+          407.83,
+          403.29
+        ],
+        [
+          232.78,
+          234.12
+        ],
+        [
+          178.54,
+          179.75
+        ]
+      ],
+      "axle_xz_mm": [
+        [
+          [
+            -389.46,
+            -121.03
+          ],
+          [
+            -386.43,
+            -115.39
+          ]
+        ],
+        [
+          [
+            -177.96,
+            -150.05
+          ],
+          [
+            -180.83,
+            -148.71
+          ]
+        ],
+        [
+          [
+            -114.07,
+            -137.35
+          ],
+          [
+            -117.06,
+            -136.41
+          ]
+        ]
+      ],
+      "reference_rows": 283,
+      "actual_tx_period_ms": 2.0025
+    }
+  ],
+  "left_video_case": {
+    "path": "/mnt/d/robomaster_material/electric_contol/zhongzhuang/experiment_video/7-12-2026/Hero_起身_20261207_224530",
+    "contract_ms": 224.0,
+    "balance_ms": 410.0,
+    "start_pitch_deg": -3.331003003492471,
+    "leg_mm": [
+      [
+        406.88,
+        404.57
+      ],
+      [
+        232.11,
+        232.11
+      ],
+      [
+        178.74,
+        179.14
+      ]
+    ],
+    "axle_xz_mm": [
+      [
+        [
+          -387.94,
+          -122.68
+        ],
+        [
+          -388.4,
+          -113.23
+        ]
+      ],
+      [
+        [
+          -176.64,
+          -150.57
+        ],
+        [
+          -179.61,
+          -147.02
+        ]
+      ],
+      [
+        [
+          -113.78,
+          -137.85
+        ],
+        [
+          -117.08,
+          -135.59
+        ]
+      ]
+    ],
+    "reference_rows": 281,
+    "actual_tx_period_ms": 2.0125
+  },
+  "can_response": {
+    "LF": {
+      "delay_ms": 0.0,
+      "response_tau_ms": 22.0,
+      "gain": 0.912274202778741,
+      "train_rmse_nm": 8.053638983994517,
+      "held_raw_rmse_nm": 10.612960753551423,
+      "held_fit_rmse_nm": 8.178000330613854
+    },
+    "LB": {
+      "delay_ms": 0.0,
+      "response_tau_ms": 16.0,
+      "gain": 0.9821688600533542,
+      "train_rmse_nm": 6.271715995298473,
+      "held_raw_rmse_nm": 7.889465022162272,
+      "held_fit_rmse_nm": 6.07961917668581
+    },
+    "RF": {
+      "delay_ms": 0.0,
+      "response_tau_ms": 22.0,
+      "gain": 0.9150473898922536,
+      "train_rmse_nm": 8.554316509931498,
+      "held_raw_rmse_nm": 9.450872307821566,
+      "held_fit_rmse_nm": 7.407480973468822
+    },
+    "RB": {
+      "delay_ms": 0.0,
+      "response_tau_ms": 8.0,
+      "gain": 0.99300876522631,
+      "train_rmse_nm": 2.983058451366669,
+      "held_raw_rmse_nm": 4.80905380968125,
+      "held_fit_rmse_nm": 3.482305780270822
+    },
+    "LW": {
+      "delay_ms": 0.0,
+      "response_tau_ms": 0.0,
+      "gain": 1.1092723999680385,
+      "train_rmse_nm": 0.09159584427425352,
+      "held_raw_rmse_nm": 0.09051558203259834,
+      "held_fit_rmse_nm": 0.08831393419232836
+    },
+    "RW": {
+      "delay_ms": 0.0,
+      "response_tau_ms": 0.0,
+      "gain": 1.111780848454147,
+      "train_rmse_nm": 0.09369950656536166,
+      "held_raw_rmse_nm": 0.08506274221220987,
+      "held_fit_rmse_nm": 0.0833227512844205
+    }
+  },
+  "wheel_vector_units": "m, longitudinal, up; from virtual hip to axle",
+  "channels": [
+    "LF",
+    "LB",
+    "RF",
+    "RB",
+    "LW",
+    "RW"
+  ]
+}

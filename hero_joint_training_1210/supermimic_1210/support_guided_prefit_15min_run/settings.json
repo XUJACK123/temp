@@ -1,0 +1,29 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 506091,
+  "worlds": 256,
+  "rollout_steps": 72,
+  "mix": [
+    0.5,
+    0.2,
+    0.3
+  ],
+  "action_authority": 0.18,
+  "residual_latent_std": 0.23,
+  "sync_max": 0.0038000000000000004,
+  "sync_deadband_mm": 20.0,
+  "sync_full_mm": 170.0,
+  "start_height_mm": 35.0,
+  "full_height_mm": 80.0,
+  "budget_seconds": 900,
+  "guide_weight": 0.45,
+  "preserve_action_weight": 0.18,
+  "supervised_prefit": true,
+  "pitch_forecast_ms": 30,
+  "pitch_penalty_cap": 0.003,
+  "pitch_hold_reduction": 0.75,
+  "trend_cap": 0.0035,
+  "extra_loss_cap": 0.004,
+  "max_hold_reduction": 0.85,
+  "residual_start_sha": "47552137f54a08a1dc0bd0cc4532ef5d587fed54256e0434c2dbc1a8ee0d82b1"
+}

@@ -1,0 +1,90 @@
+{
+  "base": {
+    "n": 256,
+    "s1": 22,
+    "s3": 0,
+    "s10": 0,
+    "guard": 218,
+    "added": 0,
+    "lost": 0,
+    "pressure": 0,
+    "belly": 179
+  },
+  "repeat": {
+    "n": 256,
+    "s1": 22,
+    "s3": 0,
+    "s10": 0,
+    "guard": 220,
+    "added": 0,
+    "lost": 0,
+    "pressure": 0,
+    "belly": 181
+  },
+  "mix90": {
+    "n": 256,
+    "s1": 26,
+    "s3": 0,
+    "s10": 0,
+    "guard": 206,
+    "added": 14,
+    "lost": 10,
+    "pressure": 2,
+    "belly": 173
+  },
+  "mix94": {
+    "n": 256,
+    "s1": 32,
+    "s3": 0,
+    "s10": 0,
+    "guard": 207,
+    "added": 15,
+    "lost": 5,
+    "pressure": 0,
+    "belly": 173
+  },
+  "knee94": {
+    "n": 256,
+    "s1": 30,
+    "s3": 0,
+    "s10": 0,
+    "guard": 204,
+    "added": 12,
+    "lost": 4,
+    "pressure": 1,
+    "belly": 171
+  },
+  "wheel94": {
+    "n": 256,
+    "s1": 27,
+    "s3": 0,
+    "s10": 0,
+    "guard": 215,
+    "added": 8,
+    "lost": 3,
+    "pressure": 0,
+    "belly": 176
+  },
+  "mix95": {
+    "n": 256,
+    "s1": 29,
+    "s3": 0,
+    "s10": 0,
+    "guard": 209,
+    "added": 9,
+    "lost": 2,
+    "pressure": 0,
+    "belly": 179
+  },
+  "mix96": {
+    "n": 256,
+    "s1": 25,
+    "s3": 0,
+    "s10": 0,
+    "guard": 215,
+    "added": 8,
+    "lost": 5,
+    "pressure": 0,
+    "belly": 184
+  }
+}

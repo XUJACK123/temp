@@ -1,0 +1,135 @@
+{
+  "gravity_mps2": [
+    0.0,
+    0.0,
+    -9.81
+  ],
+  "mass_kg": 21.9,
+  "gravity_disabled": false,
+  "max_body_gravcomp": 0.0,
+  "flight_com_az_mps2": -9.803907620876666,
+  "flight_com_start_vz_mps": 1.1367778188487383,
+  "flight_fit_window_ms": [
+    1100,
+    1135
+  ],
+  "candidate_reward_rows": [
+    {
+      "ms": 1040.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.007655775174498558,
+      "tilt": -0.0005721829365938902,
+      "contact_or_load_loss": -0.0,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": 0.003583592129871249,
+      "base_vz_mps": 0.9598649
+    },
+    {
+      "ms": 1050.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.00012106596841476858,
+      "high_hold": 0.007639832329005003,
+      "tilt": -0.0006276372005231678,
+      "contact_or_load_loss": -0.0,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": 0.0036332609597593546,
+      "base_vz_mps": 1.085226
+    },
+    {
+      "ms": 1060.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.007624573074281216,
+      "tilt": -0.000676570285577327,
+      "contact_or_load_loss": -0.0,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": 0.003448002738878131,
+      "base_vz_mps": 1.2032287
+    },
+    {
+      "ms": 1070.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.0076119862496852875,
+      "tilt": -0.0007038783514872193,
+      "contact_or_load_loss": -0.0,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": 0.0034081076737493277,
+      "base_vz_mps": 1.3085352
+    },
+    {
+      "ms": 1080.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.007611590903252363,
+      "tilt": -0.0004431694687809795,
+      "contact_or_load_loss": -0.0,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": 0.0036684211809188128,
+      "base_vz_mps": 1.3495212
+    },
+    {
+      "ms": 1090.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.0,
+      "tilt": -6.149790351628326e-06,
+      "contact_or_load_loss": -0.001500000013038516,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": -0.005006149876862764,
+      "base_vz_mps": 1.2856733
+    },
+    {
+      "ms": 1100.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.0,
+      "tilt": -0.0,
+      "contact_or_load_loss": -0.001500000013038516,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": -0.005000000121071935,
+      "base_vz_mps": 1.1590637
+    },
+    {
+      "ms": 1110.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.0,
+      "tilt": -0.0,
+      "contact_or_load_loss": -0.001500000013038516,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": -0.005000000121071935,
+      "base_vz_mps": 1.016422
+    },
+    {
+      "ms": 1120.0,
+      "light_wheel_load": 0.0,
+      "loaded_height": 0.0,
+      "finish_height": 0.0,
+      "high_hold": 0.0,
+      "tilt": -0.0,
+      "contact_or_load_loss": -0.001500000013038516,
+      "fast_ascent": -0.001500000013038516,
+      "wheel_sync": -0.0020000000949949026,
+      "total": -0.005000000121071935,
+      "base_vz_mps": 0.86844504
+    }
+  ]
+}

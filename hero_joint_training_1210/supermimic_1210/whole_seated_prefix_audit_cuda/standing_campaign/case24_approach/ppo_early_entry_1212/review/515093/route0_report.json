@@ -1,0 +1,33 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "checkpoint_sha256": "b0eb28003d70c76730778c08fcfac29754e59fe157bfdad84d7931988ed37306",
+  "seed": 515093,
+  "route0_poses": 10,
+  "control": {
+    "entered": 7,
+    "guards": 20,
+    "recovered": 5,
+    "s1": 3,
+    "s3": 1,
+    "s10": 0
+  },
+  "candidate": {
+    "entered": 9,
+    "guards": 20,
+    "recovered": 4,
+    "s1": 3,
+    "s3": 3,
+    "s10": 0
+  },
+  "replicated_wins": {
+    "s1": [],
+    "s3": [],
+    "s10": []
+  },
+  "replicated_losses": {
+    "s1": [],
+    "s3": [],
+    "s10": []
+  },
+  "suitable_for_long_training": false
+}

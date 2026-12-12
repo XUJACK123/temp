@@ -1,0 +1,27 @@
+{
+  "minute05_both_confirmation": {
+    "matched_active_trajectories": 5,
+    "entry_start_relative_to_first_strict_ms": [
+      50,
+      120,
+      60,
+      50,
+      70
+    ],
+    "triggered_before_first_strict": 0
+  },
+  "minute05_components": {
+    "matched_active_trajectories": 8,
+    "entry_start_relative_to_first_strict_ms": [
+      60,
+      50,
+      50,
+      50,
+      80,
+      130,
+      70,
+      90
+    ],
+    "triggered_before_first_strict": 0
+  }
+}

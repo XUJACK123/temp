@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "checks": {
+    "default_reward_unchanged": true,
+    "zero_in_deadband": true,
+    "increasing_penalty": true,
+    "no_extra_cost_when_closing": true,
+    "capped": true,
+    "only_after_support": true
+  },
+  "costs": {
+    "inside_deadband": 0.0,
+    "moderate": 0.0005000000819563866,
+    "widening": 0.0013888890389353037,
+    "closing": 0.0005000000819563866,
+    "capped": 0.001999999862164259,
+    "early_low": 0.0,
+    "body_contact": 0.0,
+    "pre_gate": 0.0
+  },
+  "restored_snapshots": {
+    "low": {
+      "snapshots": 33,
+      "median_mm": 64.2175064086914,
+      "max_mm": 215.85997009277344,
+      "mean_initial_cost": 1.3614444469567388e-06
+    },
+    "pre_loss": {
+      "snapshots": 26,
+      "median_mm": 36.88774871826172,
+      "max_mm": 166.41294860839844,
+      "mean_initial_cost": 0.0003736111684702337
+    }
+  }
+}

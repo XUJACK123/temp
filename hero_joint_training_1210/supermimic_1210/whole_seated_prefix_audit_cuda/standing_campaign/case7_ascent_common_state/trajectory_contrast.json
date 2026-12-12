@@ -1,0 +1,375 @@
+{
+  "fork_ms": 850,
+  "records": [
+    {
+      "pose": 1,
+      "arm": 0,
+      "first_ms": null,
+      "stand_ms": 0,
+      "load_frames": 17,
+      "hard_unload_frames": 4,
+      "high_pitch_rate_frames": 7,
+      "milestones": {
+        "850": {
+          "abdominal_mm": 61.26,
+          "wheel_load_bw": [
+            0.868,
+            0.676
+          ],
+          "pitch_rate_rad_s": -1.668
+        },
+        "950": {
+          "abdominal_mm": 58.67,
+          "wheel_load_bw": [
+            0.682,
+            0.209
+          ],
+          "pitch_rate_rad_s": -3.276
+        },
+        "1100": {
+          "abdominal_mm": 56.2,
+          "wheel_load_bw": [
+            0.547,
+            0.653
+          ],
+          "pitch_rate_rad_s": 4.513
+        }
+      }
+    },
+    {
+      "pose": 1,
+      "arm": 1,
+      "first_ms": null,
+      "stand_ms": 0,
+      "load_frames": 52,
+      "hard_unload_frames": 5,
+      "high_pitch_rate_frames": 27,
+      "milestones": {
+        "850": {
+          "abdominal_mm": 61.26,
+          "wheel_load_bw": [
+            0.868,
+            0.676
+          ],
+          "pitch_rate_rad_s": -1.668
+        },
+        "950": {
+          "abdominal_mm": 58.53,
+          "wheel_load_bw": [
+            0.7,
+            0.192
+          ],
+          "pitch_rate_rad_s": -3.278
+        },
+        "1100": {
+          "abdominal_mm": 76.19,
+          "wheel_load_bw": [
+            0.51,
+            0.18
+          ],
+          "pitch_rate_rad_s": 0.417
+        },
+        "1200": {
+          "abdominal_mm": 68.63,
+          "wheel_load_bw": [
+            0.554,
+            0.574
+          ],
+          "pitch_rate_rad_s": 0.346
+        },
+        "1300": {
+          "abdominal_mm": 63.8,
+          "wheel_load_bw": [
+            0.466,
+            0.411
+          ],
+          "pitch_rate_rad_s": 1.022
+        },
+        "1400": {
+          "abdominal_mm": 4.41,
+          "wheel_load_bw": [
+            0.343,
+            0.147
+          ],
+          "pitch_rate_rad_s": 2.967
+        },
+        "1500": {
+          "abdominal_mm": 0.88,
+          "wheel_load_bw": [
+            0.293,
+            0.0
+          ],
+          "pitch_rate_rad_s": 1.874
+        }
+      }
+    },
+    {
+      "pose": 1,
+      "arm": 2,
+      "first_ms": 2330,
+      "stand_ms": 12670,
+      "load_frames": 64,
+      "hard_unload_frames": 0,
+      "high_pitch_rate_frames": 6,
+      "milestones": {
+        "850": {
+          "abdominal_mm": 61.26,
+          "wheel_load_bw": [
+            0.868,
+            0.676
+          ],
+          "pitch_rate_rad_s": -1.668
+        },
+        "950": {
+          "abdominal_mm": 58.7,
+          "wheel_load_bw": [
+            0.67,
+            0.216
+          ],
+          "pitch_rate_rad_s": -3.281
+        },
+        "1100": {
+          "abdominal_mm": 80.04,
+          "wheel_load_bw": [
+            0.448,
+            0.056
+          ],
+          "pitch_rate_rad_s": 0.63
+        },
+        "1200": {
+          "abdominal_mm": 66.53,
+          "wheel_load_bw": [
+            0.621,
+            0.691
+          ],
+          "pitch_rate_rad_s": -0.296
+        },
+        "1300": {
+          "abdominal_mm": 63.11,
+          "wheel_load_bw": [
+            0.556,
+            0.486
+          ],
+          "pitch_rate_rad_s": -0.404
+        },
+        "1400": {
+          "abdominal_mm": 68.47,
+          "wheel_load_bw": [
+            0.513,
+            0.474
+          ],
+          "pitch_rate_rad_s": 0.083
+        },
+        "1500": {
+          "abdominal_mm": 76.98,
+          "wheel_load_bw": [
+            0.497,
+            0.479
+          ],
+          "pitch_rate_rad_s": 0.137
+        }
+      }
+    },
+    {
+      "pose": 7,
+      "arm": 0,
+      "first_ms": null,
+      "stand_ms": 0,
+      "load_frames": 32,
+      "hard_unload_frames": 29,
+      "high_pitch_rate_frames": 35,
+      "milestones": {
+        "850": {
+          "abdominal_mm": 63.7,
+          "wheel_load_bw": [
+            0.915,
+            0.699
+          ],
+          "pitch_rate_rad_s": -0.927
+        },
+        "950": {
+          "abdominal_mm": 62.59,
+          "wheel_load_bw": [
+            0.562,
+            0.524
+          ],
+          "pitch_rate_rad_s": -3.691
+        },
+        "1100": {
+          "abdominal_mm": 72.04,
+          "wheel_load_bw": [
+            0.398,
+            0.326
+          ],
+          "pitch_rate_rad_s": 3.298
+        },
+        "1200": {
+          "abdominal_mm": 36.42,
+          "wheel_load_bw": [
+            0.0,
+            0.0
+          ],
+          "pitch_rate_rad_s": 0.334
+        },
+        "1300": {
+          "abdominal_mm": 0.98,
+          "wheel_load_bw": [
+            1.259,
+            1.139
+          ],
+          "pitch_rate_rad_s": 1.722
+        },
+        "1400": {
+          "abdominal_mm": -4.72,
+          "wheel_load_bw": [
+            0.0,
+            0.0
+          ],
+          "pitch_rate_rad_s": 1.973
+        },
+        "1500": {
+          "abdominal_mm": 24.65,
+          "wheel_load_bw": [
+            0.0,
+            0.0
+          ],
+          "pitch_rate_rad_s": -1.074
+        }
+      }
+    },
+    {
+      "pose": 7,
+      "arm": 1,
+      "first_ms": 2480,
+      "stand_ms": 12520,
+      "load_frames": 61,
+      "hard_unload_frames": 0,
+      "high_pitch_rate_frames": 11,
+      "milestones": {
+        "850": {
+          "abdominal_mm": 63.7,
+          "wheel_load_bw": [
+            0.915,
+            0.699
+          ],
+          "pitch_rate_rad_s": -0.927
+        },
+        "950": {
+          "abdominal_mm": 62.52,
+          "wheel_load_bw": [
+            0.532,
+            0.0
+          ],
+          "pitch_rate_rad_s": -3.668
+        },
+        "1100": {
+          "abdominal_mm": 68.63,
+          "wheel_load_bw": [
+            0.243,
+            0.0
+          ],
+          "pitch_rate_rad_s": 1.824
+        },
+        "1200": {
+          "abdominal_mm": 65.62,
+          "wheel_load_bw": [
+            0.643,
+            0.49
+          ],
+          "pitch_rate_rad_s": 0.05
+        },
+        "1300": {
+          "abdominal_mm": 62.59,
+          "wheel_load_bw": [
+            0.556,
+            0.484
+          ],
+          "pitch_rate_rad_s": -0.213
+        },
+        "1400": {
+          "abdominal_mm": 62.36,
+          "wheel_load_bw": [
+            0.538,
+            0.489
+          ],
+          "pitch_rate_rad_s": -0.076
+        },
+        "1500": {
+          "abdominal_mm": 66.08,
+          "wheel_load_bw": [
+            0.523,
+            0.487
+          ],
+          "pitch_rate_rad_s": -0.06
+        }
+      }
+    },
+    {
+      "pose": 7,
+      "arm": 2,
+      "first_ms": null,
+      "stand_ms": 0,
+      "load_frames": 47,
+      "hard_unload_frames": 0,
+      "high_pitch_rate_frames": 34,
+      "milestones": {
+        "850": {
+          "abdominal_mm": 63.7,
+          "wheel_load_bw": [
+            0.915,
+            0.699
+          ],
+          "pitch_rate_rad_s": -0.927
+        },
+        "950": {
+          "abdominal_mm": 62.48,
+          "wheel_load_bw": [
+            0.537,
+            0.0
+          ],
+          "pitch_rate_rad_s": -3.683
+        },
+        "1100": {
+          "abdominal_mm": 67.99,
+          "wheel_load_bw": [
+            0.411,
+            0.326
+          ],
+          "pitch_rate_rad_s": 2.514
+        },
+        "1200": {
+          "abdominal_mm": 61.75,
+          "wheel_load_bw": [
+            0.0,
+            0.0
+          ],
+          "pitch_rate_rad_s": -0.573
+        },
+        "1300": {
+          "abdominal_mm": 4.87,
+          "wheel_load_bw": [
+            0.0,
+            0.189
+          ],
+          "pitch_rate_rad_s": 5.207
+        },
+        "1400": {
+          "abdominal_mm": 0.99,
+          "wheel_load_bw": [
+            0.462,
+            0.52
+          ],
+          "pitch_rate_rad_s": 0.088
+        },
+        "1500": {
+          "abdominal_mm": 0.98,
+          "wheel_load_bw": [
+            0.0,
+            0.454
+          ],
+          "pitch_rate_rad_s": 1.678
+        }
+      }
+    }
+  ]
+}

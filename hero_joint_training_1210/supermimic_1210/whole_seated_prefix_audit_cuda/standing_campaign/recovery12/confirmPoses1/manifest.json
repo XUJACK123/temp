@@ -1,0 +1,58 @@
+{
+  "poses": 312,
+  "arms": {
+    "nominal": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "nominal_new": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "half": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "half_new": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "measured": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "measured_new": [
+      999,
+      0,
+      0,
+      0
+    ]
+  },
+  "seed": 591341,
+  "cut": -1,
+  "horizon": 400,
+  "extra_target_poses": 0,
+  "period_ms": 1.0,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "base": "2bc38d7a16447ad393fe1060af27a1fac5a01ae58f5f32bdd8bc81ed18f75d7e",
+  "settings": [
+    [
+      85.0,
+      98.0,
+      1.5499999523162842
+    ]
+  ],
+  "screen": false,
+  "substep_sha": "82d3b05459eb7ef63bd561404612a6f2d094daa468720b2319999250ce345419",
+  "script": "c25ccbda4ffe218b1e44775153aa737ef6de382a2241405062b8e023e68f52af"
+}

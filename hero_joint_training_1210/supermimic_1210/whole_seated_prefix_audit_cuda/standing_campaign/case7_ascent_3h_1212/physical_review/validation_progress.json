@@ -1,0 +1,733 @@
+[
+  {
+    "seed": 564743,
+    "results": {
+      "off": {
+        "all": {
+          "n": 36,
+          "entered": 5,
+          "guards": 32,
+          "active": 0,
+          "stages": {
+            "loaded_ascent": 16,
+            "high_to_stand": 15,
+            "standing_hold": 4,
+            "held_10s": 1
+          },
+          "s1": 2,
+          "s3": 1,
+          "s10": 1
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 4,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 4,
+              "standing_hold": 4,
+              "high_to_stand": 4
+            },
+            "s1": 1,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 6,
+              "loaded_ascent": 6
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 9,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 6,
+              "high_to_stand": 5,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          }
+        ]
+      },
+      "initial": {
+        "all": {
+          "n": 36,
+          "entered": 7,
+          "guards": 33,
+          "active": 11,
+          "stages": {
+            "loaded_ascent": 18,
+            "high_to_stand": 11,
+            "standing_hold": 4,
+            "held_10s": 3
+          },
+          "s1": 3,
+          "s3": 3,
+          "s10": 3
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 4,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 4,
+              "standing_hold": 4,
+              "high_to_stand": 4
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 3,
+              "loaded_ascent": 8,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          },
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 10,
+            "active": 11,
+            "stages": {
+              "loaded_ascent": 6,
+              "held_10s": 2,
+              "high_to_stand": 4
+            },
+            "s1": 2,
+            "s3": 2,
+            "s10": 2
+          }
+        ]
+      },
+      "m180": {
+        "all": {
+          "n": 36,
+          "entered": 5,
+          "guards": 34,
+          "active": 11,
+          "stages": {
+            "high_to_stand": 12,
+            "loaded_ascent": 19,
+            "standing_hold": 4,
+            "held_10s": 1
+          },
+          "s1": 1,
+          "s3": 1,
+          "s10": 1
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 4,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 2,
+              "loaded_ascent": 6,
+              "standing_hold": 4
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 7,
+              "high_to_stand": 5
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 10,
+            "active": 11,
+            "stages": {
+              "high_to_stand": 5,
+              "loaded_ascent": 6,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          }
+        ]
+      },
+      "m145": {
+        "all": {
+          "n": 36,
+          "entered": 4,
+          "guards": 35,
+          "active": 11,
+          "stages": {
+            "loaded_ascent": 17,
+            "high_to_stand": 15,
+            "standing_hold": 3,
+            "held_10s": 1
+          },
+          "s1": 1,
+          "s3": 1,
+          "s10": 1
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 3,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 4,
+              "high_to_stand": 5,
+              "standing_hold": 3
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 7,
+              "high_to_stand": 4,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 11,
+            "stages": {
+              "loaded_ascent": 6,
+              "high_to_stand": 6
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          }
+        ]
+      },
+      "m110": {
+        "all": {
+          "n": 36,
+          "entered": 3,
+          "guards": 32,
+          "active": 11,
+          "stages": {
+            "high_to_stand": 12,
+            "loaded_ascent": 21,
+            "held_10s": 2,
+            "standing_hold": 1
+          },
+          "s1": 2,
+          "s3": 2,
+          "s10": 2
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 3,
+              "loaded_ascent": 8,
+              "standing_hold": 1
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 6,
+              "high_to_stand": 6
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 9,
+            "active": 11,
+            "stages": {
+              "loaded_ascent": 7,
+              "held_10s": 2,
+              "high_to_stand": 3
+            },
+            "s1": 2,
+            "s3": 2,
+            "s10": 2
+          }
+        ]
+      },
+      "m035": {
+        "all": {
+          "n": 36,
+          "entered": 9,
+          "guards": 30,
+          "active": 11,
+          "stages": {
+            "standing_hold": 4,
+            "loaded_ascent": 14,
+            "high_to_stand": 13,
+            "held_10s": 5
+          },
+          "s1": 6,
+          "s3": 5,
+          "s10": 5
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 4,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "standing_hold": 4,
+              "high_to_stand": 3,
+              "loaded_ascent": 5
+            },
+            "s1": 1,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 3,
+            "guards": 9,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 3,
+              "high_to_stand": 6,
+              "held_10s": 3
+            },
+            "s1": 3,
+            "s3": 3,
+            "s10": 3
+          },
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 9,
+            "active": 11,
+            "stages": {
+              "high_to_stand": 4,
+              "loaded_ascent": 6,
+              "held_10s": 2
+            },
+            "s1": 2,
+            "s3": 2,
+            "s10": 2
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 564761,
+    "results": {
+      "off": {
+        "all": {
+          "n": 36,
+          "entered": 2,
+          "guards": 34,
+          "active": 0,
+          "stages": {
+            "standing_hold": 1,
+            "high_to_stand": 12,
+            "loaded_ascent": 22,
+            "held_10s": 1
+          },
+          "s1": 1,
+          "s3": 1,
+          "s10": 1
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "standing_hold": 1,
+              "high_to_stand": 4,
+              "loaded_ascent": 7
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 5,
+              "loaded_ascent": 7
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 3,
+              "loaded_ascent": 8,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          }
+        ]
+      },
+      "initial": {
+        "all": {
+          "n": 36,
+          "entered": 3,
+          "guards": 34,
+          "active": 12,
+          "stages": {
+            "standing_hold": 2,
+            "high_to_stand": 14,
+            "loaded_ascent": 19,
+            "held_10s": 1
+          },
+          "s1": 1,
+          "s3": 1,
+          "s10": 1
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "standing_hold": 2,
+              "high_to_stand": 5,
+              "loaded_ascent": 5
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 10,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 6,
+              "loaded_ascent": 5,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 12,
+            "stages": {
+              "high_to_stand": 3,
+              "loaded_ascent": 9
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          }
+        ]
+      },
+      "m180": {
+        "all": {
+          "n": 36,
+          "entered": 3,
+          "guards": 33,
+          "active": 12,
+          "stages": {
+            "high_to_stand": 7,
+            "loaded_ascent": 26,
+            "standing_hold": 1,
+            "held_10s": 2
+          },
+          "s1": 2,
+          "s3": 2,
+          "s10": 2
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 3,
+              "standing_hold": 1,
+              "loaded_ascent": 8
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 9,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 3,
+              "loaded_ascent": 7,
+              "held_10s": 2
+            },
+            "s1": 2,
+            "s3": 2,
+            "s10": 2
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 12,
+            "stages": {
+              "loaded_ascent": 11,
+              "high_to_stand": 1
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          }
+        ]
+      },
+      "m145": {
+        "all": {
+          "n": 36,
+          "entered": 4,
+          "guards": 33,
+          "active": 12,
+          "stages": {
+            "high_to_stand": 16,
+            "loaded_ascent": 16,
+            "standing_hold": 2,
+            "held_10s": 2
+          },
+          "s1": 2,
+          "s3": 2,
+          "s10": 2
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 3,
+              "loaded_ascent": 7,
+              "standing_hold": 2
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 11,
+            "active": 0,
+            "stages": {
+              "loaded_ascent": 4,
+              "high_to_stand": 7,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          },
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 10,
+            "active": 12,
+            "stages": {
+              "loaded_ascent": 5,
+              "high_to_stand": 6,
+              "held_10s": 1
+            },
+            "s1": 1,
+            "s3": 1,
+            "s10": 1
+          }
+        ]
+      },
+      "m110": {
+        "all": {
+          "n": 36,
+          "entered": 4,
+          "guards": 33,
+          "active": 12,
+          "stages": {
+            "standing_hold": 2,
+            "high_to_stand": 15,
+            "loaded_ascent": 17,
+            "held_10s": 2
+          },
+          "s1": 3,
+          "s3": 2,
+          "s10": 2
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "standing_hold": 2,
+              "loaded_ascent": 5,
+              "high_to_stand": 5
+            },
+            "s1": 1,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 8,
+              "loaded_ascent": 4
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 2,
+            "guards": 9,
+            "active": 12,
+            "stages": {
+              "loaded_ascent": 8,
+              "high_to_stand": 2,
+              "held_10s": 2
+            },
+            "s1": 2,
+            "s3": 2,
+            "s10": 2
+          }
+        ]
+      },
+      "m035": {
+        "all": {
+          "n": 36,
+          "entered": 1,
+          "guards": 36,
+          "active": 12,
+          "stages": {
+            "high_to_stand": 14,
+            "loaded_ascent": 21,
+            "standing_hold": 1
+          },
+          "s1": 0,
+          "s3": 0,
+          "s10": 0
+        },
+        "by_seat": [
+          {
+            "n": 12,
+            "entered": 1,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 2,
+              "loaded_ascent": 9,
+              "standing_hold": 1
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 0,
+            "stages": {
+              "high_to_stand": 8,
+              "loaded_ascent": 4
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          },
+          {
+            "n": 12,
+            "entered": 0,
+            "guards": 12,
+            "active": 12,
+            "stages": {
+              "high_to_stand": 4,
+              "loaded_ascent": 8
+            },
+            "s1": 0,
+            "s3": 0,
+            "s10": 0
+          }
+        ]
+      }
+    }
+  }
+]

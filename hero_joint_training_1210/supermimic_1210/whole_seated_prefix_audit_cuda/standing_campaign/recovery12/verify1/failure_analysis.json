@@ -1,0 +1,921 @@
+{
+  "seat_0": {
+    "base": {
+      "total": 36,
+      "success": 0,
+      "failures": {
+        "before90": 5,
+        "90_99": 0,
+        "100_119": 0,
+        "120_149": 2,
+        "150_199": 16,
+        "200_399": 10,
+        "after400": 3,
+        "no_event": 0
+      },
+      "route_1": 0,
+      "early_hard_loss": 5,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 15,
+      "first_loss_before_guard": 21,
+      "guard_before_loss": 15,
+      "guard_codes": {
+        "1": 15,
+        "4": 13,
+        "8": 1,
+        "16": 5,
+        "17": 1,
+        "32": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": null,
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "repeat": {
+      "total": 36,
+      "success": 0,
+      "failures": {
+        "before90": 6,
+        "90_99": 0,
+        "100_119": 0,
+        "120_149": 3,
+        "150_199": 15,
+        "200_399": 8,
+        "after400": 4,
+        "no_event": 0
+      },
+      "route_1": 0,
+      "early_hard_loss": 6,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 17,
+      "first_loss_before_guard": 22,
+      "guard_before_loss": 14,
+      "guard_codes": {
+        "1": 17,
+        "4": 14,
+        "8": 1,
+        "16": 4
+      },
+      "rise_to_long_segment_ms_p50_p90": null,
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "fixed94": {
+      "total": 36,
+      "success": 0,
+      "failures": {
+        "before90": 6,
+        "90_99": 0,
+        "100_119": 0,
+        "120_149": 2,
+        "150_199": 15,
+        "200_399": 11,
+        "after400": 2,
+        "no_event": 0
+      },
+      "route_1": 0,
+      "early_hard_loss": 6,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 16,
+      "first_loss_before_guard": 20,
+      "guard_before_loss": 16,
+      "guard_codes": {
+        "1": 18,
+        "4": 13,
+        "16": 5
+      },
+      "rise_to_long_segment_ms_p50_p90": null,
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "minute_05": {
+      "total": 36,
+      "success": 0,
+      "failures": {
+        "before90": 6,
+        "90_99": 0,
+        "100_119": 0,
+        "120_149": 2,
+        "150_199": 15,
+        "200_399": 11,
+        "after400": 2,
+        "no_event": 0
+      },
+      "route_1": 0,
+      "early_hard_loss": 6,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 16,
+      "first_loss_before_guard": 22,
+      "guard_before_loss": 14,
+      "guard_codes": {
+        "1": 17,
+        "4": 13,
+        "8": 1,
+        "16": 4,
+        "17": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": null,
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "minute_10": {
+      "total": 36,
+      "success": 0,
+      "failures": {
+        "before90": 6,
+        "90_99": 0,
+        "100_119": 0,
+        "120_149": 3,
+        "150_199": 13,
+        "200_399": 12,
+        "after400": 2,
+        "no_event": 0
+      },
+      "route_1": 0,
+      "early_hard_loss": 6,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 17,
+      "first_loss_before_guard": 23,
+      "guard_before_loss": 13,
+      "guard_codes": {
+        "1": 19,
+        "4": 13,
+        "16": 3,
+        "17": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": null,
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "minute_15": {
+      "total": 36,
+      "success": 0,
+      "failures": {
+        "before90": 6,
+        "90_99": 0,
+        "100_119": 0,
+        "120_149": 4,
+        "150_199": 13,
+        "200_399": 11,
+        "after400": 2,
+        "no_event": 0
+      },
+      "route_1": 0,
+      "early_hard_loss": 6,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 17,
+      "first_loss_before_guard": 20,
+      "guard_before_loss": 16,
+      "guard_codes": {
+        "1": 17,
+        "4": 13,
+        "16": 4,
+        "17": 1,
+        "32": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": null,
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    }
+  },
+  "seat_1": {
+    "base": {
+      "total": 36,
+      "success": 3,
+      "failures": {
+        "before90": 0,
+        "90_99": 0,
+        "100_119": 14,
+        "120_149": 4,
+        "150_199": 12,
+        "200_399": 3,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 32,
+      "early_hard_loss": 0,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 23,
+      "first_loss_before_guard": 33,
+      "guard_before_loss": 0,
+      "guard_codes": {
+        "0": 3,
+        "1": 19,
+        "4": 4,
+        "8": 6,
+        "17": 1,
+        "32": 3
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2420.0,
+        2492.0
+      ],
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "repeat": {
+      "total": 36,
+      "success": 1,
+      "failures": {
+        "before90": 0,
+        "90_99": 0,
+        "100_119": 13,
+        "120_149": 8,
+        "150_199": 10,
+        "200_399": 4,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 32,
+      "early_hard_loss": 0,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 26,
+      "first_loss_before_guard": 35,
+      "guard_before_loss": 0,
+      "guard_codes": {
+        "0": 4,
+        "1": 24,
+        "4": 4,
+        "8": 1,
+        "16": 1,
+        "32": 1,
+        "36": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2520.0,
+        2520.0
+      ],
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "fixed94": {
+      "total": 36,
+      "success": 3,
+      "failures": {
+        "before90": 0,
+        "90_99": 1,
+        "100_119": 13,
+        "120_149": 7,
+        "150_199": 9,
+        "200_399": 3,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 32,
+      "early_hard_loss": 0,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 24,
+      "first_loss_before_guard": 32,
+      "guard_before_loss": 1,
+      "guard_codes": {
+        "0": 4,
+        "1": 23,
+        "4": 1,
+        "8": 6,
+        "32": 2
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2420.0,
+        2484.0
+      ],
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "minute_05": {
+      "total": 36,
+      "success": 2,
+      "failures": {
+        "before90": 0,
+        "90_99": 1,
+        "100_119": 14,
+        "120_149": 4,
+        "150_199": 12,
+        "200_399": 3,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 32,
+      "early_hard_loss": 0,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 27,
+      "first_loss_before_guard": 34,
+      "guard_before_loss": 0,
+      "guard_codes": {
+        "0": 3,
+        "1": 21,
+        "4": 3,
+        "8": 7,
+        "16": 1,
+        "32": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2465.0,
+        2509.0
+      ],
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "minute_10": {
+      "total": 36,
+      "success": 2,
+      "failures": {
+        "before90": 0,
+        "90_99": 0,
+        "100_119": 13,
+        "120_149": 9,
+        "150_199": 9,
+        "200_399": 3,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 32,
+      "early_hard_loss": 0,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 25,
+      "first_loss_before_guard": 33,
+      "guard_before_loss": 1,
+      "guard_codes": {
+        "0": 3,
+        "1": 24,
+        "4": 4,
+        "8": 2,
+        "9": 1,
+        "17": 1,
+        "32": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2480.0,
+        2512.0
+      ],
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "minute_15": {
+      "total": 36,
+      "success": 4,
+      "failures": {
+        "before90": 0,
+        "90_99": 1,
+        "100_119": 13,
+        "120_149": 4,
+        "150_199": 10,
+        "200_399": 4,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 32,
+      "early_hard_loss": 0,
+      "long_hold_disqualified_only_by_early_loss": 0,
+      "first_belly_before_1500": 23,
+      "first_loss_before_guard": 30,
+      "guard_before_loss": 2,
+      "guard_codes": {
+        "0": 6,
+        "1": 18,
+        "4": 2,
+        "8": 7,
+        "17": 1,
+        "32": 2
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2395.0,
+        2487.0
+      ],
+      "allowed": 0,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    }
+  },
+  "seat_2": {
+    "base": {
+      "total": 252,
+      "success": 12,
+      "failures": {
+        "before90": 60,
+        "90_99": 9,
+        "100_119": 53,
+        "120_149": 39,
+        "150_199": 72,
+        "200_399": 7,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 252,
+      "early_hard_loss": 60,
+      "long_hold_disqualified_only_by_early_loss": 8,
+      "first_belly_before_1500": 180,
+      "first_loss_before_guard": 227,
+      "guard_before_loss": 13,
+      "guard_codes": {
+        "0": 25,
+        "1": 126,
+        "4": 30,
+        "5": 1,
+        "8": 30,
+        "9": 2,
+        "12": 1,
+        "16": 21,
+        "17": 2,
+        "32": 12,
+        "33": 1,
+        "40": 1
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2500.0,
+        2510.0
+      ],
+      "allowed": 252,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "repeat": {
+      "total": 252,
+      "success": 10,
+      "failures": {
+        "before90": 61,
+        "90_99": 5,
+        "100_119": 58,
+        "120_149": 41,
+        "150_199": 75,
+        "200_399": 2,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 252,
+      "early_hard_loss": 61,
+      "long_hold_disqualified_only_by_early_loss": 8,
+      "first_belly_before_1500": 190,
+      "first_loss_before_guard": 217,
+      "guard_before_loss": 25,
+      "guard_codes": {
+        "0": 23,
+        "1": 136,
+        "4": 29,
+        "8": 27,
+        "9": 1,
+        "16": 22,
+        "17": 3,
+        "32": 9,
+        "33": 2
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2485.0,
+        2511.0
+      ],
+      "allowed": 252,
+      "applied": 0,
+      "changed_target_saturations_by_channel": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "knees_reaching_limit": 0
+    },
+    "fixed94": {
+      "total": 252,
+      "success": 20,
+      "failures": {
+        "before90": 61,
+        "90_99": 3,
+        "100_119": 60,
+        "120_149": 36,
+        "150_199": 71,
+        "200_399": 1,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 252,
+      "early_hard_loss": 61,
+      "long_hold_disqualified_only_by_early_loss": 11,
+      "first_belly_before_1500": 171,
+      "first_loss_before_guard": 211,
+      "guard_before_loss": 21,
+      "guard_codes": {
+        "0": 33,
+        "1": 135,
+        "4": 20,
+        "8": 27,
+        "9": 1,
+        "10": 1,
+        "16": 21,
+        "17": 2,
+        "32": 9,
+        "33": 1,
+        "40": 2
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2485.0,
+        2520.0
+      ],
+      "allowed": 252,
+      "applied": 252,
+      "changed_target_saturations_by_channel": [
+        0,
+        36,
+        441,
+        0,
+        4,
+        26
+      ],
+      "peak_abs_adjustment": [
+        0.0,
+        0.0350000262260437,
+        0.05500000715255737,
+        0.0,
+        0.0350000262260437,
+        0.05500000715255737
+      ],
+      "knees_reaching_limit": 13
+    },
+    "minute_05": {
+      "total": 252,
+      "success": 28,
+      "failures": {
+        "before90": 61,
+        "90_99": 2,
+        "100_119": 46,
+        "120_149": 37,
+        "150_199": 76,
+        "200_399": 2,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 252,
+      "early_hard_loss": 61,
+      "long_hold_disqualified_only_by_early_loss": 16,
+      "first_belly_before_1500": 168,
+      "first_loss_before_guard": 210,
+      "guard_before_loss": 14,
+      "guard_codes": {
+        "0": 51,
+        "1": 128,
+        "4": 18,
+        "5": 1,
+        "8": 31,
+        "16": 12,
+        "17": 1,
+        "32": 10
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2500.0,
+        2523.0
+      ],
+      "allowed": 252,
+      "applied": 252,
+      "changed_target_saturations_by_channel": [
+        0,
+        40,
+        463,
+        10,
+        6,
+        16
+      ],
+      "peak_abs_adjustment": [
+        0.01566268503665924,
+        0.09940369427204132,
+        0.05272984504699707,
+        0.02012696862220764,
+        0.10500001907348633,
+        0.05272984504699707
+      ],
+      "knees_reaching_limit": 15
+    },
+    "minute_10": {
+      "total": 252,
+      "success": 42,
+      "failures": {
+        "before90": 59,
+        "90_99": 3,
+        "100_119": 50,
+        "120_149": 40,
+        "150_199": 55,
+        "200_399": 3,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 252,
+      "early_hard_loss": 59,
+      "long_hold_disqualified_only_by_early_loss": 19,
+      "first_belly_before_1500": 153,
+      "first_loss_before_guard": 189,
+      "guard_before_loss": 21,
+      "guard_codes": {
+        "0": 63,
+        "1": 103,
+        "4": 25,
+        "8": 28,
+        "9": 3,
+        "12": 1,
+        "16": 17,
+        "17": 2,
+        "32": 10
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2500.0,
+        2530.0
+      ],
+      "allowed": 252,
+      "applied": 252,
+      "changed_target_saturations_by_channel": [
+        0,
+        56,
+        453,
+        9,
+        9,
+        14
+      ],
+      "peak_abs_adjustment": [
+        0.024195551872253418,
+        0.10500001907348633,
+        0.047872722148895264,
+        0.019583046436309814,
+        0.10500001907348633,
+        0.047872722148895264
+      ],
+      "knees_reaching_limit": 18
+    },
+    "minute_15": {
+      "total": 252,
+      "success": 36,
+      "failures": {
+        "before90": 61,
+        "90_99": 4,
+        "100_119": 55,
+        "120_149": 37,
+        "150_199": 54,
+        "200_399": 5,
+        "after400": 0,
+        "no_event": 0
+      },
+      "route_1": 252,
+      "early_hard_loss": 61,
+      "long_hold_disqualified_only_by_early_loss": 19,
+      "first_belly_before_1500": 152,
+      "first_loss_before_guard": 203,
+      "guard_before_loss": 13,
+      "guard_codes": {
+        "0": 57,
+        "1": 110,
+        "4": 20,
+        "5": 3,
+        "8": 33,
+        "9": 1,
+        "16": 17,
+        "32": 11
+      },
+      "rise_to_long_segment_ms_p50_p90": [
+        2475.0,
+        2510.0
+      ],
+      "allowed": 252,
+      "applied": 252,
+      "changed_target_saturations_by_channel": [
+        0,
+        51,
+        485,
+        4,
+        7,
+        20
+      ],
+      "peak_abs_adjustment": [
+        0.026644647121429443,
+        0.10500001907348633,
+        0.057769328355789185,
+        0.024750083684921265,
+        0.10500001907348633,
+        0.057769328355789185
+      ],
+      "knees_reaching_limit": 17
+    }
+  }
+}

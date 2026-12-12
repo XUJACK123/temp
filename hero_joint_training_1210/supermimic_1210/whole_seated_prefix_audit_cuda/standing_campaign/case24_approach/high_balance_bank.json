@@ -1,0 +1,59 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013,
+  "n": 108,
+  "groups": {
+    "legacy": {
+      "entered": 19,
+      "guards": 36,
+      "recovered": 8,
+      "s1": 4,
+      "s3": 0,
+      "s10": 0,
+      "n": 36,
+      "high_phase_frames": 0,
+      "demonstration_lanes": [],
+      "stage_counts": {
+        "high_to_stand": 11,
+        "loaded_ascent": 6,
+        "standing_hold": 19
+      }
+    },
+    "wheel_positive": {
+      "entered": 16,
+      "guards": 36,
+      "recovered": 6,
+      "s1": 6,
+      "s3": 1,
+      "s10": 0,
+      "n": 36,
+      "high_phase_frames": 1072,
+      "demonstration_lanes": [
+        21
+      ],
+      "stage_counts": {
+        "high_to_stand": 10,
+        "loaded_ascent": 10,
+        "standing_hold": 16
+      }
+    },
+    "wheel_positive_explored": {
+      "entered": 16,
+      "guards": 36,
+      "recovered": 8,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "n": 36,
+      "high_phase_frames": 844,
+      "demonstration_lanes": [],
+      "stage_counts": {
+        "high_to_stand": 14,
+        "loaded_ascent": 6,
+        "standing_hold": 16
+      }
+    }
+  },
+  "board_action": "high_balance_bank/board_action.npz",
+  "trajectory": "high_balance_bank/replay.npz"
+}

@@ -1,0 +1,100 @@
+{
+  "archived_cases": {
+    "long": [
+      {
+        "reset": 4,
+        "lane": 7,
+        "stand_ms": 9970,
+        "score": 9.658857729607778
+      },
+      {
+        "reset": 5,
+        "lane": 7,
+        "stand_ms": 9990,
+        "score": 9.68078178046999
+      },
+      {
+        "reset": 6,
+        "lane": 7,
+        "stand_ms": 10000,
+        "score": 9.7023412093445
+      }
+    ],
+    "short": [
+      {
+        "reset": 1,
+        "lane": 24,
+        "stand_ms": 430,
+        "score": 0.18105849570343274
+      },
+      {
+        "reset": 2,
+        "lane": 24,
+        "stand_ms": 440,
+        "score": 0.21298634438011801
+      },
+      {
+        "reset": 3,
+        "lane": 24,
+        "stand_ms": 1140,
+        "score": 0.8339027807360281
+      },
+      {
+        "reset": 4,
+        "lane": 24,
+        "stand_ms": 1420,
+        "score": 1.2231032085597981
+      },
+      {
+        "reset": 5,
+        "lane": 24,
+        "stand_ms": 1370,
+        "score": 0.988264437470681
+      },
+      {
+        "reset": 6,
+        "lane": 24,
+        "stand_ms": 410,
+        "score": 0.19072441085672476
+      }
+    ],
+    "low": [
+      {
+        "reset": 1,
+        "lane": 7,
+        "stand_ms": 0,
+        "score": -0.37516248628399335
+      },
+      {
+        "reset": 2,
+        "lane": 7,
+        "stand_ms": 0,
+        "score": -0.5499234228601679
+      },
+      {
+        "reset": 3,
+        "lane": 7,
+        "stand_ms": 0,
+        "score": -0.7434633534957772
+      }
+    ]
+  },
+  "moving": {
+    "source": "reviews/fold_ppo_10/known_02",
+    "lane": 13,
+    "strict_intervals_over_30cm": [
+      {
+        "start_ms": 2660,
+        "end_ms": 4090,
+        "first_outside_ms": 3550,
+        "max_m": 0.3455774486064911
+      }
+    ],
+    "upper_bound_without_skew": 1.2391002368407034
+  },
+  "ranking_pass": true,
+  "rolling_can_outscore_long": false,
+  "long_floor": 9.658857729607778,
+  "short_ceiling": 1.2231032085597981,
+  "low_ceiling": -0.37516248628399335
+}

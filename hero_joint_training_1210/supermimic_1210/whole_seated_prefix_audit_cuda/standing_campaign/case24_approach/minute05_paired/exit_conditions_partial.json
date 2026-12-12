@@ -1,0 +1,180 @@
+{
+  "complete_pairs": 6,
+  "groups": {
+    "nominal": {
+      "counts": {
+        "pitch_rate": 4,
+        "wheel_support": 4
+      },
+      "rows": [
+        {
+          "reset": 1,
+          "enter_ms": 2230,
+          "exit_ms": 3280,
+          "pitch_rate": 0.501107394695282,
+          "wheel_load_bw": [
+            0.21240268647670746,
+            0.40641987323760986
+          ],
+          "observed": [
+            "pitch_rate"
+          ]
+        },
+        {
+          "reset": 2,
+          "enter_ms": 2240,
+          "exit_ms": 3300,
+          "pitch_rate": 0.535599946975708,
+          "wheel_load_bw": [
+            0.11283800005912781,
+            0.2977845370769501
+          ],
+          "observed": [
+            "pitch_rate",
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 3,
+          "enter_ms": 2240,
+          "exit_ms": 3320,
+          "pitch_rate": 0.6655529141426086,
+          "wheel_load_bw": [
+            0.021518856287002563,
+            0.2602378726005554
+          ],
+          "observed": [
+            "pitch_rate",
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 4,
+          "enter_ms": 2230,
+          "exit_ms": 2670,
+          "pitch_rate": 0.2565155625343323,
+          "wheel_load_bw": [
+            0.31538262963294983,
+            0.22398056089878082
+          ],
+          "observed": [
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 5,
+          "enter_ms": 2240,
+          "exit_ms": 2680,
+          "pitch_rate": 0.25454768538475037,
+          "wheel_load_bw": [
+            0.2858029007911682,
+            0.24157290160655975
+          ],
+          "observed": [
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 6,
+          "enter_ms": 2250,
+          "exit_ms": 3430,
+          "pitch_rate": 0.5524097681045532,
+          "wheel_load_bw": [
+            0.27538764476776123,
+            0.36848944425582886
+          ],
+          "observed": [
+            "pitch_rate"
+          ]
+        }
+      ]
+    },
+    "minute_05": {
+      "counts": {
+        "wheel_support": 4,
+        "pitch_rate": 3
+      },
+      "rows": [
+        {
+          "reset": 1,
+          "enter_ms": 2240,
+          "exit_ms": 2690,
+          "pitch_rate": 0.27329447865486145,
+          "wheel_load_bw": [
+            0.2435358762741089,
+            0.24116764962673187
+          ],
+          "observed": [
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 2,
+          "enter_ms": 2270,
+          "exit_ms": 4510,
+          "pitch_rate": 0.5112731456756592,
+          "wheel_load_bw": [
+            0.1755858212709427,
+            0.3224732577800751
+          ],
+          "observed": [
+            "pitch_rate",
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 3,
+          "enter_ms": 2230,
+          "exit_ms": 3420,
+          "pitch_rate": 0.5857316255569458,
+          "wheel_load_bw": [
+            0.28129681944847107,
+            0.376665860414505
+          ],
+          "observed": [
+            "pitch_rate"
+          ]
+        },
+        {
+          "reset": 4,
+          "enter_ms": 2220,
+          "exit_ms": 3430,
+          "pitch_rate": -0.5671488046646118,
+          "wheel_load_bw": [
+            0.7520477771759033,
+            0.589238703250885
+          ],
+          "observed": [
+            "pitch_rate"
+          ]
+        },
+        {
+          "reset": 5,
+          "enter_ms": 2240,
+          "exit_ms": 2690,
+          "pitch_rate": 0.2765601575374603,
+          "wheel_load_bw": [
+            0.23799529671669006,
+            0.23729729652404785
+          ],
+          "observed": [
+            "wheel_support"
+          ]
+        },
+        {
+          "reset": 6,
+          "enter_ms": 2240,
+          "exit_ms": 2690,
+          "pitch_rate": 0.27502745389938354,
+          "wheel_load_bw": [
+            0.24092990159988403,
+            0.23924243450164795
+          ],
+          "observed": [
+            "wheel_support"
+          ]
+        }
+      ]
+    }
+  }
+}

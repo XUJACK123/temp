@@ -1,0 +1,181 @@
+{
+  "verified": [
+    {
+      "seed": 502251,
+      "case": 17,
+      "seat": 3,
+      "low_before": [
+        120,
+        120
+      ],
+      "low_after": [
+        170,
+        160
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        20,
+        20
+      ],
+      "frames": 31
+    },
+    {
+      "seed": 502251,
+      "case": 18,
+      "seat": 1,
+      "low_before": [
+        120,
+        120
+      ],
+      "low_after": [
+        150,
+        200
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        0,
+        120
+      ],
+      "frames": 41
+    },
+    {
+      "seed": 502251,
+      "case": 31,
+      "seat": 2,
+      "low_before": [
+        110,
+        110
+      ],
+      "low_after": [
+        200,
+        140
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        70,
+        50
+      ],
+      "frames": 43
+    },
+    {
+      "seed": 502257,
+      "case": 2,
+      "seat": 3,
+      "low_before": [
+        90,
+        120
+      ],
+      "low_after": [
+        180,
+        190
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        90,
+        100
+      ],
+      "frames": 38
+    },
+    {
+      "seed": 502257,
+      "case": 3,
+      "seat": 1,
+      "low_before": [
+        120,
+        120
+      ],
+      "low_after": [
+        150,
+        150
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        10,
+        10
+      ],
+      "frames": 28
+    },
+    {
+      "seed": 502257,
+      "case": 16,
+      "seat": 2,
+      "low_before": [
+        90,
+        80
+      ],
+      "low_after": [
+        180,
+        160
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        20,
+        10
+      ],
+      "frames": 32
+    },
+    {
+      "seed": 502257,
+      "case": 21,
+      "seat": 1,
+      "low_before": [
+        130,
+        140
+      ],
+      "low_after": [
+        120,
+        120
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        30,
+        30
+      ],
+      "frames": 28
+    },
+    {
+      "seed": 502257,
+      "case": 24,
+      "seat": 1,
+      "low_before": [
+        90,
+        80
+      ],
+      "low_after": [
+        180,
+        150
+      ],
+      "high_before": [
+        0,
+        0
+      ],
+      "high_after": [
+        20,
+        10
+      ],
+      "frames": 42
+    }
+  ],
+  "reset_snapshots": 35
+}

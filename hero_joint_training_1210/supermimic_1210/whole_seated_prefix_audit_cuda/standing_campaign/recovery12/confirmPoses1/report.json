@@ -1,0 +1,68 @@
+{
+  "nominal": {
+    "n": 312,
+    "s1": 175,
+    "s3": 0,
+    "s10": 0,
+    "guard": 126,
+    "added": 0,
+    "lost": 0,
+    "pressure": 0,
+    "belly": 130
+  },
+  "nominal_new": {
+    "n": 312,
+    "s1": 217,
+    "s3": 0,
+    "s10": 0,
+    "guard": 86,
+    "added": 57,
+    "lost": 15,
+    "pressure": 0,
+    "belly": 83
+  },
+  "half": {
+    "n": 312,
+    "s1": 160,
+    "s3": 0,
+    "s10": 0,
+    "guard": 145,
+    "added": 54,
+    "lost": 69,
+    "pressure": 0,
+    "belly": 119
+  },
+  "half_new": {
+    "n": 312,
+    "s1": 199,
+    "s3": 0,
+    "s10": 0,
+    "guard": 109,
+    "added": 71,
+    "lost": 47,
+    "pressure": 0,
+    "belly": 78
+  },
+  "measured": {
+    "n": 312,
+    "s1": 176,
+    "s3": 0,
+    "s10": 0,
+    "guard": 126,
+    "added": 56,
+    "lost": 55,
+    "pressure": 0,
+    "belly": 109
+  },
+  "measured_new": {
+    "n": 312,
+    "s1": 187,
+    "s3": 0,
+    "s10": 0,
+    "guard": 112,
+    "added": 69,
+    "lost": 57,
+    "pressure": 0,
+    "belly": 97
+  }
+}

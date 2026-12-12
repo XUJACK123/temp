@@ -1,0 +1,137 @@
+{
+  "checkpoint": "candidate_23.pt",
+  "independent": [
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 430,
+        "stand_start_ms": 2240,
+        "first_guard_ms": 3060,
+        "guard": 1,
+        "peak_mm": 159.7310028076172,
+        "controlled_high_ms": 1170
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1660,
+        "guard": 1,
+        "peak_mm": 88.6827392578125,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 440,
+        "stand_start_ms": 2240,
+        "first_guard_ms": 3040,
+        "guard": 1,
+        "peak_mm": 159.3850860595703,
+        "controlled_high_ms": 1180
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1940,
+        "guard": 8,
+        "peak_mm": 89.2248764038086,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 1140,
+        "stand_start_ms": 2230,
+        "first_guard_ms": 3930,
+        "guard": 1,
+        "peak_mm": 156.44761657714844,
+        "controlled_high_ms": 1880
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2350,
+        "guard": 1,
+        "peak_mm": 89.4388427734375,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 1420,
+        "stand_start_ms": 2280,
+        "first_guard_ms": 4020,
+        "guard": 1,
+        "peak_mm": 153.04954528808594,
+        "controlled_high_ms": 2200
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 9970,
+        "stand_start_ms": 2530,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.28890991210938,
+        "controlled_high_ms": 10720
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 1370,
+        "stand_start_ms": 2260,
+        "first_guard_ms": 4210,
+        "guard": 1,
+        "peak_mm": 153.8275604248047,
+        "controlled_high_ms": 2150
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 9990,
+        "stand_start_ms": 2510,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.6430206298828,
+        "controlled_high_ms": 10740
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 410,
+        "stand_start_ms": 2230,
+        "first_guard_ms": 2950,
+        "guard": 1,
+        "peak_mm": 159.9901580810547,
+        "controlled_high_ms": 1140
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 10000,
+        "stand_start_ms": 2500,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 151.777099609375,
+        "controlled_high_ms": 10760
+      }
+    ]
+  ]
+}

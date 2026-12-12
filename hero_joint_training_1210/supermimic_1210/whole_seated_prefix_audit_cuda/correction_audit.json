@@ -1,0 +1,144 @@
+{
+  "divergences": [
+    {
+      "case": 24,
+      "first_ms": {
+        "wheel_position": 480,
+        "pitch_rate": 460,
+        "height": 800,
+        "wheel_load": 360
+      }
+    },
+    {
+      "case": 7,
+      "first_ms": {
+        "wheel_position": 530,
+        "pitch_rate": 360,
+        "height": 910,
+        "wheel_load": 380
+      }
+    }
+  ],
+  "attempts": [
+    {
+      "case": 24,
+      "switch_ms": 260,
+      "improved": true,
+      "outcome": {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 1780,
+        "stand_start_ms": 2260,
+        "first_guard_ms": 4460,
+        "guard": 1,
+        "peak_mm": 154.57772827148438,
+        "controlled_high_ms": 2630
+      },
+      "matched_student": {
+        "case": 24,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1070,
+        "guard": 4,
+        "peak_mm": 82.80690002441406,
+        "controlled_high_ms": 0
+      }
+    },
+    {
+      "case": 7,
+      "switch_ms": 260,
+      "improved": false,
+      "outcome": {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1620,
+        "guard": 1,
+        "peak_mm": 91.33177947998047,
+        "controlled_high_ms": 0
+      },
+      "matched_student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1080,
+        "guard": 4,
+        "peak_mm": 84.32471466064453,
+        "controlled_high_ms": 0
+      }
+    },
+    {
+      "case": 7,
+      "switch_ms": 160,
+      "improved": false,
+      "outcome": {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2070,
+        "guard": 8,
+        "peak_mm": 92.53622436523438,
+        "controlled_high_ms": 0
+      },
+      "matched_student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1580,
+        "guard": 1,
+        "peak_mm": 64.92431640625,
+        "controlled_high_ms": 0
+      }
+    },
+    {
+      "case": 7,
+      "switch_ms": 60,
+      "improved": false,
+      "outcome": {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1720,
+        "guard": 1,
+        "peak_mm": 91.41111755371094,
+        "controlled_high_ms": 0
+      },
+      "matched_student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 700,
+        "guard": 32,
+        "peak_mm": 42.77719497680664,
+        "controlled_high_ms": 0
+      }
+    },
+    {
+      "case": 7,
+      "switch_ms": 50,
+      "improved": false,
+      "outcome": {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1660,
+        "guard": 4,
+        "peak_mm": 89.31425476074219,
+        "controlled_high_ms": 0
+      },
+      "matched_student": {
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 820,
+        "guard": 1,
+        "peak_mm": 36.691768646240234,
+        "controlled_high_ms": 0
+      }
+    }
+  ]
+}

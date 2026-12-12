@@ -1,0 +1,20 @@
+{
+  "branches": {
+    "7": {
+      "observer_rescues": [
+        0,
+        1
+      ],
+      "timing_rescues": [
+        0,
+        0,
+        1
+      ]
+    },
+    "24": {
+      "helpful_resets": 0
+    }
+  },
+  "reviews": {},
+  "known_gate": false
+}

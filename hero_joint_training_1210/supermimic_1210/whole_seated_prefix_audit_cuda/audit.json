@@ -1,0 +1,149 @@
+{
+  "device": "cuda",
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "teacher": [
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 2090,
+        "stand_start_ms": 2270,
+        "first_guard_ms": 5570,
+        "guard": 1,
+        "peak_mm": 154.61875915527344,
+        "controlled_high_ms": 2940,
+        "first_controlled_high_ms": 1520
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 10100,
+        "stand_start_ms": 2400,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 153.02574157714844,
+        "controlled_high_ms": 10840,
+        "first_controlled_high_ms": 1660
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 1990,
+        "stand_start_ms": 2270,
+        "first_guard_ms": 4690,
+        "guard": 1,
+        "peak_mm": 154.57693481445312,
+        "controlled_high_ms": 2850,
+        "first_controlled_high_ms": 1520
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1640,
+        "guard": 4,
+        "peak_mm": 89.56366729736328,
+        "controlled_high_ms": 0,
+        "first_controlled_high_ms": null
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 2090,
+        "stand_start_ms": 2270,
+        "first_guard_ms": 5340,
+        "guard": 1,
+        "peak_mm": 154.61215209960938,
+        "controlled_high_ms": 2940,
+        "first_controlled_high_ms": 1520
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 10100,
+        "stand_start_ms": 2400,
+        "first_guard_ms": null,
+        "guard": 0,
+        "peak_mm": 153.02435302734375,
+        "controlled_high_ms": 10840,
+        "first_controlled_high_ms": 1660
+      }
+    ]
+  ],
+  "parent": [
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1210,
+        "guard": 1,
+        "peak_mm": 84.94679260253906,
+        "controlled_high_ms": 0
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1070,
+        "guard": 4,
+        "peak_mm": 84.12337493896484,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1020,
+        "guard": 1,
+        "peak_mm": 79.42436981201172,
+        "controlled_high_ms": 0
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1060,
+        "guard": 4,
+        "peak_mm": 84.30701446533203,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1110,
+        "guard": 1,
+        "peak_mm": 80.60914611816406,
+        "controlled_high_ms": 0
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1140,
+        "guard": 1,
+        "peak_mm": 83.62596893310547,
+        "controlled_high_ms": 0
+      }
+    ]
+  ],
+  "teacher_prefix": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_run_cuda/teacher_1/commands.pt",
+  "passed": true,
+  "wall_seconds": 326.175082112
+}

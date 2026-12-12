@@ -1,0 +1,36 @@
+{
+  "scope": "pilot wiring only",
+  "noise": [
+    0.30000001192092896,
+    0.30000001192092896,
+    1.0,
+    0.3999999761581421,
+    0.3999999761581421
+  ],
+  "curriculum_rows": 258,
+  "early_pool": 86,
+  "late_pool": 86,
+  "standing_holdout": [
+    164,
+    276,
+    25,
+    53
+  ],
+  "milestone_rewards": [
+    0.0,
+    0.0,
+    0.20159555971622467,
+    0.3469851613044739
+  ],
+  "guarded_retry_lr": [
+    [
+      1.2e-05,
+      3e-06
+    ],
+    [
+      6e-06,
+      1.5e-06
+    ]
+  ],
+  "guard_restored_parameter": true
+}

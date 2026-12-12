@@ -1,0 +1,350 @@
+{
+  "phase": "finished",
+  "results": [
+    {
+      "case": 24,
+      "status": "passed",
+      "attempts": [
+        {
+          "candidate": {
+            "lane": 20,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "case": 24,
+            "stand_ms": 2190,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 5580,
+            "guard": 1,
+            "peak_mm": 154.5917205810547,
+            "controlled_high_ms": 3050,
+            "switch_ms": 260
+          },
+          "passed": true,
+          "repeats": [
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": -10,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1750,
+                "guard": 1,
+                "peak_mm": 71.97181701660156,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "track",
+                  0.35,
+                  -0.16,
+                  false
+                ],
+                "capture_ms": 860,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 2080,
+                "stand_start_ms": 2250,
+                "first_guard_ms": 5570,
+                "guard": 1,
+                "peak_mm": 154.63917541503906,
+                "controlled_high_ms": 2940
+              },
+              "path": "validate_case_24_candidate_1_repeat_1"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": -10,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1260,
+                "guard": 16,
+                "peak_mm": 69.68296813964844,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "track",
+                  0.35,
+                  -0.16,
+                  false
+                ],
+                "capture_ms": 860,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 2040,
+                "stand_start_ms": 2250,
+                "first_guard_ms": 5590,
+                "guard": 1,
+                "peak_mm": 154.5740509033203,
+                "controlled_high_ms": 2900
+              },
+              "path": "validate_case_24_candidate_1_repeat_2"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": -10,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1110,
+                "guard": 1,
+                "peak_mm": 72.3912124633789,
+                "controlled_high_ms": 0
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "track",
+                  0.35,
+                  -0.16,
+                  false
+                ],
+                "capture_ms": 860,
+                "reanchored": false,
+                "case": 24,
+                "stand_ms": 2060,
+                "stand_start_ms": 2250,
+                "first_guard_ms": 4740,
+                "guard": 1,
+                "peak_mm": 154.52708435058594,
+                "controlled_high_ms": 2920
+              },
+              "path": "validate_case_24_candidate_1_repeat_3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "status": "passed",
+      "attempts": [
+        {
+          "candidate": {
+            "impact": [
+              0.0,
+              0.16,
+              0.0
+            ],
+            "passes": 2,
+            "stand_ms": [
+              3080,
+              3020,
+              0
+            ],
+            "controlled_high_ms": 7600,
+            "unload_ticks": 4
+          },
+          "passed": true,
+          "repeats": [
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1200,
+                "guard": 1,
+                "peak_mm": 4.68076753616333,
+                "controlled_high_ms": 0,
+                "impact": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "dual_unload_ticks": 0,
+                "peak_pitch_speed": 1.2619150876998901
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.35,
+                  1.0,
+                  98.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": true,
+                "case": 7,
+                "stand_ms": 10070,
+                "stand_start_ms": 2430,
+                "first_guard_ms": null,
+                "guard": 0,
+                "peak_mm": 151.60267639160156,
+                "controlled_high_ms": 10830,
+                "impact": [
+                  0.0,
+                  0.16,
+                  0.0
+                ],
+                "dual_unload_ticks": 2,
+                "peak_pitch_speed": 4.932306289672852
+              },
+              "path": "impact/validate_candidate_1_repeat_1"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 2560,
+                "guard": 1,
+                "peak_mm": 43.352691650390625,
+                "controlled_high_ms": 0,
+                "impact": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "dual_unload_ticks": 3,
+                "peak_pitch_speed": 4.024487495422363
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.35,
+                  1.0,
+                  98.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": true,
+                "case": 7,
+                "stand_ms": 10050,
+                "stand_start_ms": 2450,
+                "first_guard_ms": null,
+                "guard": 0,
+                "peak_mm": 151.78944396972656,
+                "controlled_high_ms": 10800,
+                "impact": [
+                  0.0,
+                  0.16,
+                  0.0
+                ],
+                "dual_unload_ticks": 1,
+                "peak_pitch_speed": 5.386385440826416
+              },
+              "path": "impact/validate_candidate_1_repeat_2"
+            },
+            {
+              "baseline": {
+                "lane": 0,
+                "settings": [
+                  null,
+                  0.0,
+                  0.0,
+                  false
+                ],
+                "capture_ms": null,
+                "settled_ms": null,
+                "reanchored": false,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1170,
+                "guard": 32,
+                "peak_mm": 65.54716491699219,
+                "controlled_high_ms": 0,
+                "impact": [
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "dual_unload_ticks": 1,
+                "peak_pitch_speed": 5.601387977600098
+              },
+              "expert": {
+                "lane": 1,
+                "settings": [
+                  "closed",
+                  0.0,
+                  0.0,
+                  false,
+                  1.35,
+                  1.0,
+                  98.0
+                ],
+                "capture_ms": 850,
+                "settled_ms": null,
+                "reanchored": true,
+                "case": 7,
+                "stand_ms": 0,
+                "stand_start_ms": null,
+                "first_guard_ms": 1810,
+                "guard": 1,
+                "peak_mm": 87.89603424072266,
+                "controlled_high_ms": 0,
+                "impact": [
+                  0.0,
+                  0.16,
+                  0.0
+                ],
+                "dual_unload_ticks": 2,
+                "peak_pitch_speed": 5.661354064941406
+              },
+              "path": "impact/validate_candidate_1_repeat_3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

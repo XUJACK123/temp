@@ -1,0 +1,30 @@
+{
+  "source": "minute_10.pt",
+  "corrections": [
+    {
+      "case": 24,
+      "path": "validate_case_24_candidate_1_repeat_1",
+      "frames": 299
+    },
+    {
+      "case": 24,
+      "path": "validate_case_24_candidate_1_repeat_2",
+      "frames": 299
+    },
+    {
+      "case": 24,
+      "path": "validate_case_24_candidate_1_repeat_3",
+      "frames": 299
+    },
+    {
+      "case": 7,
+      "path": "impact/validate_candidate_1_repeat_1",
+      "frames": 336
+    },
+    {
+      "case": 7,
+      "path": "impact/validate_candidate_1_repeat_2",
+      "frames": 338
+    }
+  ]
+}

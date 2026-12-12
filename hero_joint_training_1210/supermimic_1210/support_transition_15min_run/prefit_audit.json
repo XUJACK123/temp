@@ -1,0 +1,14 @@
+{
+  "net_seconds": 13.234101789,
+  "before": {
+    "low_demo": 0.04085410013794899,
+    "extended_demo": 0.15051338076591492,
+    "anchor": 0.0
+  },
+  "after": {
+    "low_demo": 0.030959906056523323,
+    "extended_demo": 0.035072311758995056,
+    "anchor": 0.012658451683819294
+  },
+  "accepted_step": 512
+}

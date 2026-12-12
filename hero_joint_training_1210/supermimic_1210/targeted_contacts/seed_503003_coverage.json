@@ -1,0 +1,12 @@
+{
+  "seed": 503003,
+  "snapshots": 32,
+  "phases": {
+    "airborne": 7,
+    "loss": 9,
+    "pre_loss": 12,
+    "pre_recapture": 2,
+    "recapture": 2
+  },
+  "action_branches": 544
+}

@@ -1,0 +1,16 @@
+{
+  "weights": "f50114465fff6c6b5f6c51089209dde7ff22e1106411ec6e445e5e0893955e0a",
+  "reference": "confirmCommon1",
+  "arms": [
+    "base",
+    "repeat",
+    "reference",
+    "reference_repeat",
+    "right",
+    "gated_right"
+  ],
+  "seed": 586437,
+  "implementation": "f2ba5d14c0ccbda2effe504090a962f86e6c54c04e246d1a026e1bd5456bf4fb",
+  "period_ms": 1.0,
+  "primary": "reference"
+}

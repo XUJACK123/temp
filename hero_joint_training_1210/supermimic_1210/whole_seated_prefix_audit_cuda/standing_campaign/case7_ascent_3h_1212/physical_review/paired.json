@@ -1,0 +1,105 @@
+{
+  "seed": 564787,
+  "paired_gyro": true,
+  "counts": {
+    "off": {
+      "n": 192,
+      "entered": 3,
+      "guards": 180,
+      "active": 0,
+      "stages": {
+        "loaded_ascent": 101,
+        "held_10s": 3,
+        "high_to_stand": 88
+      },
+      "s1": 3,
+      "s3": 3,
+      "s10": 3
+    },
+    "initial": {
+      "n": 192,
+      "entered": 6,
+      "guards": 180,
+      "active": 192,
+      "stages": {
+        "loaded_ascent": 99,
+        "high_to_stand": 87,
+        "held_10s": 6
+      },
+      "s1": 6,
+      "s3": 6,
+      "s10": 6
+    },
+    "m180": {
+      "n": 192,
+      "entered": 12,
+      "guards": 166,
+      "active": 192,
+      "stages": {
+        "loaded_ascent": 86,
+        "held_10s": 12,
+        "high_to_stand": 94
+      },
+      "s1": 12,
+      "s3": 12,
+      "s10": 12
+    },
+    "m145": {
+      "n": 192,
+      "entered": 13,
+      "guards": 169,
+      "active": 192,
+      "stages": {
+        "loaded_ascent": 99,
+        "held_10s": 13,
+        "high_to_stand": 80
+      },
+      "s1": 13,
+      "s3": 13,
+      "s10": 13
+    },
+    "m110": {
+      "n": 192,
+      "entered": 13,
+      "guards": 171,
+      "active": 192,
+      "stages": {
+        "loaded_ascent": 98,
+        "held_10s": 13,
+        "high_to_stand": 81
+      },
+      "s1": 13,
+      "s3": 13,
+      "s10": 13
+    },
+    "m035": {
+      "n": 192,
+      "entered": 11,
+      "guards": 172,
+      "active": 192,
+      "stages": {
+        "high_to_stand": 69,
+        "loaded_ascent": 112,
+        "held_10s": 10,
+        "standing_hold": 1
+      },
+      "s1": 10,
+      "s3": 10,
+      "s10": 10
+    },
+    "initial_repeat": {
+      "n": 192,
+      "entered": 7,
+      "guards": 177,
+      "active": 192,
+      "stages": {
+        "high_to_stand": 89,
+        "loaded_ascent": 96,
+        "held_10s": 7
+      },
+      "s1": 7,
+      "s3": 7,
+      "s10": 7
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "501211": {
+    "parent": {
+      "low100": 6,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 0,
+      "stand10": 0,
+      "first_failures": {
+        "body_or_forbidden_contact": 7,
+        "never_low_support": 18,
+        "total_load_below_threshold": 6,
+        "light_wheel_unloaded": 5,
+        "light_wheel_unloaded_before_1350": 3
+      }
+    },
+    "parent_repeat": {
+      "low100": 7,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 30,
+      "stand10": 0,
+      "first_failures": {
+        "body_or_forbidden_contact": 6,
+        "never_low_support": 19,
+        "total_load_below_threshold": 3,
+        "light_wheel_unloaded": 8,
+        "light_wheel_unloaded_before_1350": 8
+      }
+    },
+    "A": {
+      "low100": 0,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 0,
+      "stand10": 0,
+      "first_failures": {
+        "never_low_support": 29,
+        "light_wheel_unloaded": 3,
+        "light_wheel_unloaded_before_1350": 3,
+        "total_load_below_threshold": 1,
+        "body_or_forbidden_contact": 3
+      }
+    },
+    "B": {
+      "low100": 0,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 0,
+      "stand10": 0,
+      "first_failures": {
+        "never_low_support": 30,
+        "light_wheel_unloaded": 6,
+        "light_wheel_unloaded_before_1350": 6
+      }
+    }
+  },
+  "501223": {
+    "parent": {
+      "low100": 10,
+      "low200": 1,
+      "high120": 0,
+      "max_high_ms": 30,
+      "stand10": 0,
+      "first_failures": {
+        "never_low_support": 15,
+        "total_load_below_threshold": 8,
+        "light_wheel_unloaded": 10,
+        "light_wheel_unloaded_before_1350": 10,
+        "body_or_forbidden_contact": 3
+      }
+    },
+    "parent_repeat": {
+      "low100": 9,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 10,
+      "stand10": 0,
+      "first_failures": {
+        "light_wheel_unloaded": 7,
+        "light_wheel_unloaded_before_1350": 7,
+        "body_or_forbidden_contact": 5,
+        "never_low_support": 15,
+        "total_load_below_threshold": 9
+      }
+    },
+    "A": {
+      "low100": 0,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 0,
+      "stand10": 0,
+      "first_failures": {
+        "light_wheel_unloaded": 6,
+        "light_wheel_unloaded_before_1350": 6,
+        "never_low_support": 30
+      }
+    },
+    "B": {
+      "low100": 0,
+      "low200": 0,
+      "high120": 0,
+      "max_high_ms": 0,
+      "stand10": 0,
+      "first_failures": {
+        "never_low_support": 33,
+        "light_wheel_unloaded": 2,
+        "light_wheel_unloaded_before_1350": 2,
+        "body_or_forbidden_contact": 1
+      }
+    }
+  }
+}

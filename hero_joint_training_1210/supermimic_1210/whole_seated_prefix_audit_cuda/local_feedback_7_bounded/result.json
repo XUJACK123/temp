@@ -1,0 +1,72 @@
+{
+  "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/local_feedback_7_augmented/candidate_22.pt",
+  "projection_start_ms": 980,
+  "independent": [
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 430,
+        "stand_start_ms": 2240,
+        "first_guard_ms": 3060,
+        "guard": 1,
+        "peak_mm": 159.70645141601562,
+        "controlled_high_ms": 1170
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 2730,
+        "guard": 1,
+        "peak_mm": 106.61157989501953,
+        "controlled_high_ms": 500
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 430,
+        "stand_start_ms": 2230,
+        "first_guard_ms": 3020,
+        "guard": 1,
+        "peak_mm": 160.01231384277344,
+        "controlled_high_ms": 1160
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1990,
+        "guard": 8,
+        "peak_mm": 87.6570816040039,
+        "controlled_high_ms": 0
+      }
+    ],
+    [
+      {
+        "seat": 0,
+        "case": 24,
+        "stand_ms": 170,
+        "stand_start_ms": 2240,
+        "first_guard_ms": 2840,
+        "guard": 1,
+        "peak_mm": 165.27685546875,
+        "controlled_high_ms": 900
+      },
+      {
+        "seat": 1,
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1740,
+        "guard": 8,
+        "peak_mm": 89.25131225585938,
+        "controlled_high_ms": 0
+      }
+    ]
+  ]
+}

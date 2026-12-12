@@ -1,0 +1,290 @@
+{
+  "trials": [
+    {
+      "settings": [
+        -0.23181330694155036,
+        -0.19713772869207274,
+        -0.3352213709722084,
+        -0.1328205056121374,
+        0.40384375181716003,
+        -0.0528981992775609,
+        -0.002442642052846361,
+        0.0946673686052629
+      ],
+      "independent": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1420,
+            "stand_start_ms": 2270,
+            "first_guard_ms": 4010,
+            "guard": 1,
+            "peak_mm": 153.35842895507812,
+            "controlled_high_ms": 2200
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2270,
+            "guard": 8,
+            "peak_mm": 145.66061401367188,
+            "controlled_high_ms": 140
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1080,
+            "stand_start_ms": 2240,
+            "first_guard_ms": 3580,
+            "guard": 1,
+            "peak_mm": 155.05300903320312,
+            "controlled_high_ms": 1840
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2550,
+            "guard": 4,
+            "peak_mm": 142.45567321777344,
+            "controlled_high_ms": 70
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 430,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3030,
+            "guard": 1,
+            "peak_mm": 159.9862518310547,
+            "controlled_high_ms": 1160
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2290,
+            "guard": 4,
+            "peak_mm": 104.45702362060547,
+            "controlled_high_ms": 90
+          }
+        ]
+      ],
+      "checkpoint": "candidate_15.pt",
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "settings": [
+        0.2755204525114852,
+        -0.28541348909732345,
+        -0.26773128927676004,
+        -0.0994880037310503,
+        0.03151712140794985,
+        -0.02571750360332388,
+        0.025532079604443647,
+        0.04229481439708466
+      ],
+      "independent": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 510,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3280,
+            "guard": 1,
+            "peak_mm": 159.43600463867188,
+            "controlled_high_ms": 1250
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2300,
+            "guard": 4,
+            "peak_mm": 136.062255859375,
+            "controlled_high_ms": 70
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1230,
+            "stand_start_ms": 2260,
+            "first_guard_ms": 4410,
+            "guard": 1,
+            "peak_mm": 156.1418914794922,
+            "controlled_high_ms": 2020
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1580,
+            "guard": 1,
+            "peak_mm": 87.36857604980469,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 510,
+            "stand_start_ms": 2230,
+            "first_guard_ms": 3260,
+            "guard": 1,
+            "peak_mm": 159.51254272460938,
+            "controlled_high_ms": 1250
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1990,
+            "guard": 4,
+            "peak_mm": 87.38581848144531,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "checkpoint": "candidate_19.pt",
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "settings": [
+        -0.22314598169034527,
+        -0.0743187315550157,
+        -0.08496632235239718,
+        -0.18866990672600492,
+        0.27368725882439554,
+        -0.03232667344450654,
+        0.04376339117081713,
+        0.04238730612169861
+      ],
+      "independent": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 430,
+            "stand_start_ms": 2240,
+            "first_guard_ms": 3060,
+            "guard": 1,
+            "peak_mm": 159.72816467285156,
+            "controlled_high_ms": 1170
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2270,
+            "guard": 8,
+            "peak_mm": 142.8430938720703,
+            "controlled_high_ms": 90
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1350,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 3910,
+            "guard": 1,
+            "peak_mm": 154.1245880126953,
+            "controlled_high_ms": 2120
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2070,
+            "guard": 4,
+            "peak_mm": 142.25230407714844,
+            "controlled_high_ms": 120
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 1030,
+            "stand_start_ms": 2240,
+            "first_guard_ms": 4000,
+            "guard": 1,
+            "peak_mm": 153.9855499267578,
+            "controlled_high_ms": 1830
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 2050,
+            "guard": 1,
+            "peak_mm": 142.56175231933594,
+            "controlled_high_ms": 130
+          }
+        ]
+      ],
+      "checkpoint": "candidate_21.pt",
+      "routes": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    }
+  ],
+  "min_examples": 2
+}

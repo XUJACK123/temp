@@ -1,0 +1,5666 @@
+{
+  "phase": "finished",
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "passed": false,
+  "distinct_starts": 33,
+  "phase_counts": {
+    "low": 33,
+    "pre_loss": 26
+  },
+  "confirmed_cases": 1,
+  "seats": [
+    1
+  ],
+  "confirmed": [
+    {
+      "seed": 506017,
+      "case": 18,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 860,
+      "height_mm": 31.404048919677734,
+      "weak_side": 1,
+      "pulse": {
+        "joint": 1,
+        "delta": 0.08,
+        "ticks": 8
+      },
+      "baseline": [
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        },
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        }
+      ],
+      "modified": [
+        {
+          "low_ms": 220,
+          "high_ms": 130,
+          "first_loss_ms": 1090,
+          "first_high_loss_ms": 1090,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 220,
+          "high_ms": 130,
+          "first_loss_ms": 1090,
+          "first_high_loss_ms": 1090,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 506017,
+      "case": 18,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 860,
+      "height_mm": 31.404048919677734,
+      "weak_side": 1,
+      "pulse": {
+        "joint": 1,
+        "delta": 0.15,
+        "ticks": 8
+      },
+      "baseline": [
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        },
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        }
+      ],
+      "modified": [
+        {
+          "low_ms": 220,
+          "high_ms": 110,
+          "first_loss_ms": null,
+          "first_high_loss_ms": null,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 220,
+          "high_ms": 110,
+          "first_loss_ms": null,
+          "first_high_loss_ms": null,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ]
+    }
+  ],
+  "captures": [
+    {
+      "seed": 506011,
+      "case": 3,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 33.648834228515625,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 80,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 80,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 3,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 840,
+      "origin_loss_ms": 890,
+      "height_mm": 72.23701477050781,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 70,
+          "high_ms": 10,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 60,
+          "high_ms": 10,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 10,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 4,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 780,
+      "height_mm": 35.80188751220703,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        },
+        {
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 4,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 820,
+      "origin_loss_ms": 860,
+      "height_mm": 74.5097427368164,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1010,
+            1210
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1010,
+            1060
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            null,
+            1060
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1010,
+            1060
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 8,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 810,
+      "height_mm": 30.96415138244629,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        },
+        {
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 8,
+      "seat": 3,
+      "phase": "pre_loss",
+      "start_ms": 890,
+      "origin_loss_ms": 930,
+      "height_mm": 69.553466796875,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            960
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 9,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 910,
+      "height_mm": 31.94820785522461,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 9,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 880,
+      "origin_loss_ms": 920,
+      "height_mm": 74.26127624511719,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            950
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 10,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 760,
+      "height_mm": 31.184926986694336,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 820,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        },
+        {
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 820,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 830,
+          "guard_ms": 950,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 830,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 830,
+          "guard_ms": 940,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 10,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 800,
+      "origin_loss_ms": 820,
+      "height_mm": 57.80671691894531,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 820,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 820,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 830,
+          "guard_ms": 930,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 830,
+          "guard_ms": 930,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 830,
+          "guard_ms": 940,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 15,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 780,
+      "height_mm": 34.197391510009766,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 15,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 830,
+      "origin_loss_ms": 880,
+      "height_mm": 72.1534652709961,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 40,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 40,
+          "high_ms": 20,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 18,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 32.621368408203125,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 120,
+          "high_ms": 10,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 120,
+          "high_ms": 10,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 120,
+          "high_ms": 10,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 18,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 880,
+      "origin_loss_ms": 920,
+      "height_mm": 65.8361587524414,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 19,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 930,
+      "height_mm": 31.355201721191406,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            980
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            980
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 0,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            980
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 19,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 910,
+      "origin_loss_ms": 950,
+      "height_mm": 65.8204574584961,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 27,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 33.51041793823242,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1030,
+            960
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1030,
+            960
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            970,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            980,
+            970
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            970,
+            1040
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 27,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 850,
+      "origin_loss_ms": 890,
+      "height_mm": 77.969970703125,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1030,
+            960
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1030,
+            960
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            950
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1200,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            950
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            950
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506011,
+      "case": 34,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 890,
+      "height_mm": 32.34575653076172,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            1020
+          ]
+        },
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            1020
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 1000,
+          "first_high_loss_ms": 1000,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            1020
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            1020
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 1,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 780,
+      "height_mm": 32.03788375854492,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 870,
+          "guard_ms": 970,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            960,
+            970
+          ]
+        },
+        {
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 870,
+          "guard_ms": 970,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            960,
+            970
+          ]
+        }
+      ],
+      "best_high": 40,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 120,
+          "high_ms": 40,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 30,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            980,
+            980
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 30,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 970,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 1,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 830,
+      "origin_loss_ms": 870,
+      "height_mm": 60.88200378417969,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 870,
+          "guard_ms": 970,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            960,
+            970
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 870,
+          "guard_ms": 970,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            960,
+            970
+          ]
+        }
+      ],
+      "best_high": 30,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 60,
+          "high_ms": 30,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 970,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            970,
+            970
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 990,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            980,
+            960
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 1070,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            980,
+            960
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 7,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 1100,
+      "height_mm": 32.689361572265625,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 1180,
+          "first_high_loss_ms": null,
+          "guard_ms": 1320,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1320
+          ]
+        },
+        {
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 1180,
+          "first_high_loss_ms": null,
+          "guard_ms": 1320,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1320
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 1180,
+          "first_high_loss_ms": null,
+          "guard_ms": 1320,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1320
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 1180,
+          "first_high_loss_ms": null,
+          "guard_ms": 1320,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1320,
+            1320
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 1190,
+          "first_high_loss_ms": null,
+          "guard_ms": 1320,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1320,
+            1320
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 9,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 860,
+      "height_mm": 31.314685821533203,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 1120,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            950,
+            1080
+          ]
+        },
+        {
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 1120,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            950,
+            1080
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 32,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 11,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 940,
+      "height_mm": 33.234031677246094,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1130,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            1030
+          ]
+        },
+        {
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1130,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            1030
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1130,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1140,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1130,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            1030
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 13,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 760,
+      "height_mm": 34.01564025878906,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 830,
+          "guard_ms": 930,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 830,
+          "guard_ms": 930,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 830,
+          "guard_ms": 940,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 830,
+          "guard_ms": 930,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 830,
+          "guard_ms": 940,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 13,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 830,
+      "origin_loss_ms": 870,
+      "height_mm": 67.64012908935547,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 930,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 930,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 940,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 940,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 940,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 16,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 800,
+      "height_mm": 32.578617095947266,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 16,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 880,
+      "origin_loss_ms": 920,
+      "height_mm": 70.64297485351562,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 27,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 33.075927734375,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 110,
+          "high_ms": 30,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 900,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 110,
+          "high_ms": 30,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 900,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 40,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 120,
+          "high_ms": 40,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 910,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 120,
+          "high_ms": 40,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 910,
+          "guard_ms": 990,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            980,
+            970
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 120,
+          "high_ms": 40,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 910,
+          "guard_ms": 970,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 27,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 850,
+      "origin_loss_ms": 910,
+      "height_mm": 78.21355438232422,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 50,
+          "high_ms": 30,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 900,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 50,
+          "high_ms": 30,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 900,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 40,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 40,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 40,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 40,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 28,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 780,
+      "height_mm": 34.23100662231445,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 10,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 10,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 20,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": 870,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 10,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 920,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 28,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 830,
+      "origin_loss_ms": 880,
+      "height_mm": 73.57640838623047,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        },
+        {
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 60,
+          "high_ms": 10,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 10,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 930,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            930
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 33,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 810,
+      "height_mm": 32.96995162963867,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            970
+          ]
+        },
+        {
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            970
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 20,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 920,
+          "guard_ms": 990,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            990
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 20,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 920,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1050,
+            980
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 90,
+          "high_ms": 10,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 1080,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1050,
+            980
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506013,
+      "case": 33,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 860,
+      "origin_loss_ms": 900,
+      "height_mm": 58.3509521484375,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            970
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 900,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            970
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            970
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 2,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1020,
+            970
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 2,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 910,
+          "guard_ms": 1150,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            970
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 3,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 34.548179626464844,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 980,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            960,
+            980
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 970,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            970,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 2,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 970,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            960,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 3,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 850,
+      "origin_loss_ms": 890,
+      "height_mm": 79.99524688720703,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 2,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 5,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 780,
+      "height_mm": 34.94028854370117,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 840,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 840,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 130,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 830,
+          "guard_ms": 1080,
+          "guard_bits": 33,
+          "wheel_off_ms": [
+            1060,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 830,
+          "guard_ms": 980,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            940,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 970,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 5,
+      "seat": 3,
+      "phase": "pre_loss",
+      "start_ms": 840,
+      "origin_loss_ms": 880,
+      "height_mm": 72.38861846923828,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            910
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 6,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 800,
+      "height_mm": 35.208984375,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 60,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        },
+        {
+          "low_ms": 60,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            970,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            980,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": null,
+          "guard_ms": 1010,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            960,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 6,
+      "seat": 1,
+      "phase": "pre_loss",
+      "start_ms": 830,
+      "origin_loss_ms": 870,
+      "height_mm": 58.56257629394531,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 870,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            970,
+            1180
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            970,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            960,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 7,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 830,
+      "height_mm": 31.795143127441406,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 140,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 920,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        },
+        {
+          "low_ms": 140,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 920,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 160,
+          "high_ms": 20,
+          "first_loss_ms": 1000,
+          "first_high_loss_ms": 920,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1020,
+            1040
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 150,
+          "high_ms": 20,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 920,
+          "guard_ms": 1070,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1010,
+            1040
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 150,
+          "high_ms": 20,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 920,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1010,
+            1040
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 7,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 940,
+      "origin_loss_ms": 980,
+      "height_mm": 68.91246032714844,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1000,
+            1030
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 9,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 840,
+      "height_mm": 33.59562301635742,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 150,
+          "high_ms": 0,
+          "first_loss_ms": 1000,
+          "first_high_loss_ms": 910,
+          "guard_ms": 1230,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            1050
+          ]
+        },
+        {
+          "low_ms": 150,
+          "high_ms": 0,
+          "first_loss_ms": 1000,
+          "first_high_loss_ms": 910,
+          "guard_ms": 1240,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            1050
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 140,
+          "high_ms": 10,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 910,
+          "guard_ms": 1120,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1090,
+            1120
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 160,
+          "high_ms": 0,
+          "first_loss_ms": 1010,
+          "first_high_loss_ms": 910,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1110,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 150,
+          "high_ms": 0,
+          "first_loss_ms": 1000,
+          "first_high_loss_ms": 910,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1110,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 16,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 850,
+      "height_mm": 32.96284484863281,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 120,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1060,
+            null
+          ]
+        },
+        {
+          "low_ms": 120,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1060,
+            null
+          ]
+        }
+      ],
+      "best_high": 30,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 130,
+          "high_ms": 30,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1080,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            1060,
+            1020
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 130,
+          "high_ms": 30,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1080,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            1020
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 2,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 130,
+          "high_ms": 30,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1060,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 16,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 940,
+      "origin_loss_ms": 980,
+      "height_mm": 78.54641723632812,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1060,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1060,
+            null
+          ]
+        }
+      ],
+      "best_high": 30,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 30,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1110,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1050,
+            1070
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 30,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1110,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1050,
+            1080
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1060,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 17,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 910,
+      "height_mm": 34.15757369995117,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 10,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 1150,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            1000,
+            1010
+          ]
+        },
+        {
+          "low_ms": 10,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 1150,
+          "guard_bits": 5,
+          "wheel_off_ms": [
+            1000,
+            1010
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 10,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 1060,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            990,
+            1020
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 10,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 1220,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            980,
+            1040
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 10,
+          "high_ms": 0,
+          "first_loss_ms": 960,
+          "first_high_loss_ms": null,
+          "guard_ms": 1150,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            990,
+            1020
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 18,
+      "seat": 1,
+      "phase": "low",
+      "start_ms": 860,
+      "height_mm": 31.404048919677734,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        },
+        {
+          "low_ms": 210,
+          "high_ms": 60,
+          "first_loss_ms": 1080,
+          "first_high_loss_ms": 970,
+          "guard_ms": 1190,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            1120,
+            1100
+          ]
+        }
+      ],
+      "best_high": 130,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 220,
+          "high_ms": 130,
+          "first_loss_ms": 1090,
+          "first_high_loss_ms": 1090,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 220,
+          "high_ms": 110,
+          "first_loss_ms": null,
+          "first_high_loss_ms": null,
+          "guard_ms": 1090,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 230,
+          "high_ms": 80,
+          "first_loss_ms": 1100,
+          "first_high_loss_ms": 950,
+          "guard_ms": 1140,
+          "guard_bits": 8,
+          "wheel_off_ms": [
+            1120,
+            1110
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 2,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 19,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 33.7379264831543,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 1080,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            960
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 1080,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            960
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 80,
+          "high_ms": 10,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 880,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1020,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 10,
+          "first_loss_ms": 880,
+          "first_high_loss_ms": 880,
+          "guard_ms": 1130,
+          "guard_bits": 32,
+          "wheel_off_ms": [
+            1020,
+            920
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 1070,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1030,
+            970
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 19,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 840,
+      "origin_loss_ms": 890,
+      "height_mm": 73.48771667480469,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 1080,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            960
+          ]
+        },
+        {
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 1080,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            960
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 860,
+          "guard_ms": 990,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            980,
+            950
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 860,
+          "guard_ms": 1070,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            960
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 20,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 810,
+      "height_mm": 29.337629318237305,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            null
+          ]
+        },
+        {
+          "low_ms": 70,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 1000,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            990,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 1000,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            990,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 80,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 1000,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            990,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 20,
+      "seat": 3,
+      "phase": "pre_loss",
+      "start_ms": 850,
+      "origin_loss_ms": 890,
+      "height_mm": 58.40818405151367,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            980,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            980,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            970,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 22,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 33.49606704711914,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1000,
+            null
+          ]
+        },
+        {
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1000,
+            null
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 10,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1020
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 10,
+          "first_loss_ms": 820,
+          "first_high_loss_ms": 990,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1020
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 810,
+          "first_high_loss_ms": null,
+          "guard_ms": 1110,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1050,
+            1030
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 22,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 870,
+      "origin_loss_ms": 910,
+      "height_mm": 55.0662727355957,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1000,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 1030,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1000,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "wheel_off_ms": [
+            1000,
+            1080
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": null,
+          "guard_ms": 1130,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            990,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 960,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1000,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 23,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 810,
+      "height_mm": 29.24083137512207,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 100,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 880,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 0,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": 890,
+          "guard_ms": 980,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 110,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 23,
+      "seat": 3,
+      "phase": "pre_loss",
+      "start_ms": 890,
+      "origin_loss_ms": 930,
+      "height_mm": 68.51254272460938,
+      "weak_side": 0,
+      "baseline": [
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 20,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            960,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            950,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 25,
+      "seat": 2,
+      "phase": "low",
+      "start_ms": 790,
+      "height_mm": 32.5823860168457,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 90,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 110,
+          "high_ms": 20,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 880,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 20,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 880,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 100,
+          "high_ms": 20,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": 890,
+          "guard_ms": 950,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            950
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 25,
+      "seat": 2,
+      "phase": "pre_loss",
+      "start_ms": 850,
+      "origin_loss_ms": 890,
+      "height_mm": 78.70240783691406,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "best_high": 20,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            940
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 20,
+          "first_loss_ms": 890,
+          "first_high_loss_ms": 890,
+          "guard_ms": 940,
+          "guard_bits": 4,
+          "wheel_off_ms": [
+            null,
+            null
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 35,
+      "seat": 3,
+      "phase": "low",
+      "start_ms": 780,
+      "height_mm": 31.47193717956543,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            990
+          ]
+        },
+        {
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            990
+          ]
+        }
+      ],
+      "best_high": 10,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 2,
+            "delta": 0.08,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 10,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1000
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.08,
+            "ticks": 4
+          },
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 840,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            null,
+            1010
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 8
+          },
+          "low_ms": 50,
+          "high_ms": 0,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": null,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1040,
+            1040
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    },
+    {
+      "seed": 506017,
+      "case": 35,
+      "seat": 3,
+      "phase": "pre_loss",
+      "start_ms": 860,
+      "origin_loss_ms": 910,
+      "height_mm": 57.02625274658203,
+      "weak_side": 1,
+      "baseline": [
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            990
+          ]
+        },
+        {
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            990
+          ]
+        }
+      ],
+      "best_high": 0,
+      "best_attempts": [
+        {
+          "pulse": {
+            "joint": 1,
+            "delta": 0.15,
+            "ticks": 4
+          },
+          "low_ms": 40,
+          "high_ms": 0,
+          "first_loss_ms": 910,
+          "first_high_loss_ms": 980,
+          "guard_ms": 1010,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1010,
+            1000
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 4
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 960,
+          "first_high_loss_ms": null,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1020,
+            990
+          ]
+        },
+        {
+          "pulse": {
+            "joint": 0,
+            "delta": -0.15,
+            "ticks": 8
+          },
+          "low_ms": 30,
+          "high_ms": 0,
+          "first_loss_ms": 950,
+          "first_high_loss_ms": null,
+          "guard_ms": 1010,
+          "guard_bits": 1,
+          "wheel_off_ms": [
+            1000,
+            980
+          ]
+        }
+      ],
+      "attempts": {
+        "qualified_single": 0,
+        "total": 24
+      }
+    }
+  ],
+  "baseline_diagnosis": {
+    "load_loss_first": 118
+  }
+}

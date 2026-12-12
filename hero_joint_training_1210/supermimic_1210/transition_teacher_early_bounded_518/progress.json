@@ -1,0 +1,909 @@
+{
+  "phase": "finished",
+  "physics": "b7f088e1a576",
+  "fork_ms": 650,
+  "closed_feedback": true,
+  "capture_ready": true,
+  "standing_replay_ticks": 1250,
+  "bound_to_policy": true,
+  "seats": [
+    1,
+    2,
+    3
+  ],
+  "reused_plans": null,
+  "results": [
+    {
+      "seed": 518011,
+      "cases": [
+        9,
+        0,
+        28,
+        22,
+        23,
+        29
+      ],
+      "baseline": [
+        {
+          "seat": 1,
+          "wheel_off_ms": [
+            860,
+            900
+          ],
+          "first_low_ms": 720,
+          "first_high_ms": null,
+          "first_loss_ms": 830,
+          "first_high_loss_ms": null,
+          "guard_ms": 1210,
+          "guard_bits": 1,
+          "low_ms": 100,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 1,
+          "wheel_off_ms": [
+            930,
+            null
+          ],
+          "first_low_ms": 870,
+          "first_high_ms": null,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 930,
+          "guard_bits": 1,
+          "low_ms": 10,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 2,
+          "wheel_off_ms": [
+            1040,
+            null
+          ],
+          "first_low_ms": 820,
+          "first_high_ms": null,
+          "first_loss_ms": 960,
+          "first_high_loss_ms": null,
+          "guard_ms": 1050,
+          "guard_bits": 1,
+          "low_ms": 130,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 2,
+          "wheel_off_ms": [
+            1480,
+            1100
+          ],
+          "first_low_ms": 760,
+          "first_high_ms": null,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "low_ms": 130,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 3,
+          "wheel_off_ms": [
+            null,
+            null
+          ],
+          "first_low_ms": 830,
+          "first_high_ms": null,
+          "first_loss_ms": 980,
+          "first_high_loss_ms": null,
+          "guard_ms": 1010,
+          "guard_bits": 32,
+          "low_ms": 140,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 3,
+          "wheel_off_ms": [
+            1030,
+            null
+          ],
+          "first_low_ms": 790,
+          "first_high_ms": 880,
+          "first_loss_ms": 930,
+          "first_high_loss_ms": 890,
+          "guard_ms": 1040,
+          "guard_bits": 1,
+          "low_ms": 130,
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      ],
+      "replays": [
+        {
+          "seed": 518011,
+          "name": "closed_track",
+          "rise15": 6,
+          "off_until_650": 0,
+          "strict_low100": 3,
+          "strict_high120": 0,
+          "strict_high300": 0,
+          "strict_high_max": 100,
+          "supported_peak_mm": 124.30882263183594,
+          "supported_low100": 3,
+          "high_max": 100,
+          "max_stand": 0,
+          "guards": 6,
+          "cases": [
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                920,
+                930
+              ],
+              "first_low_ms": 720,
+              "first_high_ms": null,
+              "first_loss_ms": 840,
+              "first_high_loss_ms": null,
+              "guard_ms": 1020,
+              "guard_bits": 1,
+              "low_ms": 110,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 58.770835876464844,
+              "low_after_recontact_ms": 110,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                840,
+                null
+              ],
+              "first_low_ms": 880,
+              "first_high_ms": null,
+              "first_loss_ms": 900,
+              "first_high_loss_ms": null,
+              "guard_ms": 930,
+              "guard_bits": 1,
+              "low_ms": 0,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 16.22869110107422,
+              "low_after_recontact_ms": 0,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                1180,
+                1090
+              ],
+              "first_low_ms": 820,
+              "first_high_ms": null,
+              "first_loss_ms": 1060,
+              "first_high_loss_ms": null,
+              "guard_ms": 1420,
+              "guard_bits": 1,
+              "low_ms": 230,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 76.04236602783203,
+              "low_after_recontact_ms": 230,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                830,
+                970
+              ],
+              "first_low_ms": 770,
+              "first_high_ms": 860,
+              "first_loss_ms": 790,
+              "first_high_loss_ms": 930,
+              "guard_ms": 1090,
+              "guard_bits": 1,
+              "low_ms": 10,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 88.05513000488281,
+              "low_after_recontact_ms": 80,
+              "high_after_recontact_ms": 60,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                1030,
+                1060
+              ],
+              "first_low_ms": 850,
+              "first_high_ms": null,
+              "first_loss_ms": 940,
+              "first_high_loss_ms": null,
+              "guard_ms": 1080,
+              "guard_bits": 1,
+              "low_ms": 80,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 71.18731689453125,
+              "low_after_recontact_ms": 80,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                null,
+                null
+              ],
+              "first_low_ms": 790,
+              "first_high_ms": 990,
+              "first_loss_ms": 1100,
+              "first_high_loss_ms": 1100,
+              "guard_ms": 1430,
+              "guard_bits": 40,
+              "low_ms": 300,
+              "high_ms": 100,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 124.30882263183594,
+              "low_after_recontact_ms": 300,
+              "high_after_recontact_ms": 100,
+              "first_off_by_650_ms": null
+            }
+          ],
+          "standing_feedback_ms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "standing_handoff_ms": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "standing_max_mix": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 518011,
+          "name": "closed_settle",
+          "rise15": 6,
+          "off_until_650": 0,
+          "strict_low100": 2,
+          "strict_high120": 0,
+          "strict_high300": 0,
+          "strict_high_max": 0,
+          "supported_peak_mm": 68.84033966064453,
+          "supported_low100": 2,
+          "high_max": 0,
+          "max_stand": 0,
+          "guards": 6,
+          "cases": [
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                900,
+                null
+              ],
+              "first_low_ms": 770,
+              "first_high_ms": null,
+              "first_loss_ms": 820,
+              "first_high_loss_ms": null,
+              "guard_ms": 940,
+              "guard_bits": 8,
+              "low_ms": 40,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 36.979286193847656,
+              "low_after_recontact_ms": 40,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                850,
+                null
+              ],
+              "first_low_ms": 870,
+              "first_high_ms": null,
+              "first_loss_ms": 910,
+              "first_high_loss_ms": null,
+              "guard_ms": 940,
+              "guard_bits": 1,
+              "low_ms": 0,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 22.04599952697754,
+              "low_after_recontact_ms": 10,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                1090,
+                1270
+              ],
+              "first_low_ms": 830,
+              "first_high_ms": null,
+              "first_loss_ms": 950,
+              "first_high_loss_ms": null,
+              "guard_ms": 1330,
+              "guard_bits": 4,
+              "low_ms": 110,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 61.64805603027344,
+              "low_after_recontact_ms": 110,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                1020,
+                1360
+              ],
+              "first_low_ms": 770,
+              "first_high_ms": null,
+              "first_loss_ms": 790,
+              "first_high_loss_ms": null,
+              "guard_ms": 1410,
+              "guard_bits": 4,
+              "low_ms": 80,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 58.180137634277344,
+              "low_after_recontact_ms": 80,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                980,
+                950
+              ],
+              "first_low_ms": 830,
+              "first_high_ms": null,
+              "first_loss_ms": 930,
+              "first_high_loss_ms": null,
+              "guard_ms": 1530,
+              "guard_bits": 1,
+              "low_ms": 90,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 61.4389762878418,
+              "low_after_recontact_ms": 90,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                1150,
+                1090
+              ],
+              "first_low_ms": 790,
+              "first_high_ms": null,
+              "first_loss_ms": 940,
+              "first_high_loss_ms": null,
+              "guard_ms": 1160,
+              "guard_bits": 1,
+              "low_ms": 140,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 68.84033966064453,
+              "low_after_recontact_ms": 140,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            }
+          ],
+          "standing_feedback_ms": [
+            0,
+            0,
+            430,
+            570,
+            610,
+            270
+          ],
+          "standing_handoff_ms": [
+            null,
+            null,
+            900,
+            840,
+            920,
+            890
+          ],
+          "standing_max_mix": [
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    },
+    {
+      "seed": 518017,
+      "cases": [
+        18,
+        6,
+        31,
+        4,
+        26,
+        20
+      ],
+      "baseline": [
+        {
+          "seat": 1,
+          "wheel_off_ms": [
+            1060,
+            null
+          ],
+          "first_low_ms": 780,
+          "first_high_ms": null,
+          "first_loss_ms": 940,
+          "first_high_loss_ms": null,
+          "guard_ms": 1070,
+          "guard_bits": 1,
+          "low_ms": 150,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 1,
+          "wheel_off_ms": [
+            null,
+            null
+          ],
+          "first_low_ms": 770,
+          "first_high_ms": 860,
+          "first_loss_ms": 920,
+          "first_high_loss_ms": 870,
+          "guard_ms": 1020,
+          "guard_bits": 1,
+          "low_ms": 140,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 2,
+          "wheel_off_ms": [
+            950,
+            null
+          ],
+          "first_low_ms": 720,
+          "first_high_ms": null,
+          "first_loss_ms": 800,
+          "first_high_loss_ms": null,
+          "guard_ms": 960,
+          "guard_bits": 1,
+          "low_ms": 70,
+          "high_ms": 0,
+          "stand_ms": 0
+        },
+        {
+          "seat": 2,
+          "wheel_off_ms": [
+            1140,
+            1130
+          ],
+          "first_low_ms": 780,
+          "first_high_ms": 1050,
+          "first_loss_ms": 860,
+          "first_high_loss_ms": 1070,
+          "guard_ms": null,
+          "guard_bits": 0,
+          "low_ms": 70,
+          "high_ms": 10,
+          "stand_ms": 0
+        },
+        {
+          "seat": 3,
+          "wheel_off_ms": [
+            null,
+            null
+          ],
+          "first_low_ms": 810,
+          "first_high_ms": 1010,
+          "first_loss_ms": 990,
+          "first_high_loss_ms": 1100,
+          "guard_ms": 1120,
+          "guard_bits": 4,
+          "low_ms": 170,
+          "high_ms": 80,
+          "stand_ms": 0
+        },
+        {
+          "seat": 3,
+          "wheel_off_ms": [
+            990,
+            1280
+          ],
+          "first_low_ms": 750,
+          "first_high_ms": null,
+          "first_loss_ms": 900,
+          "first_high_loss_ms": null,
+          "guard_ms": 2100,
+          "guard_bits": 1,
+          "low_ms": 140,
+          "high_ms": 0,
+          "stand_ms": 0
+        }
+      ],
+      "replays": [
+        {
+          "seed": 518017,
+          "name": "closed_track",
+          "rise15": 5,
+          "off_until_650": 0,
+          "strict_low100": 4,
+          "strict_high120": 1,
+          "strict_high300": 0,
+          "strict_high_max": 120,
+          "supported_peak_mm": 121.69805145263672,
+          "supported_low100": 4,
+          "high_max": 120,
+          "max_stand": 0,
+          "guards": 6,
+          "cases": [
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                940,
+                null
+              ],
+              "first_low_ms": 800,
+              "first_high_ms": null,
+              "first_loss_ms": 890,
+              "first_high_loss_ms": null,
+              "guard_ms": 970,
+              "guard_bits": 1,
+              "low_ms": 80,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 78.62761688232422,
+              "low_after_recontact_ms": 80,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                1040,
+                990
+              ],
+              "first_low_ms": 770,
+              "first_high_ms": 870,
+              "first_loss_ms": 980,
+              "first_high_loss_ms": 980,
+              "guard_ms": 1280,
+              "guard_bits": 1,
+              "low_ms": 200,
+              "high_ms": 100,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 113.04752349853516,
+              "low_after_recontact_ms": 200,
+              "high_after_recontact_ms": 100,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                980,
+                960
+              ],
+              "first_low_ms": 710,
+              "first_high_ms": 800,
+              "first_loss_ms": 730,
+              "first_high_loss_ms": 930,
+              "guard_ms": 1140,
+              "guard_bits": 1,
+              "low_ms": 180,
+              "high_ms": 120,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 121.69805145263672,
+              "low_after_recontact_ms": 180,
+              "high_after_recontact_ms": 120,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                680,
+                null
+              ],
+              "first_low_ms": null,
+              "first_high_ms": null,
+              "first_loss_ms": null,
+              "first_high_loss_ms": null,
+              "guard_ms": 780,
+              "guard_bits": 1,
+              "low_ms": 0,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": false,
+              "high_peak_mm": 4.623532295227051,
+              "low_after_recontact_ms": 0,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                1490,
+                1180
+              ],
+              "first_low_ms": 800,
+              "first_high_ms": 1000,
+              "first_loss_ms": 940,
+              "first_high_loss_ms": 1050,
+              "guard_ms": 1540,
+              "guard_bits": 1,
+              "low_ms": 130,
+              "high_ms": 40,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 117.04866790771484,
+              "low_after_recontact_ms": 130,
+              "high_after_recontact_ms": 40,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                990,
+                940
+              ],
+              "first_low_ms": 750,
+              "first_high_ms": null,
+              "first_loss_ms": 920,
+              "first_high_loss_ms": null,
+              "guard_ms": 2050,
+              "guard_bits": 4,
+              "low_ms": 160,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 71.96903228759766,
+              "low_after_recontact_ms": 160,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            }
+          ],
+          "standing_feedback_ms": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "standing_handoff_ms": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "standing_max_mix": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "transition_states": 7
+        },
+        {
+          "seed": 518017,
+          "name": "closed_settle",
+          "rise15": 6,
+          "off_until_650": 0,
+          "strict_low100": 6,
+          "strict_high120": 0,
+          "strict_high300": 0,
+          "strict_high_max": 100,
+          "supported_peak_mm": 112.627685546875,
+          "supported_low100": 6,
+          "high_max": 100,
+          "max_stand": 0,
+          "guards": 6,
+          "cases": [
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                1010,
+                960
+              ],
+              "first_low_ms": 770,
+              "first_high_ms": 850,
+              "first_loss_ms": 880,
+              "first_high_loss_ms": 870,
+              "guard_ms": 1300,
+              "guard_bits": 1,
+              "low_ms": 100,
+              "high_ms": 40,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 92.84447479248047,
+              "low_after_recontact_ms": 100,
+              "high_after_recontact_ms": 40,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 1,
+              "wheel_off_ms": [
+                1040,
+                990
+              ],
+              "first_low_ms": 770,
+              "first_high_ms": 870,
+              "first_loss_ms": 980,
+              "first_high_loss_ms": 980,
+              "guard_ms": 1280,
+              "guard_bits": 1,
+              "low_ms": 200,
+              "high_ms": 100,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 112.627685546875,
+              "low_after_recontact_ms": 200,
+              "high_after_recontact_ms": 100,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                1120,
+                null
+              ],
+              "first_low_ms": 720,
+              "first_high_ms": 800,
+              "first_loss_ms": 730,
+              "first_high_loss_ms": 880,
+              "guard_ms": 1210,
+              "guard_bits": 1,
+              "low_ms": 130,
+              "high_ms": 70,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 109.05696105957031,
+              "low_after_recontact_ms": 130,
+              "high_after_recontact_ms": 70,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 2,
+              "wheel_off_ms": [
+                null,
+                1200
+              ],
+              "first_low_ms": 780,
+              "first_high_ms": null,
+              "first_loss_ms": 930,
+              "first_high_loss_ms": null,
+              "guard_ms": 1410,
+              "guard_bits": 1,
+              "low_ms": 140,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 74.45169830322266,
+              "low_after_recontact_ms": 140,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                null,
+                null
+              ],
+              "first_low_ms": 810,
+              "first_high_ms": null,
+              "first_loss_ms": 940,
+              "first_high_loss_ms": null,
+              "guard_ms": 1360,
+              "guard_bits": 8,
+              "low_ms": 210,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 69.61360931396484,
+              "low_after_recontact_ms": 210,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            },
+            {
+              "seat": 3,
+              "wheel_off_ms": [
+                990,
+                930
+              ],
+              "first_low_ms": 760,
+              "first_high_ms": null,
+              "first_loss_ms": 910,
+              "first_high_loss_ms": null,
+              "guard_ms": 1040,
+              "guard_bits": 1,
+              "low_ms": 140,
+              "high_ms": 0,
+              "stand_ms": 0,
+              "rise15": true,
+              "high_peak_mm": 75.41349792480469,
+              "low_after_recontact_ms": 140,
+              "high_after_recontact_ms": 0,
+              "first_off_by_650_ms": null
+            }
+          ],
+          "standing_feedback_ms": [
+            410,
+            0,
+            380,
+            540,
+            460,
+            200
+          ],
+          "standing_handoff_ms": [
+            890,
+            null,
+            830,
+            870,
+            900,
+            840
+          ],
+          "standing_max_mix": [
+            1.0,
+            0.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ]
+        }
+      ]
+    }
+  ],
+  "lessons": 1
+}

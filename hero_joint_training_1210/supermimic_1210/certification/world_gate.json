@@ -1,0 +1,1353 @@
+{
+  "phase": "finished",
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "actor_sha256": "a7d4a5a34713b1fdb2dcf18340d0b7dfc5b503121fc7d3ca0ba6d9fa9500f480",
+  "reward_sha256": "32b3df86e22ca495d7c98434e6ef0c257af4ada8ce5ca0007f1c51f9e0f27baf",
+  "reward_audit_passed": true,
+  "target_agreement": 0.85,
+  "horizon_ms": 80,
+  "fit_seeds": [
+    502203,
+    502211
+  ],
+  "dev_seeds": [
+    502217,
+    502219
+  ],
+  "validation": [
+    {
+      "seed": 502221,
+      "comparisons": 256,
+      "accuracy": 0.69140625,
+      "usable_cases": 6,
+      "cases": [
+        {
+          "case": 3,
+          "seat": 1,
+          "pairs": 87,
+          "correct": 59
+        },
+        {
+          "case": 6,
+          "seat": 1,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 9,
+          "seat": 1,
+          "pairs": 56,
+          "correct": 33
+        },
+        {
+          "case": 15,
+          "seat": 1,
+          "pairs": 77,
+          "correct": 57
+        },
+        {
+          "case": 30,
+          "seat": 1,
+          "pairs": 16,
+          "correct": 9
+        },
+        {
+          "case": 22,
+          "seat": 2,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 31,
+          "seat": 2,
+          "pairs": 16,
+          "correct": 15
+        },
+        {
+          "case": 14,
+          "seat": 3,
+          "pairs": 4,
+          "correct": 4
+        },
+        {
+          "case": 26,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        }
+      ],
+      "wheel_load_mae": 0.29796284437179565,
+      "wheel_gap_mae_mm": 4.550939559936523,
+      "wheel_off": {
+        "events": 68,
+        "recall": 0.5882352941176471,
+        "precision": 0.8163265306122449
+      },
+      "unload": {
+        "events": 133,
+        "recall": 0.9624060150375939,
+        "precision": 0.9142857142857143
+      }
+    },
+    {
+      "seed": 502223,
+      "comparisons": 680,
+      "accuracy": 0.5764705882352941,
+      "usable_cases": 9,
+      "cases": [
+        {
+          "case": 12,
+          "seat": 1,
+          "pairs": 115,
+          "correct": 22
+        },
+        {
+          "case": 18,
+          "seat": 1,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 24,
+          "seat": 1,
+          "pairs": 107,
+          "correct": 84
+        },
+        {
+          "case": 27,
+          "seat": 1,
+          "pairs": 52,
+          "correct": 41
+        },
+        {
+          "case": 30,
+          "seat": 1,
+          "pairs": 120,
+          "correct": 43
+        },
+        {
+          "case": 10,
+          "seat": 2,
+          "pairs": 87,
+          "correct": 46
+        },
+        {
+          "case": 16,
+          "seat": 2,
+          "pairs": 89,
+          "correct": 80
+        },
+        {
+          "case": 25,
+          "seat": 2,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 34,
+          "seat": 2,
+          "pairs": 16,
+          "correct": 13
+        },
+        {
+          "case": 2,
+          "seat": 3,
+          "pairs": 0,
+          "correct": 0
+        },
+        {
+          "case": 8,
+          "seat": 3,
+          "pairs": 16,
+          "correct": 5
+        },
+        {
+          "case": 29,
+          "seat": 3,
+          "pairs": 78,
+          "correct": 58
+        }
+      ],
+      "wheel_load_mae": 0.2972220182418823,
+      "wheel_gap_mae_mm": 4.929505348205566,
+      "wheel_off": {
+        "events": 121,
+        "recall": 0.3884297520661157,
+        "precision": 0.746031746031746
+      },
+      "unload": {
+        "events": 169,
+        "recall": 0.8698224852071006,
+        "precision": 0.901840490797546
+      }
+    }
+  ],
+  "steps": [
+    {
+      "step": 100,
+      "loss": 2.1598174571990967,
+      "dev": [
+        {
+          "comparisons": 999,
+          "accuracy": 0.19019019019019018,
+          "usable_cases": 11,
+          "cases": [
+            {
+              "case": 0,
+              "seat": 1,
+              "pairs": 115,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 121,
+              "correct": 58
+            },
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 34
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 85,
+              "correct": 20
+            },
+            {
+              "case": 27,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 3
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 18
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 55,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 120,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 90,
+              "correct": 27
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 117,
+              "correct": 30
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 114,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.38310879468917847,
+          "wheel_gap_mae_mm": 3.4529786109924316,
+          "wheel_off": {
+            "events": 46,
+            "recall": 0.0,
+            "precision": null
+          },
+          "unload": {
+            "events": 137,
+            "recall": 0.6934306569343066,
+            "precision": 0.6985294117647058
+          }
+        },
+        {
+          "comparisons": 672,
+          "accuracy": 0.34077380952380953,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 92,
+              "correct": 34
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 70,
+              "correct": 0
+            },
+            {
+              "case": 22,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 101,
+              "correct": 53
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 75,
+              "correct": 43
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 88,
+              "correct": 29
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 0
+            },
+            {
+              "case": 14,
+              "seat": 3,
+              "pairs": 91,
+              "correct": 49
+            },
+            {
+              "case": 29,
+              "seat": 3,
+              "pairs": 83,
+              "correct": 21
+            }
+          ],
+          "wheel_load_mae": 0.34723207354545593,
+          "wheel_gap_mae_mm": 5.357422351837158,
+          "wheel_off": {
+            "events": 88,
+            "recall": 0.19318181818181818,
+            "precision": 1.0
+          },
+          "unload": {
+            "events": 206,
+            "recall": 0.6747572815533981,
+            "precision": 0.9144736842105263
+          }
+        }
+      ]
+    },
+    {
+      "step": 200,
+      "loss": 2.5749096870422363,
+      "dev": [
+        {
+          "comparisons": 999,
+          "accuracy": 0.26326326326326327,
+          "usable_cases": 11,
+          "cases": [
+            {
+              "case": 0,
+              "seat": 1,
+              "pairs": 115,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 121,
+              "correct": 61
+            },
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 91
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 85,
+              "correct": 25
+            },
+            {
+              "case": 27,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 8
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 55,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 120,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 90,
+              "correct": 42
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 117,
+              "correct": 36
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 114,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.3718082308769226,
+          "wheel_gap_mae_mm": 6.307660102844238,
+          "wheel_off": {
+            "events": 46,
+            "recall": 0.7608695652173914,
+            "precision": 0.2892561983471074
+          },
+          "unload": {
+            "events": 137,
+            "recall": 0.708029197080292,
+            "precision": 0.7028985507246377
+          }
+        },
+        {
+          "comparisons": 672,
+          "accuracy": 0.5148809523809523,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 92,
+              "correct": 43
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 70,
+              "correct": 43
+            },
+            {
+              "case": 22,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 101,
+              "correct": 42
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 75,
+              "correct": 48
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 88,
+              "correct": 36
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 16
+            },
+            {
+              "case": 14,
+              "seat": 3,
+              "pairs": 91,
+              "correct": 66
+            },
+            {
+              "case": 29,
+              "seat": 3,
+              "pairs": 83,
+              "correct": 52
+            }
+          ],
+          "wheel_load_mae": 0.3122381865978241,
+          "wheel_gap_mae_mm": 7.954338073730469,
+          "wheel_off": {
+            "events": 88,
+            "recall": 0.6136363636363636,
+            "precision": 0.34394904458598724
+          },
+          "unload": {
+            "events": 206,
+            "recall": 0.7621359223300971,
+            "precision": 0.9235294117647059
+          }
+        }
+      ]
+    },
+    {
+      "step": 300,
+      "loss": 2.111856460571289,
+      "dev": [
+        {
+          "comparisons": 999,
+          "accuracy": 0.3483483483483483,
+          "usable_cases": 11,
+          "cases": [
+            {
+              "case": 0,
+              "seat": 1,
+              "pairs": 115,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 121,
+              "correct": 70
+            },
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 90
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 85,
+              "correct": 66
+            },
+            {
+              "case": 27,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 2
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 19
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 55,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 120,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 90,
+              "correct": 28
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 117,
+              "correct": 73
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 114,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.3175983428955078,
+          "wheel_gap_mae_mm": 5.273921966552734,
+          "wheel_off": {
+            "events": 46,
+            "recall": 0.2826086956521739,
+            "precision": 1.0
+          },
+          "unload": {
+            "events": 137,
+            "recall": 0.41605839416058393,
+            "precision": 0.890625
+          }
+        },
+        {
+          "comparisons": 672,
+          "accuracy": 0.47023809523809523,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 92,
+              "correct": 26
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 70,
+              "correct": 21
+            },
+            {
+              "case": 22,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 101,
+              "correct": 56
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 75,
+              "correct": 59
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 88,
+              "correct": 48
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 21
+            },
+            {
+              "case": 14,
+              "seat": 3,
+              "pairs": 91,
+              "correct": 60
+            },
+            {
+              "case": 29,
+              "seat": 3,
+              "pairs": 83,
+              "correct": 25
+            }
+          ],
+          "wheel_load_mae": 0.3011120557785034,
+          "wheel_gap_mae_mm": 6.570507049560547,
+          "wheel_off": {
+            "events": 88,
+            "recall": 0.03409090909090909,
+            "precision": 1.0
+          },
+          "unload": {
+            "events": 206,
+            "recall": 0.1553398058252427,
+            "precision": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "step": 400,
+      "loss": 2.3905677795410156,
+      "dev": [
+        {
+          "comparisons": 999,
+          "accuracy": 0.4044044044044044,
+          "usable_cases": 11,
+          "cases": [
+            {
+              "case": 0,
+              "seat": 1,
+              "pairs": 115,
+              "correct": 0
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 121,
+              "correct": 80
+            },
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 95
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 85,
+              "correct": 56
+            },
+            {
+              "case": 27,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 29
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 55,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 120,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 90,
+              "correct": 62
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 117,
+              "correct": 82
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 114,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.31214427947998047,
+          "wheel_gap_mae_mm": 5.339900970458984,
+          "wheel_off": {
+            "events": 46,
+            "recall": 0.7391304347826086,
+            "precision": 0.41975308641975306
+          },
+          "unload": {
+            "events": 137,
+            "recall": 0.8175182481751825,
+            "precision": 0.8057553956834532
+          }
+        },
+        {
+          "comparisons": 672,
+          "accuracy": 0.7083333333333334,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 92,
+              "correct": 63
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 70,
+              "correct": 47
+            },
+            {
+              "case": 22,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 101,
+              "correct": 70
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 75,
+              "correct": 65
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 88,
+              "correct": 79
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 27
+            },
+            {
+              "case": 14,
+              "seat": 3,
+              "pairs": 91,
+              "correct": 65
+            },
+            {
+              "case": 29,
+              "seat": 3,
+              "pairs": 83,
+              "correct": 60
+            }
+          ],
+          "wheel_load_mae": 0.25944674015045166,
+          "wheel_gap_mae_mm": 6.716007232666016,
+          "wheel_off": {
+            "events": 88,
+            "recall": 0.7386363636363636,
+            "precision": 0.5241935483870968
+          },
+          "unload": {
+            "events": 206,
+            "recall": 0.8300970873786407,
+            "precision": 0.9447513812154696
+          }
+        }
+      ]
+    },
+    {
+      "step": 500,
+      "loss": 2.2487900257110596,
+      "dev": [
+        {
+          "comparisons": 999,
+          "accuracy": 0.4774774774774775,
+          "usable_cases": 11,
+          "cases": [
+            {
+              "case": 0,
+              "seat": 1,
+              "pairs": 115,
+              "correct": 80
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 121,
+              "correct": 80
+            },
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 90
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 85,
+              "correct": 36
+            },
+            {
+              "case": 27,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 0
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 19
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 55,
+              "correct": 45
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 120,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 90,
+              "correct": 60
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 117,
+              "correct": 67
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 114,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.3074488341808319,
+          "wheel_gap_mae_mm": 4.4603729248046875,
+          "wheel_off": {
+            "events": 46,
+            "recall": 0.15217391304347827,
+            "precision": 0.30434782608695654
+          },
+          "unload": {
+            "events": 137,
+            "recall": 0.6204379562043796,
+            "precision": 0.794392523364486
+          }
+        },
+        {
+          "comparisons": 672,
+          "accuracy": 0.6324404761904762,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 92,
+              "correct": 61
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 70,
+              "correct": 42
+            },
+            {
+              "case": 22,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 101,
+              "correct": 59
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 75,
+              "correct": 57
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 88,
+              "correct": 72
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 20
+            },
+            {
+              "case": 14,
+              "seat": 3,
+              "pairs": 91,
+              "correct": 58
+            },
+            {
+              "case": 29,
+              "seat": 3,
+              "pairs": 83,
+              "correct": 56
+            }
+          ],
+          "wheel_load_mae": 0.25928622484207153,
+          "wheel_gap_mae_mm": 5.872051239013672,
+          "wheel_off": {
+            "events": 88,
+            "recall": 0.4772727272727273,
+            "precision": 0.7924528301886793
+          },
+          "unload": {
+            "events": 206,
+            "recall": 0.8398058252427184,
+            "precision": 0.9351351351351351
+          }
+        }
+      ]
+    },
+    {
+      "step": 600,
+      "loss": 1.803138256072998,
+      "dev": [
+        {
+          "comparisons": 999,
+          "accuracy": 0.4494494494494494,
+          "usable_cases": 11,
+          "cases": [
+            {
+              "case": 0,
+              "seat": 1,
+              "pairs": 115,
+              "correct": 85
+            },
+            {
+              "case": 3,
+              "seat": 1,
+              "pairs": 121,
+              "correct": 74
+            },
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 110,
+              "correct": 64
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 85,
+              "correct": 65
+            },
+            {
+              "case": 27,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 16,
+              "correct": 1
+            },
+            {
+              "case": 13,
+              "seat": 2,
+              "pairs": 56,
+              "correct": 29
+            },
+            {
+              "case": 19,
+              "seat": 2,
+              "pairs": 55,
+              "correct": 0
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 120,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 90,
+              "correct": 57
+            },
+            {
+              "case": 20,
+              "seat": 3,
+              "pairs": 117,
+              "correct": 74
+            },
+            {
+              "case": 23,
+              "seat": 3,
+              "pairs": 114,
+              "correct": 0
+            }
+          ],
+          "wheel_load_mae": 0.27702969312667847,
+          "wheel_gap_mae_mm": 5.06820821762085,
+          "wheel_off": {
+            "events": 46,
+            "recall": 0.2826086956521739,
+            "precision": 0.3170731707317073
+          },
+          "unload": {
+            "events": 137,
+            "recall": 0.48175182481751827,
+            "precision": 0.9295774647887324
+          }
+        },
+        {
+          "comparisons": 672,
+          "accuracy": 0.5967261904761905,
+          "usable_cases": 9,
+          "cases": [
+            {
+              "case": 9,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 18,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 21,
+              "seat": 1,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 30,
+              "seat": 1,
+              "pairs": 92,
+              "correct": 54
+            },
+            {
+              "case": 1,
+              "seat": 2,
+              "pairs": 70,
+              "correct": 0
+            },
+            {
+              "case": 22,
+              "seat": 2,
+              "pairs": 0,
+              "correct": 0
+            },
+            {
+              "case": 25,
+              "seat": 2,
+              "pairs": 101,
+              "correct": 71
+            },
+            {
+              "case": 34,
+              "seat": 2,
+              "pairs": 75,
+              "correct": 72
+            },
+            {
+              "case": 2,
+              "seat": 3,
+              "pairs": 88,
+              "correct": 64
+            },
+            {
+              "case": 5,
+              "seat": 3,
+              "pairs": 30,
+              "correct": 0
+            },
+            {
+              "case": 8,
+              "seat": 3,
+              "pairs": 42,
+              "correct": 23
+            },
+            {
+              "case": 14,
+              "seat": 3,
+              "pairs": 91,
+              "correct": 63
+            },
+            {
+              "case": 29,
+              "seat": 3,
+              "pairs": 83,
+              "correct": 54
+            }
+          ],
+          "wheel_load_mae": 0.22949624061584473,
+          "wheel_gap_mae_mm": 6.117094993591309,
+          "wheel_off": {
+            "events": 88,
+            "recall": 0.6931818181818182,
+            "precision": 0.648936170212766
+          },
+          "unload": {
+            "events": 206,
+            "recall": 0.6213592233009708,
+            "precision": 0.9624060150375939
+          }
+        }
+      ]
+    }
+  ],
+  "passed": false,
+  "policy_training_allowed": false
+}

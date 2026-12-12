@@ -1,0 +1,83 @@
+{
+  "parent": {
+    "entered": 3,
+    "s1": 3,
+    "s3": 3,
+    "s10": 3
+  },
+  "checks": {
+    "minute_05": {
+      "known": {
+        "7": {
+          "entered": 2,
+          "s1": 2,
+          "s3": 2,
+          "s10": 2
+        },
+        "24": {
+          "entered": 12,
+          "s1": 6,
+          "s3": 0,
+          "s10": 0
+        }
+      },
+      "gate_active": 10,
+      "active_s1": 0,
+      "active_s10": 0,
+      "development": [
+        1,
+        0,
+        0
+      ]
+    },
+    "minute_10": {
+      "known": {
+        "7": {
+          "entered": 3,
+          "s1": 3,
+          "s3": 3,
+          "s10": 3
+        },
+        "24": {
+          "entered": 12,
+          "s1": 7,
+          "s3": 0,
+          "s10": 0
+        }
+      },
+      "gate_active": 8,
+      "active_s1": 1,
+      "active_s10": 1,
+      "development": [
+        1,
+        0,
+        1
+      ]
+    },
+    "minute_15": {
+      "known": {
+        "7": {
+          "entered": 9,
+          "s1": 9,
+          "s3": 9,
+          "s10": 9
+        },
+        "24": {
+          "entered": 12,
+          "s1": 4,
+          "s3": 0,
+          "s10": 0
+        }
+      },
+      "gate_active": 9,
+      "active_s1": 7,
+      "active_s10": 7,
+      "development": [
+        1,
+        0,
+        0
+      ]
+    }
+  },
+  "selected": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/standing_campaign/selective_fold/minute_15.pt"
+}

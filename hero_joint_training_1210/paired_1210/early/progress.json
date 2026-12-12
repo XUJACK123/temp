@@ -1,0 +1,2441 @@
+{
+  "phase": "finished",
+  "physics": "b7f088e1a576",
+  "update": 3064,
+  "wheel_authority": false,
+  "catch_leads": [],
+  "batches": [
+    {
+      "seed": 501101,
+      "baseline": {
+        "first_enable_liftoff": 34,
+        "max_low_ms": 150,
+        "max_high_ms": 0,
+        "max_stand_ms": 0,
+        "high": {
+          "80": 0,
+          "120": 0,
+          "200": 0,
+          "300": 0,
+          "500": 0,
+          "1000": 0
+        },
+        "low": {
+          "100": 7,
+          "200": 0
+        },
+        "upright": {
+          "3000": 0,
+          "10000": 0
+        },
+        "cases": [
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              930,
+              null
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": null,
+            "first_loss_ms": 870,
+            "first_high_loss_ms": null,
+            "guard_ms": 950,
+            "guard_bits": 1,
+            "low_ms": 90,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              490,
+              500
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 620,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              660,
+              710
+            ],
+            "first_low_ms": 820,
+            "first_high_ms": null,
+            "first_loss_ms": 860,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              670,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 760,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": 860,
+            "first_loss_ms": 870,
+            "first_high_loss_ms": 870,
+            "guard_ms": 1020,
+            "guard_bits": 1,
+            "low_ms": 90,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              510,
+              330
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 570,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              980,
+              1170
+            ],
+            "first_low_ms": 850,
+            "first_high_ms": null,
+            "first_loss_ms": 960,
+            "first_high_loss_ms": null,
+            "guard_ms": 1340,
+            "guard_bits": 1,
+            "low_ms": 100,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              850,
+              1160
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1300,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              870,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1040,
+            "guard_bits": 9,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              970
+            ],
+            "first_low_ms": 800,
+            "first_high_ms": null,
+            "first_loss_ms": 930,
+            "first_high_loss_ms": null,
+            "guard_ms": 990,
+            "guard_bits": 1,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              870,
+              870
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1260,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              690,
+              670
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1120,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": 860,
+            "first_loss_ms": 900,
+            "first_high_loss_ms": 870,
+            "guard_ms": 950,
+            "guard_bits": 32,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              460,
+              470
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 480,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              720,
+              null
+            ],
+            "first_low_ms": 790,
+            "first_high_ms": 930,
+            "first_loss_ms": null,
+            "first_high_loss_ms": 960,
+            "guard_ms": 1040,
+            "guard_bits": 4,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              830,
+              840
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              null,
+              1000
+            ],
+            "first_low_ms": 830,
+            "first_high_ms": null,
+            "first_loss_ms": 870,
+            "first_high_loss_ms": null,
+            "guard_ms": 1020,
+            "guard_bits": 1,
+            "low_ms": 40,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              840,
+              1030
+            ],
+            "first_low_ms": 970,
+            "first_high_ms": null,
+            "first_loss_ms": 980,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              700,
+              null
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": null,
+            "first_loss_ms": 780,
+            "first_high_loss_ms": null,
+            "guard_ms": 900,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              850,
+              1240
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              850,
+              1030
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1140,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              950,
+              null
+            ],
+            "first_low_ms": 870,
+            "first_high_ms": null,
+            "first_loss_ms": 900,
+            "first_high_loss_ms": null,
+            "guard_ms": 960,
+            "guard_bits": 1,
+            "low_ms": 10,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1020,
+              null
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": null,
+            "first_loss_ms": 920,
+            "first_high_loss_ms": null,
+            "guard_ms": 1040,
+            "guard_bits": 1,
+            "low_ms": 150,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              620,
+              990
+            ],
+            "first_low_ms": 950,
+            "first_high_ms": null,
+            "first_loss_ms": 970,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              720,
+              670
+            ],
+            "first_low_ms": 590,
+            "first_high_ms": null,
+            "first_loss_ms": 640,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 40,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              670,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 760,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              820,
+              830
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1140,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              960,
+              980
+            ],
+            "first_low_ms": 800,
+            "first_high_ms": null,
+            "first_loss_ms": 940,
+            "first_high_loss_ms": null,
+            "guard_ms": 990,
+            "guard_bits": 1,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              680,
+              730
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 760,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1070,
+              1060
+            ],
+            "first_low_ms": 750,
+            "first_high_ms": null,
+            "first_loss_ms": 890,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              490,
+              900
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1270,
+            "guard_bits": 33,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              680,
+              null
+            ],
+            "first_low_ms": 750,
+            "first_high_ms": null,
+            "first_loss_ms": 770,
+            "first_high_loss_ms": null,
+            "guard_ms": 900,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              500,
+              330
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 560,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              990,
+              1010
+            ],
+            "first_low_ms": 830,
+            "first_high_ms": null,
+            "first_loss_ms": 970,
+            "first_high_loss_ms": null,
+            "guard_ms": 1020,
+            "guard_bits": 32,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              930,
+              950
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": null,
+            "first_loss_ms": 810,
+            "first_high_loss_ms": null,
+            "guard_ms": 960,
+            "guard_bits": 32,
+            "low_ms": 50,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              870,
+              1140
+            ],
+            "first_low_ms": 1200,
+            "first_high_ms": null,
+            "first_loss_ms": 1210,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          }
+        ]
+      },
+      "snapshots_by_seat": [
+        14,
+        2,
+        10
+      ]
+    },
+    {
+      "seed": 501103,
+      "baseline": {
+        "first_enable_liftoff": 33,
+        "max_low_ms": 140,
+        "max_high_ms": 30,
+        "max_stand_ms": 0,
+        "high": {
+          "80": 0,
+          "120": 0,
+          "200": 0,
+          "300": 0,
+          "500": 0,
+          "1000": 0
+        },
+        "low": {
+          "100": 1,
+          "200": 0
+        },
+        "upright": {
+          "3000": 0,
+          "10000": 0
+        },
+        "cases": [
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              660,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 880,
+            "guard_bits": 40,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              890,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1100,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              680,
+              1140
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              860,
+              800
+            ],
+            "first_low_ms": 730,
+            "first_high_ms": null,
+            "first_loss_ms": 770,
+            "first_high_loss_ms": null,
+            "guard_ms": 1130,
+            "guard_bits": 8,
+            "low_ms": 30,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              650,
+              870
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 930,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1200,
+              1200
+            ],
+            "first_low_ms": 780,
+            "first_high_ms": null,
+            "first_loss_ms": 880,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 90,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              650,
+              1190
+            ],
+            "first_low_ms": 1280,
+            "first_high_ms": null,
+            "first_loss_ms": 1310,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              650,
+              1270
+            ],
+            "first_low_ms": 790,
+            "first_high_ms": null,
+            "first_loss_ms": 900,
+            "first_high_loss_ms": null,
+            "guard_ms": 1420,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              880,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1090,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1100,
+              1120
+            ],
+            "first_low_ms": 1150,
+            "first_high_ms": null,
+            "first_loss_ms": 1160,
+            "first_high_loss_ms": null,
+            "guard_ms": 1360,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 920,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1120,
+              1150
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1250,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              660,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 850,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              840,
+              1030
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1440,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              670,
+              680
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1060,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              940,
+              940
+            ],
+            "first_low_ms": 870,
+            "first_high_ms": null,
+            "first_loss_ms": 910,
+            "first_high_loss_ms": null,
+            "guard_ms": 980,
+            "guard_bits": 1,
+            "low_ms": 30,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              880,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1050,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1210,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              450,
+              460
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 480,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              80,
+              1180
+            ],
+            "first_low_ms": 840,
+            "first_high_ms": null,
+            "first_loss_ms": 950,
+            "first_high_loss_ms": null,
+            "guard_ms": 1230,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1080,
+              1250
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              830,
+              810
+            ],
+            "first_low_ms": 740,
+            "first_high_ms": null,
+            "first_loss_ms": 770,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 20,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              930,
+              940
+            ],
+            "first_low_ms": 860,
+            "first_high_ms": null,
+            "first_loss_ms": 900,
+            "first_high_loss_ms": null,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 30,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1110,
+              1100
+            ],
+            "first_low_ms": 780,
+            "first_high_ms": 1050,
+            "first_loss_ms": 860,
+            "first_high_loss_ms": 1060,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 70,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              670,
+              1060
+            ],
+            "first_low_ms": 960,
+            "first_high_ms": null,
+            "first_loss_ms": 1030,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              960,
+              970
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1130,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1030,
+              1260
+            ],
+            "first_low_ms": 790,
+            "first_high_ms": null,
+            "first_loss_ms": 940,
+            "first_high_loss_ms": null,
+            "guard_ms": 1290,
+            "guard_bits": 1,
+            "low_ms": 140,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              850,
+              1060
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1130,
+              null
+            ],
+            "first_low_ms": 1010,
+            "first_high_ms": null,
+            "first_loss_ms": 1030,
+            "first_high_loss_ms": null,
+            "guard_ms": 1170,
+            "guard_bits": 1,
+            "low_ms": 10,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              490,
+              500
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 510,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              970,
+              null
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": null,
+            "first_loss_ms": 780,
+            "first_high_loss_ms": null,
+            "guard_ms": 990,
+            "guard_bits": 1,
+            "low_ms": 90,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              820,
+              890
+            ],
+            "first_low_ms": 710,
+            "first_high_ms": null,
+            "first_loss_ms": 780,
+            "first_high_loss_ms": null,
+            "guard_ms": 990,
+            "guard_bits": 1,
+            "low_ms": 40,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              670,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": 1000,
+            "first_loss_ms": 850,
+            "first_high_loss_ms": null,
+            "guard_ms": 1040,
+            "guard_bits": 1,
+            "low_ms": 80,
+            "high_ms": 30,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1140,
+              1160
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1340,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          }
+        ]
+      },
+      "snapshots_by_seat": [
+        4,
+        12,
+        8
+      ]
+    },
+    {
+      "seed": 501107,
+      "baseline": {
+        "first_enable_liftoff": 34,
+        "max_low_ms": 220,
+        "max_high_ms": 40,
+        "max_stand_ms": 0,
+        "high": {
+          "80": 0,
+          "120": 0,
+          "200": 0,
+          "300": 0,
+          "500": 0,
+          "1000": 0
+        },
+        "low": {
+          "100": 11,
+          "200": 1
+        },
+        "upright": {
+          "3000": 0,
+          "10000": 0
+        },
+        "cases": [
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 860,
+            "first_high_ms": null,
+            "first_loss_ms": 890,
+            "first_high_loss_ms": null,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 10,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              840,
+              860
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1130,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              720,
+              910
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              880,
+              1090
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1210,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1040,
+              null
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": 880,
+            "first_loss_ms": 970,
+            "first_high_loss_ms": 890,
+            "guard_ms": 1050,
+            "guard_bits": 4,
+            "low_ms": 170,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              860,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 960,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              760
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 870,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1040,
+              1060
+            ],
+            "first_low_ms": 820,
+            "first_high_ms": null,
+            "first_loss_ms": 1000,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 170,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1290,
+              1310
+            ],
+            "first_low_ms": 1380,
+            "first_high_ms": 1380,
+            "first_loss_ms": 1410,
+            "first_high_loss_ms": 1410,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              860,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1190,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              690,
+              690
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 820,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              800,
+              1320
+            ],
+            "first_low_ms": 870,
+            "first_high_ms": null,
+            "first_loss_ms": 950,
+            "first_high_loss_ms": null,
+            "guard_ms": 1440,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              870,
+              860
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1240,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              900,
+              920
+            ],
+            "first_low_ms": 740,
+            "first_high_ms": null,
+            "first_loss_ms": 890,
+            "first_high_loss_ms": null,
+            "guard_ms": 940,
+            "guard_bits": 1,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              670,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1400,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              930,
+              950
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": null,
+            "first_loss_ms": 810,
+            "first_high_loss_ms": null,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 60,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              800,
+              800
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1380,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              790,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1010,
+            "guard_bits": 40,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              1090
+            ],
+            "first_low_ms": 780,
+            "first_high_ms": 870,
+            "first_loss_ms": 920,
+            "first_high_loss_ms": 880,
+            "guard_ms": 1150,
+            "guard_bits": 8,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1010,
+              1010
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": 860,
+            "first_loss_ms": 920,
+            "first_high_loss_ms": 870,
+            "guard_ms": 1020,
+            "guard_bits": 1,
+            "low_ms": 140,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1220,
+              1120
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1330,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1060,
+              null
+            ],
+            "first_low_ms": 850,
+            "first_high_ms": null,
+            "first_loss_ms": 1000,
+            "first_high_loss_ms": null,
+            "guard_ms": 1070,
+            "guard_bits": 1,
+            "low_ms": 140,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              870,
+              1290
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1420,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1120,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              490,
+              490
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 510,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1010,
+              990
+            ],
+            "first_low_ms": 810,
+            "first_high_ms": null,
+            "first_loss_ms": 940,
+            "first_high_loss_ms": null,
+            "guard_ms": 1020,
+            "guard_bits": 1,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1200,
+              1220
+            ],
+            "first_low_ms": 1090,
+            "first_high_ms": null,
+            "first_loss_ms": 1100,
+            "first_high_loss_ms": null,
+            "guard_ms": 1240,
+            "guard_bits": 1,
+            "low_ms": 40,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              640,
+              650
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1140,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              960,
+              990
+            ],
+            "first_low_ms": 810,
+            "first_high_ms": 890,
+            "first_loss_ms": 950,
+            "first_high_loss_ms": 900,
+            "guard_ms": 1010,
+            "guard_bits": 33,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              840,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 940,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              1010,
+              980
+            ],
+            "first_low_ms": 790,
+            "first_high_ms": 880,
+            "first_loss_ms": 940,
+            "first_high_loss_ms": 890,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              null,
+              950
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": 860,
+            "first_loss_ms": 910,
+            "first_high_loss_ms": 870,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              710,
+              null
+            ],
+            "first_low_ms": 780,
+            "first_high_ms": 910,
+            "first_loss_ms": 990,
+            "first_high_loss_ms": 940,
+            "guard_ms": 1040,
+            "guard_bits": 4,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 850,
+            "first_high_ms": 1010,
+            "first_loss_ms": 1080,
+            "first_high_loss_ms": 1060,
+            "guard_ms": 1110,
+            "guard_bits": 4,
+            "low_ms": 220,
+            "high_ms": 40,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              640,
+              680
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              930,
+              940
+            ],
+            "first_low_ms": 750,
+            "first_high_ms": null,
+            "first_loss_ms": 800,
+            "first_high_loss_ms": null,
+            "guard_ms": 960,
+            "guard_bits": 1,
+            "low_ms": 40,
+            "high_ms": 0,
+            "stand_ms": 0
+          }
+        ]
+      },
+      "snapshots_by_seat": [
+        6,
+        6,
+        4
+      ]
+    },
+    {
+      "seed": 501109,
+      "baseline": {
+        "first_enable_liftoff": 33,
+        "max_low_ms": 140,
+        "max_high_ms": 20,
+        "max_stand_ms": 0,
+        "high": {
+          "80": 0,
+          "120": 0,
+          "200": 0,
+          "300": 0,
+          "500": 0,
+          "1000": 0
+        },
+        "low": {
+          "100": 6,
+          "200": 0
+        },
+        "upright": {
+          "3000": 0,
+          "10000": 0
+        },
+        "cases": [
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              940,
+              1070
+            ],
+            "first_low_ms": 720,
+            "first_high_ms": null,
+            "first_loss_ms": 830,
+            "first_high_loss_ms": null,
+            "guard_ms": 1160,
+            "guard_bits": 1,
+            "low_ms": 100,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              600,
+              640
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 700,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              850,
+              1330
+            ],
+            "first_low_ms": 970,
+            "first_high_ms": null,
+            "first_loss_ms": 1000,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              930
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": 850,
+            "first_loss_ms": 890,
+            "first_high_loss_ms": 860,
+            "guard_ms": 940,
+            "guard_bits": 32,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              880,
+              1100
+            ],
+            "first_low_ms": 960,
+            "first_high_ms": null,
+            "first_loss_ms": 1000,
+            "first_high_loss_ms": null,
+            "guard_ms": 1240,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              810,
+              1040
+            ],
+            "first_low_ms": 870,
+            "first_high_ms": null,
+            "first_loss_ms": 980,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              680,
+              1100
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1410,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1000,
+              null
+            ],
+            "first_low_ms": 830,
+            "first_high_ms": null,
+            "first_loss_ms": 970,
+            "first_high_loss_ms": null,
+            "guard_ms": 1040,
+            "guard_bits": 1,
+            "low_ms": 130,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              840,
+              1420
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              830,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1040,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 750,
+            "first_high_ms": null,
+            "first_loss_ms": 850,
+            "first_high_loss_ms": null,
+            "guard_ms": 1020,
+            "guard_bits": 1,
+            "low_ms": 90,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              820,
+              1010
+            ],
+            "first_low_ms": 940,
+            "first_high_ms": 1190,
+            "first_loss_ms": 960,
+            "first_high_loss_ms": 1220,
+            "guard_ms": 1400,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              650,
+              670
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": null,
+            "first_loss_ms": 790,
+            "first_high_loss_ms": null,
+            "guard_ms": 1010,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              920,
+              930
+            ],
+            "first_low_ms": 750,
+            "first_high_ms": null,
+            "first_loss_ms": 790,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 40,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              850,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1050,
+            "guard_bits": 32,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              700,
+              670
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 760,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              900,
+              910
+            ],
+            "first_low_ms": 730,
+            "first_high_ms": null,
+            "first_loss_ms": 810,
+            "first_high_loss_ms": null,
+            "guard_ms": 1180,
+            "guard_bits": 1,
+            "low_ms": 70,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1370,
+              1410
+            ],
+            "first_low_ms": 1090,
+            "first_high_ms": null,
+            "first_loss_ms": 1170,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 70,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              700,
+              870
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": null,
+            "first_loss_ms": 800,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1250,
+              1080
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": null,
+            "first_loss_ms": 900,
+            "first_high_loss_ms": null,
+            "guard_ms": 1370,
+            "guard_bits": 8,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              770,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1270,
+            "guard_bits": 42,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              840,
+              860
+            ],
+            "first_low_ms": 990,
+            "first_high_ms": null,
+            "first_loss_ms": 1000,
+            "first_high_loss_ms": null,
+            "guard_ms": 1030,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              680,
+              null
+            ],
+            "first_low_ms": 740,
+            "first_high_ms": null,
+            "first_loss_ms": 780,
+            "first_high_loss_ms": null,
+            "guard_ms": 880,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1250,
+              1160
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1330,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              850,
+              880
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1030,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              680,
+              1090
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": 1000,
+            "first_loss_ms": 860,
+            "first_high_loss_ms": 1030,
+            "guard_ms": 1050,
+            "guard_bits": 1,
+            "low_ms": 90,
+            "high_ms": 20,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              870
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              690,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 880,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              790,
+              null
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1000,
+            "guard_bits": 40,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              null,
+              null
+            ],
+            "first_low_ms": 860,
+            "first_high_ms": null,
+            "first_loss_ms": 890,
+            "first_high_loss_ms": null,
+            "guard_ms": 970,
+            "guard_bits": 1,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1080,
+              1080
+            ],
+            "first_low_ms": 750,
+            "first_high_ms": 840,
+            "first_loss_ms": 890,
+            "first_high_loss_ms": 850,
+            "guard_ms": 1310,
+            "guard_bits": 1,
+            "low_ms": 120,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              1100,
+              null
+            ],
+            "first_low_ms": 760,
+            "first_high_ms": 850,
+            "first_loss_ms": 860,
+            "first_high_loss_ms": 860,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 90,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 1,
+            "wheel_off_ms": [
+              990,
+              1440
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": null,
+            "guard_bits": 0,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 2,
+            "wheel_off_ms": [
+              1000,
+              990
+            ],
+            "first_low_ms": 770,
+            "first_high_ms": null,
+            "first_loss_ms": 920,
+            "first_high_loss_ms": null,
+            "guard_ms": 1010,
+            "guard_bits": 1,
+            "low_ms": 140,
+            "high_ms": 0,
+            "stand_ms": 0
+          },
+          {
+            "seat": 3,
+            "wheel_off_ms": [
+              610,
+              840
+            ],
+            "first_low_ms": null,
+            "first_high_ms": null,
+            "first_loss_ms": null,
+            "first_high_loss_ms": null,
+            "guard_ms": 1250,
+            "guard_bits": 8,
+            "low_ms": 0,
+            "high_ms": 0,
+            "stand_ms": 0
+          }
+        ]
+      },
+      "snapshots_by_seat": [
+        6,
+        12,
+        8
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "task": "measured_seated_torque",
+  "seed": 10244713,
+  "envs": 300,
+  "budget_s": null,
+  "checkpoints_initial_sha256": "d30f276d162a954abba5743fe45c6d1fddd367d5a77839cec49d0149949bd30f",
+  "bundle_sha256": "9405092be87092273e4bfbac727ac247be794ba86f0592776819cb84e7faaad1",
+  "balance_checkpoint_sha256": "10a725beee9e410357d614bdd3c918207cb7a956d2bd6bb295ad94bc10562e96",
+  "reference_height_m": 0.08500000089406967,
+  "reference_delay_s": 0.20000000298023224,
+  "anchored": true,
+  "state": "complete",
+  "updated_unix": 1795263671.6349716,
+  "tick": 1482,
+  "checkpoint_sha256": "d30f276d162a954abba5743fe45c6d1fddd367d5a77839cec49d0149949bd30f",
+  "fixed_seed_validation_worlds": 300,
+  "completed_stand_10s": 18,
+  "finished": 300,
+  "success_rate": 0.06,
+  "handoffs": 23,
+  "supported_50ms": 284
+}

@@ -1,0 +1,43 @@
+{
+  "phase": "trained",
+  "net_seconds": 10.862748054999997,
+  "checkpoints": [
+    "seconds_001"
+  ],
+  "updates": [
+    {
+      "samples": 288,
+      "active_samples": 73,
+      "sampled_std": 0.0650000050663948,
+      "phase_samples": [
+        145,
+        0,
+        71,
+        72
+      ],
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.0813157856464386,
+      "kl_attempts": [
+        0.3063910901546478,
+        0.0813157856464386
+      ],
+      "accepted": false,
+      "lr": 1.5e-05
+    }
+  ],
+  "mean_unload_cost": 9.621153731131926e-05,
+  "mean_sync_cost": 0.00014516935334540904,
+  "mean_forgone_hold": 0.0005000167875550687,
+  "unload_frames": 18,
+  "penalized_frames": 39,
+  "suppressed_hold_frames": 39,
+  "mean_pitch_cost": 5.892853045629131e-05,
+  "pitch_frames": 28,
+  "mean_bridge_credit": 8.55813232192304e-06,
+  "mean_settled_credit": 0.0007500005303882062,
+  "bridge_frames": 10,
+  "settled_frames": 72,
+  "handed_off_frames": 70,
+  "late_load_balance_ticks": 1,
+  "mean_late_load_balance_cost": 6.763046056019246e-07
+}

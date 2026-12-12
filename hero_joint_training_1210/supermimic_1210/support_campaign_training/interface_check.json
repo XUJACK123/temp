@@ -1,0 +1,18 @@
+{
+  "control": {
+    "restored": 11,
+    "gate_active": 11,
+    "finite": true
+  },
+  "near_loss": {
+    "restored": 11,
+    "gate_active": 11,
+    "finite": true
+  },
+  "hold_reward_caps": [
+    30,
+    100,
+    1000
+  ],
+  "optimizer_updates": 0
+}

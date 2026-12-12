@@ -1,0 +1,44 @@
+{
+  "case7_progress_trial": {
+    "confusion": [
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ],
+    "worst_margin_seat2": 0.9215697050094604,
+    "worst_margin_other": -0.7411540150642395
+  },
+  "case7_route_bank": {
+    "confusion": [
+      [
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        12,
+        0
+      ],
+      [
+        0,
+        0,
+        12
+      ]
+    ],
+    "worst_margin_seat2": 0.4343611001968384,
+    "worst_margin_other": -0.6609229445457458
+  }
+}

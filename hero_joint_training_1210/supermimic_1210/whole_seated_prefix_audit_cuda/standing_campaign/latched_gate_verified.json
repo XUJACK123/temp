@@ -1,0 +1,56 @@
+[
+  {
+    "group": "confirmation",
+    "reset": "floor_1",
+    "entry_ms": 2240,
+    "half_enabled_ms": 2250
+  },
+  {
+    "group": "confirmation",
+    "reset": "floor_2",
+    "entry_ms": 2240,
+    "half_enabled_ms": 2250
+  },
+  {
+    "group": "confirmation",
+    "reset": "floor_3",
+    "entry_ms": 2230,
+    "half_enabled_ms": 2250
+  },
+  {
+    "group": "confirmation",
+    "reset": "floor_4",
+    "entry_ms": 2280,
+    "half_enabled_ms": 2290
+  },
+  {
+    "group": "confirmation",
+    "reset": "floor_5",
+    "entry_ms": 2260,
+    "half_enabled_ms": 2270
+  },
+  {
+    "group": "confirmation",
+    "reset": "floor_6",
+    "entry_ms": 2230,
+    "half_enabled_ms": 2250
+  },
+  {
+    "group": "policy",
+    "reset": "floor_23_1",
+    "entry_ms": 2230,
+    "half_enabled_ms": 2240
+  },
+  {
+    "group": "policy",
+    "reset": "floor_23_2",
+    "entry_ms": 2240,
+    "half_enabled_ms": 2250
+  },
+  {
+    "group": "policy",
+    "reset": "floor_23_3",
+    "entry_ms": 2240,
+    "half_enabled_ms": 2250
+  }
+]

@@ -1,0 +1,394 @@
+{
+  "base": {
+    "n": 486,
+    "s1": 163,
+    "s3": 163,
+    "s5": 163,
+    "s10": 163,
+    "rate5": 0.33539094650205764,
+    "ci95": [
+      0.29485131278376975,
+      0.37851248481937383
+    ],
+    "guard": 293,
+    "pressure": 0,
+    "folded": 0,
+    "loaded": 486,
+    "high": 368,
+    "failures": {
+      "high_to_stand": 205,
+      "loaded_ascent": 118
+    },
+    "median_entry_ms": 2450.0,
+    "max_drift_m": 0.1743377447128296,
+    "median_final_height_mm": 150.59637451171875,
+    "by_seat": [
+      {
+        "n": 162,
+        "s1": 59,
+        "s3": 59,
+        "s5": 59,
+        "s10": 59,
+        "rate5": 0.36419753086419754,
+        "ci95": [
+          0.2940373535465188,
+          0.44064923896103075
+        ],
+        "guard": 94,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 122,
+        "failures": {
+          "high_to_stand": 63,
+          "loaded_ascent": 40
+        },
+        "median_entry_ms": 2450.0,
+        "max_drift_m": 0.17238380014896393,
+        "median_final_height_mm": 150.504150390625
+      },
+      {
+        "n": 162,
+        "s1": 50,
+        "s3": 50,
+        "s5": 50,
+        "s10": 50,
+        "rate5": 0.30864197530864196,
+        "ci95": [
+          0.24262970310893917,
+          0.3835195863335168
+        ],
+        "guard": 97,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 129,
+        "failures": {
+          "high_to_stand": 79,
+          "loaded_ascent": 33
+        },
+        "median_entry_ms": 2435.0,
+        "max_drift_m": 0.14736510813236237,
+        "median_final_height_mm": 150.69467163085938
+      },
+      {
+        "n": 162,
+        "s1": 54,
+        "s3": 54,
+        "s5": 54,
+        "s10": 54,
+        "rate5": 0.3333333333333333,
+        "ci95": [
+          0.2653433586296138,
+          0.40904473217510595
+        ],
+        "guard": 102,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 117,
+        "failures": {
+          "loaded_ascent": 45,
+          "high_to_stand": 63
+        },
+        "median_entry_ms": 2470.0,
+        "max_drift_m": 0.1743377447128296,
+        "median_final_height_mm": 150.54349517822266
+      }
+    ]
+  },
+  "minute_05": {
+    "n": 486,
+    "s1": 208,
+    "s3": 208,
+    "s5": 208,
+    "s10": 208,
+    "rate5": 0.4279835390946502,
+    "ci95": [
+      0.3847273483079309,
+      0.4723693131434444
+    ],
+    "guard": 235,
+    "pressure": 0,
+    "folded": 0,
+    "loaded": 486,
+    "high": 401,
+    "failures": {
+      "high_to_stand": 193,
+      "loaded_ascent": 85
+    },
+    "median_entry_ms": 2420.0,
+    "max_drift_m": 0.1847544014453888,
+    "median_final_height_mm": 150.61248779296875,
+    "by_seat": [
+      {
+        "n": 162,
+        "s1": 75,
+        "s3": 75,
+        "s5": 75,
+        "s10": 75,
+        "rate5": 0.46296296296296297,
+        "ci95": [
+          0.3879260457287528,
+          0.5397157522278517
+        ],
+        "guard": 67,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 135,
+        "failures": {
+          "high_to_stand": 60,
+          "loaded_ascent": 27
+        },
+        "median_entry_ms": 2410.0,
+        "max_drift_m": 0.1847544014453888,
+        "median_final_height_mm": 150.4939422607422
+      },
+      {
+        "n": 162,
+        "s1": 61,
+        "s3": 61,
+        "s5": 61,
+        "s10": 61,
+        "rate5": 0.3765432098765432,
+        "ci95": [
+          0.3056047148054393,
+          0.45320127838324203
+        ],
+        "guard": 86,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 140,
+        "failures": {
+          "high_to_stand": 79,
+          "loaded_ascent": 22
+        },
+        "median_entry_ms": 2410.0,
+        "max_drift_m": 0.17173486948013306,
+        "median_final_height_mm": 150.68087768554688
+      },
+      {
+        "n": 162,
+        "s1": 72,
+        "s3": 72,
+        "s5": 72,
+        "s10": 72,
+        "rate5": 0.4444444444444444,
+        "ci95": [
+          0.3700925386040025,
+          0.5213701583309042
+        ],
+        "guard": 82,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 126,
+        "failures": {
+          "loaded_ascent": 36,
+          "high_to_stand": 54
+        },
+        "median_entry_ms": 2440.0,
+        "max_drift_m": 0.17045864462852478,
+        "median_final_height_mm": 150.65908813476562
+      }
+    ]
+  },
+  "minute_10": {
+    "n": 486,
+    "s1": 216,
+    "s3": 216,
+    "s5": 216,
+    "s10": 216,
+    "rate5": 0.4444444444444444,
+    "ci95": [
+      0.4008731154901948,
+      0.48888716620086614
+    ],
+    "guard": 224,
+    "pressure": 0,
+    "folded": 0,
+    "loaded": 486,
+    "high": 412,
+    "failures": {
+      "high_to_stand": 196,
+      "loaded_ascent": 74
+    },
+    "median_entry_ms": 2435.0,
+    "max_drift_m": 0.22563236951828003,
+    "median_final_height_mm": 150.60543823242188,
+    "by_seat": [
+      {
+        "n": 162,
+        "s1": 71,
+        "s3": 71,
+        "s5": 71,
+        "s10": 71,
+        "rate5": 0.4382716049382716,
+        "ci95": [
+          0.3641710562462771,
+          0.5152319403480636
+        ],
+        "guard": 68,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 138,
+        "failures": {
+          "high_to_stand": 67,
+          "loaded_ascent": 24
+        },
+        "median_entry_ms": 2430.0,
+        "max_drift_m": 0.1812829226255417,
+        "median_final_height_mm": 150.5266876220703
+      },
+      {
+        "n": 162,
+        "s1": 69,
+        "s3": 69,
+        "s5": 69,
+        "s10": 69,
+        "rate5": 0.42592592592592593,
+        "ci95": [
+          0.35236291188312885,
+          0.5029206840300801
+        ],
+        "guard": 80,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 141,
+        "failures": {
+          "loaded_ascent": 21,
+          "high_to_stand": 72
+        },
+        "median_entry_ms": 2410.0,
+        "max_drift_m": 0.17544196546077728,
+        "median_final_height_mm": 150.71942138671875
+      },
+      {
+        "n": 162,
+        "s1": 76,
+        "s3": 76,
+        "s5": 76,
+        "s10": 76,
+        "rate5": 0.4691358024691358,
+        "ci95": [
+          0.3938934387910188,
+          0.5458080595061515
+        ],
+        "guard": 76,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 133,
+        "failures": {
+          "high_to_stand": 57,
+          "loaded_ascent": 29
+        },
+        "median_entry_ms": 2460.0,
+        "max_drift_m": 0.22563236951828003,
+        "median_final_height_mm": 150.56661987304688
+      }
+    ]
+  },
+  "minute_15": {
+    "n": 486,
+    "s1": 207,
+    "s3": 207,
+    "s5": 207,
+    "s10": 207,
+    "rate5": 0.42592592592592593,
+    "ci95": [
+      0.3827125678523777,
+      0.47030114106903687
+    ],
+    "guard": 233,
+    "pressure": 0,
+    "folded": 0,
+    "loaded": 486,
+    "high": 395,
+    "failures": {
+      "high_to_stand": 188,
+      "loaded_ascent": 91
+    },
+    "median_entry_ms": 2430.0,
+    "max_drift_m": 0.21710598468780518,
+    "median_final_height_mm": 150.61962890625,
+    "by_seat": [
+      {
+        "n": 162,
+        "s1": 68,
+        "s3": 68,
+        "s5": 68,
+        "s10": 68,
+        "rate5": 0.41975308641975306,
+        "ci95": [
+          0.34647636645710556,
+          0.4967475291155373
+        ],
+        "guard": 70,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 134,
+        "failures": {
+          "high_to_stand": 66,
+          "loaded_ascent": 28
+        },
+        "median_entry_ms": 2430.0,
+        "max_drift_m": 0.1794721484184265,
+        "median_final_height_mm": 150.57059478759766
+      },
+      {
+        "n": 162,
+        "s1": 71,
+        "s3": 71,
+        "s5": 71,
+        "s10": 71,
+        "rate5": 0.4382716049382716,
+        "ci95": [
+          0.3641710562462771,
+          0.5152319403480636
+        ],
+        "guard": 78,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 139,
+        "failures": {
+          "loaded_ascent": 23,
+          "high_to_stand": 68
+        },
+        "median_entry_ms": 2410.0,
+        "max_drift_m": 0.1746632158756256,
+        "median_final_height_mm": 150.6339111328125
+      },
+      {
+        "n": 162,
+        "s1": 68,
+        "s3": 68,
+        "s5": 68,
+        "s10": 68,
+        "rate5": 0.41975308641975306,
+        "ci95": [
+          0.34647636645710556,
+          0.4967475291155373
+        ],
+        "guard": 85,
+        "pressure": 0,
+        "folded": 0,
+        "loaded": 162,
+        "high": 122,
+        "failures": {
+          "high_to_stand": 54,
+          "loaded_ascent": 40
+        },
+        "median_entry_ms": 2460.0,
+        "max_drift_m": 0.21710598468780518,
+        "median_final_height_mm": 150.69156646728516
+      }
+    ]
+  }
+}

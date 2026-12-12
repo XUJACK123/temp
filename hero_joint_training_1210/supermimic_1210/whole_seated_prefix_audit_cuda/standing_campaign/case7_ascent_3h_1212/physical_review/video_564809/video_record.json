@@ -1,0 +1,221 @@
+{
+  "seed": 564809,
+  "checks": {
+    "poses": 192,
+    "unique_starts": 192,
+    "same_trace_through_860": 0,
+    "different_early_loss": 0
+  },
+  "counts": {
+    "initial": {
+      "n": 192,
+      "applied": 192,
+      "reached_80": 92,
+      "carried_80_for_100ms": 14,
+      "entered": 10,
+      "s1": 10,
+      "s3": 10,
+      "s10": 10,
+      "s10_without_prior_loss_veto": 14,
+      "guards": 173,
+      "first_loss_through_860": 42,
+      "early_belly": 42,
+      "early_only_one_sample": 31,
+      "first_loss_870_1500": 84,
+      "first_loss_after_1500": 47,
+      "still_eligible": {
+        "860": 150,
+        "1000": 150,
+        "1200": 97,
+        "1500": 58,
+        "1800": 15,
+        "2200": 10,
+        "2600": 10
+      },
+      "early_loss_times": {
+        "80": 34,
+        "90": 7,
+        "340": 1
+      },
+      "success_first_low_ms": 790.0,
+      "success_first_high_after_1500": 8,
+      "success_first_high_ms": 1735.0,
+      "success_first_entry_ms": 2490.0,
+      "stages": {
+        "loaded_ascent": 100,
+        "high_to_stand": 82,
+        "held_10s": 10
+      }
+    },
+    "m110": {
+      "n": 192,
+      "applied": 192,
+      "reached_80": 91,
+      "carried_80_for_100ms": 20,
+      "entered": 15,
+      "s1": 15,
+      "s3": 15,
+      "s10": 15,
+      "s10_without_prior_loss_veto": 20,
+      "guards": 169,
+      "first_loss_through_860": 42,
+      "early_belly": 42,
+      "early_only_one_sample": 31,
+      "first_loss_870_1500": 63,
+      "first_loss_after_1500": 63,
+      "still_eligible": {
+        "860": 150,
+        "1000": 149,
+        "1200": 111,
+        "1500": 80,
+        "1800": 28,
+        "2200": 16,
+        "2600": 15
+      },
+      "early_loss_times": {
+        "80": 34,
+        "90": 7,
+        "340": 1
+      },
+      "success_first_low_ms": 790,
+      "success_first_high_after_1500": 12,
+      "success_first_high_ms": 1680,
+      "success_first_entry_ms": 2450,
+      "stages": {
+        "held_10s": 15,
+        "loaded_ascent": 101,
+        "high_to_stand": 76
+      }
+    },
+    "m180": {
+      "n": 192,
+      "applied": 192,
+      "reached_80": 97,
+      "carried_80_for_100ms": 21,
+      "entered": 15,
+      "s1": 15,
+      "s3": 15,
+      "s10": 15,
+      "s10_without_prior_loss_veto": 21,
+      "guards": 170,
+      "first_loss_through_860": 42,
+      "early_belly": 42,
+      "early_only_one_sample": 31,
+      "first_loss_870_1500": 79,
+      "first_loss_after_1500": 44,
+      "still_eligible": {
+        "860": 150,
+        "1000": 149,
+        "1200": 104,
+        "1500": 61,
+        "1800": 19,
+        "2200": 15,
+        "2600": 15
+      },
+      "early_loss_times": {
+        "80": 34,
+        "90": 7,
+        "340": 1
+      },
+      "success_first_low_ms": 800,
+      "success_first_high_after_1500": 10,
+      "success_first_high_ms": 1670,
+      "success_first_entry_ms": 2440,
+      "stages": {
+        "high_to_stand": 82,
+        "loaded_ascent": 95,
+        "held_10s": 15
+      }
+    }
+  },
+  "vs_initial": {
+    "initial": {
+      "gains": 0,
+      "losses": 0,
+      "exact_two_sided_unadjusted": 1.0
+    },
+    "m110": {
+      "gains": 9,
+      "losses": 4,
+      "exact_two_sided_unadjusted": 0.266845703125
+    },
+    "m180": {
+      "gains": 12,
+      "losses": 7,
+      "exact_two_sided_unadjusted": 0.359283447265625
+    }
+  },
+  "left": {
+    "lane": 10,
+    "pose": 3,
+    "arm": "m110",
+    "seed": 564809,
+    "seat": 2,
+    "route": 1,
+    "gate": true,
+    "peak_correction": 0.040814340114593506,
+    "applied": true,
+    "first_ms": 2480,
+    "strict_ms": 12520,
+    "bounded_ms": 12520,
+    "peak_loaded_mm": 153.11436462402344,
+    "recovered": false,
+    "standing_intervals_ms": [
+      [
+        2480,
+        15000
+      ]
+    ],
+    "max_excursion_m": 0.16858893632888794,
+    "guard": 0,
+    "stage": "held_10s",
+    "after_entry_max_m": 0.16858893632888794,
+    "first_guard_ms": null,
+    "terminal_body_contact": false,
+    "terminal_tilt_rad": 0.040452420711517334,
+    "last_height_mm": 149.5767364501953,
+    "last_upright": true,
+    "last_belly_contact": false,
+    "first_loss": null,
+    "first_low": 800,
+    "first_high": 1720,
+    "high_duration": 13280,
+    "relaxed_ms": 12520,
+    "unload_with_belly": false,
+    "early_samples": 0
+  },
+  "right": {
+    "lane": 9,
+    "pose": 3,
+    "arm": "m180",
+    "seed": 564809,
+    "seat": 2,
+    "route": 1,
+    "gate": true,
+    "peak_correction": 0.045065898448228836,
+    "applied": true,
+    "first_ms": null,
+    "strict_ms": 0,
+    "bounded_ms": 0,
+    "peak_loaded_mm": 73.21700286865234,
+    "recovered": false,
+    "standing_intervals_ms": [],
+    "max_excursion_m": 0.0,
+    "guard": 8,
+    "stage": "loaded_ascent",
+    "after_entry_max_m": null,
+    "first_guard_ms": 1810,
+    "terminal_body_contact": false,
+    "terminal_tilt_rad": 0.5914738178253174,
+    "last_height_mm": 25.92104721069336,
+    "last_upright": false,
+    "last_belly_contact": false,
+    "first_loss": 1500,
+    "first_low": 790,
+    "first_high": null,
+    "high_duration": 0,
+    "relaxed_ms": 0,
+    "unload_with_belly": false,
+    "early_samples": 0
+  }
+}

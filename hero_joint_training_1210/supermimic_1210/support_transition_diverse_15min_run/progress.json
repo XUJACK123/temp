@@ -1,0 +1,45 @@
+{
+  "phase": "training",
+  "net_seconds": 24.67325107,
+  "checkpoints": [
+    "prefit"
+  ],
+  "updates": [
+    {
+      "samples": 18432,
+      "active_samples": 2730,
+      "sampled_std": 0.0650000125169754,
+      "phase_samples": [
+        11717,
+        1383,
+        1178,
+        4154
+      ],
+      "actor_loss": -0.008859056979417801,
+      "value_loss": 0.004378777928650379,
+      "velocity_rmse": 3.194084099242258,
+      "kl": 0.012936997227370739,
+      "lr": 1.5e-05,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.014397809281945229,
+      "kl_attempts": [
+        0.033027533441782,
+        0.014397809281945229
+      ],
+      "accepted": true
+    }
+  ],
+  "mean_unload_cost": 5.969085032120347e-05,
+  "mean_sync_cost": 7.38256931072101e-05,
+  "mean_forgone_hold": 0.0004596031503751874,
+  "unload_frames": 564,
+  "penalized_frames": 1212,
+  "suppressed_hold_frames": 2146,
+  "mean_pitch_cost": 4.405852006230917e-05,
+  "pitch_frames": 882,
+  "mean_bridge_credit": 5.458661689772271e-06,
+  "mean_settled_credit": 0.0006716403295286,
+  "bridge_frames": 1061,
+  "settled_frames": 4136,
+  "handed_off_frames": 3991
+}

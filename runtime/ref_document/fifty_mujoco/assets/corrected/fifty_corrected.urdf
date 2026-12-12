@@ -1,0 +1,224 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="fifty_corrected">
+  <material name="color_0">
+    <color rgba="0.752941176470588 0.752941176470588 0.752941176470588 1.0" />
+  </material>
+  <material name="color_1">
+    <color rgba="0.698039215686274 0.698039215686274 0.698039215686274 1.0" />
+  </material>
+  <material name="color_2">
+    <color rgba="0.894117647058823 0.894117647058823 0.894117647058823 1.0" />
+  </material>
+  <material name="color_3">
+    <color rgba="0.866666666666667 0.909803921568627 1.0 1.0" />
+  </material>
+  <link name="base_link">
+    <inertial>
+      <origin xyz="0.0785236966164587 -0.024895657392183905 -0.0854758326076888" rpy="0.0 0.0 0.0" />
+      <mass value="21.2113581068628" />
+      <inertia ixx="0.0760664100735743" ixy="-9.82947395437317e-05" ixz="0.000437325340913271" iyy="0.06096920344241" iyz="8.72037485187903e-05" izz="0.0436410333987116" />
+    </inertial>
+    <visual>
+      <origin xyz="0.0 -0.0037022330470280057 -0.1039999999999885" rpy="0.0 0 -1.5707963267948966" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/base_link.STL" />
+      </geometry>
+      <material name="color_0" />
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.01254776635692556 0.04827480977774817" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <box size="0.6219977140426636 0.43650001287460327 0.44650180637836456" />
+      </geometry>
+      <material name="collision_base_link">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <link name="r0_link">
+    <inertial>
+      <origin xyz="0.051103480690936925 -0.013127141981346761 0.0023275956746884774" rpy="0.0 0.0 0.0" />
+      <mass value="0.649917627348707" />
+      <inertia ixx="0.0004925475972498196" ixy="8.2963907006155e-05" ixz="2.049029677382443e-06" iyy="0.0014369605124316903" iyz="-2.6843025070721733e-06" izz="0.0016468878343879" />
+    </inertial>
+    <visual>
+      <origin xyz="-4.579669976578771e-16 2.2898349882893854e-16 0.0" rpy="3.141592653589793 3.4914813388431334e-15 1.086171102348158" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/r0_link.STL" />
+      </geometry>
+      <material name="color_1" />
+    </visual>
+    <collision>
+      <origin xyz="0.09893273332932398 -0.030533578922786807 -0.015099996700882816" rpy="0.0 1.5707963267948966 0.0" />
+      <geometry>
+        <cylinder radius="0.024828527481997067" length="0.25222914199943697" />
+      </geometry>
+      <material name="collision_r0_link">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <link name="r1_link">
+    <inertial>
+      <origin xyz="0.10235645907499065 0.0016690736941154453 -0.011849285746379366" rpy="0.0 0.0 0.0" />
+      <mass value="0.146779385778477" />
+      <inertia ixx="4.5960970408742085e-05" ixy="-1.960627353876514e-05" ixz="-2.278142545529681e-06" iyy="0.0013408479324499819" iyz="-3.57088920229591e-08" izz="0.00138161013214753" />
+    </inertial>
+    <visual>
+      <origin xyz="-3.3306690738754696e-16 5.551115123125783e-17 6.661338147750939e-16" rpy="3.141592653589793 -3.4914813388431334e-15 -1.0669495200428576" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/r1_link.STL" />
+      </geometry>
+      <material name="color_1" />
+    </visual>
+    <collision>
+      <origin xyz="0.14239092707103818 0.0012848889830708093 -0.012849999358876605" rpy="0.0 1.5707963267948966 0.0" />
+      <geometry>
+        <cylinder radius="0.012" length="0.19621276743106508" />
+      </geometry>
+      <material name="collision_r1_link">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <link name="right_wheel">
+    <inertial>
+      <origin xyz="3.848758869320226e-05 0.0009844214508541202 0.008575471335932615" rpy="0.0 0.0 0.0" />
+      <mass value="0.22423279477235" />
+      <inertia ixx="0.00016967701483050238" ixy="1.7177913721067624e-07" ixz="-3.299785134486528e-08" iyy="0.00017435132723268658" iyz="-7.71834996307242e-07" izz="0.00033520859420944" />
+    </inertial>
+    <visual>
+      <origin xyz="6.938893903907228e-16 -1.6653345369377348e-16 1.4432899320127035e-15" rpy="3.141592653589793 -3.4914813388431334e-15 0.5038468067520425" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/right_wheel.STL" />
+      </geometry>
+      <material name="color_2" />
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <cylinder radius="0.06" length="0.04710000101476908" />
+      </geometry>
+      <material name="collision_right_wheel">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <link name="l0_link">
+    <inertial>
+      <origin xyz="0.05388352902863496 0.013773826937655331 -0.005061790993903955" rpy="0.0 0.0 0.0" />
+      <mass value="0.618041120645009" />
+      <inertia ixx="0.00048699167729845396" ixy="-8.294443368553971e-05" ixz="2.0570461311492435e-06" iyy="0.001431413020957183" iyz="2.5988674842003678e-06" izz="0.00163464970649352" />
+    </inertial>
+    <visual>
+      <origin xyz="4.440892098500626e-16 2.42861286636753e-16 0.0" rpy="3.141592653589793 -3.4914813388431334e-15 2.055421551241647" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/l0_link.STL" />
+      </geometry>
+      <material name="color_2" />
+    </visual>
+    <collision>
+      <origin xyz="0.09859870382706032 0.029674422621124397 -0.019223473034799068" rpy="0.0 1.5707963267948966 0.0" />
+      <geometry>
+        <cylinder radius="0.023463017664344558" length="0.255199503384459" />
+      </geometry>
+      <material name="collision_l0_link">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <link name="l1_link">
+    <inertial>
+      <origin xyz="0.08117968821275875 -0.0013053792627435207 -0.01791816384036866" rpy="0.0 0.0 0.0" />
+      <mass value="0.185068685581945" />
+      <inertia ixx="5.40590057836082e-05" ixy="1.9594978788390333e-05" ixz="-2.2781425455183883e-06" iyy="0.0013489459678248503" iyz="3.583525208375149e-08" izz="0.00138862860693342" />
+    </inertial>
+    <visual>
+      <origin xyz="3.0531133177191805e-16 -1.942890293094024e-16 6.38378239159465e-16" rpy="3.2310891488651735e-15 -3.4914813388431334e-15 1.066949520042872" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/l1_link.STL" />
+      </geometry>
+      <material name="color_2" />
+    </visual>
+    <collision>
+      <origin xyz="0.11370147223540789 -0.00031046915444248036 -0.02079999959096258" rpy="0.0 1.5707963267948966 0.0" />
+      <geometry>
+        <cylinder radius="0.012" length="0.251143483208783" />
+      </geometry>
+      <material name="collision_l1_link">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <link name="left_wheel">
+    <inertial>
+      <origin xyz="-0.000976230137726219 0.00013244487574897256 -0.008575471330778234" rpy="0.0 0.0 0.0" />
+      <mass value="0.224232794577727" />
+      <inertia ixx="0.0001742699077033448" ixy="-6.351844192377982e-07" ixz="-7.659008734991578e-07" iyy="0.00016975843435898012" iyz="1.0106419557870298e-07" izz="0.000335208594208605" />
+    </inertial>
+    <visual>
+      <origin xyz="5.551115123125783e-16 9.43689570931383e-16 -1.3877787807814457e-15" rpy="2.829567567504653e-15 1.9315183685005464e-15 0.5038468067520281" />
+      <geometry>
+        <mesh filename="package://fifty_mujoco/meshes/left_wheel.STL" />
+      </geometry>
+      <material name="color_3" />
+    </visual>
+    <collision>
+      <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+      <geometry>
+        <cylinder radius="0.06" length="0.04710000101476908" />
+      </geometry>
+      <material name="collision_left_wheel">
+        <color rgba="0.85 0.35 0.25 0.35" />
+      </material>
+    </collision>
+  </link>
+  <joint name="rf0_Joint" type="revolute">
+    <origin xyz="0.0 -0.227697766952964 0.0" rpy="-1.5707963267949 0.0 0.0" />
+    <parent link="base_link" />
+    <child link="r0_link" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="1.45542155124164" upper="2.65542155124164" effort="30.0" velocity="1000.0" />
+    <dynamics damping="0.03" />
+  </joint>
+  <joint name="rf1_Joint" type="revolute">
+    <origin xyz="0.209999999999999 0.0 0.0114999999999869" rpy="0.0 0.0 1.5707963267949" />
+    <parent link="r0_link" />
+    <child link="r1_link" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="-3.25926835799367" upper="-1.85926835799367" effort="30.0" velocity="1000.0" />
+    <dynamics damping="0.03" />
+  </joint>
+  <joint name="r_wheel_Joint" type="continuous">
+    <origin xyz="0.250000000000005 0.0 -0.0445999999999935" rpy="0.0 0.0 -1.5707963267949" />
+    <parent link="r1_link" />
+    <child link="right_wheel" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit effort="30.0" velocity="1000.0" />
+    <dynamics damping="0.002" />
+  </joint>
+  <joint name="lf0_Joint" type="revolute">
+    <origin xyz="0.0 0.227697766952964 0.0" rpy="1.5707963267949 0.0 0.0" />
+    <parent link="base_link" />
+    <child link="l0_link" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="-2.65542155124165" upper="-1.45542155124165" effort="30.0" velocity="1000.0" />
+    <dynamics damping="0.03" />
+  </joint>
+  <joint name="lf1_Joint" type="revolute">
+    <origin xyz="0.209999999999995 0.0 0.0120455339059333" rpy="0.0 0.0 -1.5707963267949" />
+    <parent link="l0_link" />
+    <child link="l1_link" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit lower="1.85926835799368" upper="3.25926835799368" effort="30.0" velocity="1000.0" />
+    <dynamics damping="0.03" />
+  </joint>
+  <joint name="l_wheel_Joint" type="continuous">
+    <origin xyz="0.250000000000007 0.0 -0.0525499999999913" rpy="3.14159265358979 0.0 1.5707963267949" />
+    <parent link="l1_link" />
+    <child link="left_wheel" />
+    <axis xyz="0.0 0.0 1.0" />
+    <limit effort="30.0" velocity="1000.0" />
+    <dynamics damping="0.002" />
+  </joint>
+</robot>

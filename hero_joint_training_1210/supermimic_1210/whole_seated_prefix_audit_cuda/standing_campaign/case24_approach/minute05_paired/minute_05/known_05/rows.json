@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 515013,
+    "reset": 5,
+    "lane": 24,
+    "seat": 0,
+    "route": 0,
+    "first_ms": 2240,
+    "strict_ms": 440,
+    "bounded_ms": 440,
+    "peak_loaded_mm": 158.81663513183594,
+    "recovered": true,
+    "standing_intervals_ms": [
+      [
+        2240,
+        2680
+      ],
+      [
+        2760,
+        2760
+      ]
+    ],
+    "max_excursion_m": 0.046232812106609344,
+    "guard": 1,
+    "stage": "standing_hold",
+    "after_entry_max_m": 0.08917225152254105,
+    "first_guard_ms": 3030,
+    "terminal_body_contact": true,
+    "terminal_tilt_rad": 0.3178604543209076,
+    "last_height_mm": -2.6363582611083984,
+    "last_upright": false,
+    "last_belly_contact": true,
+    "fold_correction_enabled": false
+  }
+]

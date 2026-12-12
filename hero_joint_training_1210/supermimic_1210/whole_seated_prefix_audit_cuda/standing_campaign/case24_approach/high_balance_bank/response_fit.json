@@ -1,0 +1,44 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "usable_blocks": 100,
+  "fit_blocks": 60,
+  "held_blocks": 40,
+  "fit_lanes": [
+    22,
+    38,
+    47,
+    58,
+    78,
+    96
+  ],
+  "held_lanes": [
+    6,
+    15,
+    33,
+    51,
+    69,
+    103,
+    105
+  ],
+  "diagnostic_only": true,
+  "targets": {
+    "delta_pitch_rate": {
+      "mae_without_applied_residual": 0.2926483312319682,
+      "mae_with_applied_residual": 0.2587383203843562,
+      "local_slope_per_normalized_action": {
+        "hips": -6.041401175875929,
+        "knees": 1.1379239021574923,
+        "wheels": -1.1702373755734434
+      }
+    },
+    "min_total_load_bw": {
+      "mae_without_applied_residual": 0.1411461567393651,
+      "mae_with_applied_residual": 0.1615557941504338,
+      "local_slope_per_normalized_action": {
+        "hips": 0.313675947947426,
+        "knees": 2.931893271533502,
+        "wheels": 0.8833640649179284
+      }
+    }
+  }
+}

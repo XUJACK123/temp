@@ -1,0 +1,107 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "manifest_scope": "seated contraction; measured command replay",
+  "raw_dap": [
+    {
+      "file": "D:\\robomaster_material\\electric_contol\\zhongzhuang\\experiment_video\\7-12-2026\\different_data\\Hero_H板_DAP采样.csv",
+      "rows": 20,
+      "median_positive_ms": 496
+    },
+    {
+      "file": "D:\\robomaster_material\\electric_contol\\zhongzhuang\\experiment_video\\7-12-2026\\different_data\\Hero_修复版起身_DAP.csv",
+      "rows": 40,
+      "median_positive_ms": 59
+    },
+    {
+      "file": "D:\\robomaster_material\\electric_contol\\zhongzhuang\\experiment_video\\7-12-2026\\different_data\\Hero_起身DAP记录.csv",
+      "rows": 53,
+      "median_positive_ms": 74.0
+    }
+  ],
+  "fold_holdout": {
+    "native": {
+      "mean_axle_rmse_mm": 24.149112954326778,
+      "max_axle_rmse_mm": 27.910976183125026,
+      "reach_200_count": 8,
+      "reach_200_max_abs_ms": 56.0,
+      "spring_invalid_steps": 0
+    },
+    "warp": {
+      "mean_axle_rmse_mm": 25.482556653581852,
+      "max_axle_rmse_mm": 26.70732951965925,
+      "reach_200_count": 8,
+      "reach_200_max_abs_ms": 28.0,
+      "spring_invalid_steps": 0
+    }
+  },
+  "archived_field_trials": [
+    {
+      "file": "C:\\Users\\xuyue\\zhongzhuang-local\\h723_flash_hero_3084_20261209_195329\\field_take_20261209_200330\\trial_metrics.json",
+      "policy_update": 3084,
+      "stop_ms": 414,
+      "inhibit_at_stop": 36,
+      "submitted_samples": 153,
+      "peak_limited_motor_nm": [
+        20.0,
+        20.0,
+        0.9982264637947083,
+        20.0,
+        20.0,
+        0.29003164172172546
+      ],
+      "knee_flexion_deg": [
+        3.854548956204996,
+        4.611115350188968
+      ]
+    },
+    {
+      "file": "C:\\Users\\xuyue\\zhongzhuang-local\\h723_flash_hero_3084_20261209_195329\\field_take_02_20261209_201729\\trial_metrics.json",
+      "policy_update": 3084,
+      "stop_ms": 1200,
+      "inhibit_at_stop": 0,
+      "submitted_samples": 349,
+      "peak_limited_motor_nm": [
+        20.0,
+        20.0,
+        0.9873253107070923,
+        20.0,
+        20.0,
+        0.948512077331543
+      ],
+      "knee_flexion_deg": [
+        5.382762801860329,
+        40.70869243446304
+      ]
+    }
+  ],
+  "comparison_284ms": {
+    "ms": 284,
+    "raw_firmware_nm": [
+      -20.0,
+      20.0,
+      -0.295,
+      20.0,
+      -20.0,
+      0.205
+    ],
+    "hero_equivalent_nm": [
+      44.0,
+      -44.0,
+      -0.29499998688697815,
+      44.0,
+      -44.0,
+      0.20499999821186066
+    ],
+    "virtual_request_nm": [
+      57.1737174987793,
+      -70.96908569335938,
+      -0.2953137457370758,
+      51.968074798583984,
+      -62.77680969238281,
+      -0.20507407188415527
+    ]
+  },
+  "comparison_file": "C:\\Users\\xuyue\\zhongzhuang-local\\h723_flash_hero_3084_20261209_195329\\field_take_02_20261209_201729\\3084_sim_comparison\\summary.json",
+  "reproducible_same_input_loaded_mismatch_proven": false,
+  "nominal_plant_replaced": false
+}

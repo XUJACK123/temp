@@ -1,0 +1,17 @@
+Focus2_best_10min.pt 14 keys
+robust12_board_v1 18 feedback parameters
+base_103.pt 22 keys
+identification.pt 4 keys
+rise206.pt 12 keys
+Simulation factory initialized
+.............
+----------------------------------------------------------------------
+Ran 13 tests in 5.218s
+
+OK
+Single02 1944 
+Single12 1620 
+Mix1 540 
+EvalFocus2_1 1944 {'base': 152, 'minute_05': 204, 'minute_10': 219, 'minute_15': 211}
+EvalFocus2_2 1944 {'base': 163, 'minute_05': 208, 'minute_10': 216, 'minute_15': 207}
+PASS | offline checks only

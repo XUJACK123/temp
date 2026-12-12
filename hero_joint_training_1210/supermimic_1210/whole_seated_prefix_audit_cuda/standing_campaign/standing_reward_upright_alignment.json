@@ -1,0 +1,32 @@
+{
+  "known_case7": {
+    "n": 12,
+    "total_upright_reward_frames": 11258,
+    "accepted_after_hard_unload_by_reward": 0,
+    "upright_reward_frames_after_hard_unload": 0
+  },
+  "case7_development_561247": {
+    "n": 36,
+    "total_upright_reward_frames": 181,
+    "accepted_after_hard_unload_by_reward": 0,
+    "upright_reward_frames_after_hard_unload": 0
+  },
+  "case7_development_561253": {
+    "n": 36,
+    "total_upright_reward_frames": 3,
+    "accepted_after_hard_unload_by_reward": 1,
+    "upright_reward_frames_after_hard_unload": 2
+  },
+  "case24_nominal": {
+    "n": 12,
+    "total_upright_reward_frames": 1032,
+    "accepted_after_hard_unload_by_reward": 0,
+    "upright_reward_frames_after_hard_unload": 0
+  },
+  "case24_minute_05": {
+    "n": 12,
+    "total_upright_reward_frames": 1174,
+    "accepted_after_hard_unload_by_reward": 0,
+    "upright_reward_frames_after_hard_unload": 0
+  }
+}

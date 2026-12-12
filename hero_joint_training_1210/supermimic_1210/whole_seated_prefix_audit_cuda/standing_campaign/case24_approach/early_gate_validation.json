@@ -1,0 +1,48 @@
+{
+  "totals": {
+    "entered": 28.0,
+    "hits_in_100_to_300_ms": 23.0,
+    "failed_triggered": 0.0
+  },
+  "groups": [
+    {
+      "source": "minute05_components",
+      "entered": 17,
+      "lead_ms": [
+        220,
+        260,
+        280,
+        210,
+        210,
+        300,
+        240,
+        280,
+        230,
+        220,
+        260,
+        250,
+        290,
+        220
+      ],
+      "hits_in_100_to_300_ms": 14,
+      "failed_triggered": 0
+    },
+    {
+      "source": "minute05_both_confirmation",
+      "entered": 11,
+      "lead_ms": [
+        280,
+        240,
+        170,
+        250,
+        260,
+        200,
+        230,
+        220,
+        230
+      ],
+      "hits_in_100_to_300_ms": 9,
+      "failed_triggered": 0
+    }
+  ]
+}

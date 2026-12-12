@@ -1,0 +1,195 @@
+{
+  "records": [
+    {
+      "checkpoint": "early_fit_02",
+      "updates": 13798,
+      "net_seconds": 120.01282882799995,
+      "mse": 4.676459502661601e-05,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1820,
+            "guard": 1,
+            "peak_mm": 42.982295989990234,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1630,
+            "guard": 1,
+            "peak_mm": 62.50376892089844,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1410,
+            "guard": 1,
+            "peak_mm": 40.05818176269531,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1320,
+            "guard": 1,
+            "peak_mm": 76.19868469238281,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1810,
+            "guard": 8,
+            "peak_mm": 43.6040153503418,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1390,
+            "guard": 8,
+            "peak_mm": 8.86422348022461,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false,
+      "divergences": [
+        {
+          "case": 24,
+          "first_ms": {
+            "wheel_position": 470,
+            "pitch_rate": 420,
+            "height": 780,
+            "wheel_load": 570
+          }
+        },
+        {
+          "case": 7,
+          "first_ms": {
+            "wheel_position": 520,
+            "pitch_rate": 520,
+            "height": 690,
+            "wheel_load": 520
+          }
+        }
+      ]
+    },
+    {
+      "checkpoint": "early_fit_05",
+      "updates": 33859,
+      "net_seconds": 300.00353754299994,
+      "mse": 0.0001299694849876687,
+      "reviews": [
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 860,
+            "guard": 1,
+            "peak_mm": 28.84015464782715,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1230,
+            "guard": 1,
+            "peak_mm": 105.5719985961914,
+            "controlled_high_ms": 50
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 850,
+            "guard": 1,
+            "peak_mm": 23.134990692138672,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1130,
+            "guard": 4,
+            "peak_mm": 88.20767974853516,
+            "controlled_high_ms": 0
+          }
+        ],
+        [
+          {
+            "seat": 0,
+            "case": 24,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 850,
+            "guard": 1,
+            "peak_mm": 25.496334075927734,
+            "controlled_high_ms": 0
+          },
+          {
+            "seat": 1,
+            "case": 7,
+            "stand_ms": 0,
+            "stand_start_ms": null,
+            "first_guard_ms": 1070,
+            "guard": 16,
+            "peak_mm": 87.74784088134766,
+            "controlled_high_ms": 0
+          }
+        ]
+      ],
+      "passed": false,
+      "divergences": [
+        {
+          "case": 24,
+          "first_ms": {
+            "wheel_position": 470,
+            "pitch_rate": 430,
+            "height": 770,
+            "wheel_load": 420
+          }
+        },
+        {
+          "case": 7,
+          "first_ms": {
+            "wheel_position": 950,
+            "pitch_rate": 780,
+            "height": 980,
+            "wheel_load": 920
+          }
+        }
+      ]
+    }
+  ],
+  "phase": "finished"
+}

@@ -1,0 +1,8 @@
+{
+  "p99_target_error": 0.0,
+  "dev_rmse_before": 0.05078625679016113,
+  "dev_rmse_after": 0.04306575655937195,
+  "correction_start_ms": 550.0,
+  "correction_end_ms": 2130.0,
+  "command_room_fraction": 0.95
+}

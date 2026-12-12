@@ -1,0 +1,992 @@
+[
+  {
+    "bank": "later",
+    "index": 3,
+    "event": {
+      "seed": 501103,
+      "case": 8,
+      "seat": 3,
+      "kind": "before_loss",
+      "start_ms": 860,
+      "first_catch_ms": 790,
+      "original_loss_ms": 910,
+      "weak_side": 1,
+      "weak_load_bw": 0.0
+    },
+    "option": {
+      "name": "weak_hip_knee",
+      "pulse": [
+        0.0,
+        0.0,
+        0.0,
+        -0.15,
+        -0.17,
+        0.0
+      ],
+      "duration": 5
+    },
+    "metrics": {
+      "seat": 1,
+      "wheel_off_ms": [
+        1160,
+        1100
+      ],
+      "first_low_ms": 860,
+      "first_high_ms": 950,
+      "first_loss_ms": 1060,
+      "first_high_loss_ms": 1060,
+      "guard_ms": 1170,
+      "guard_bits": 1,
+      "low_ms": 190,
+      "high_ms": 100,
+      "stand_ms": 0,
+      "peak_with_load_mm": 123.72782897949219,
+      "history_air": false,
+      "return_before_baseline_loss": 0.03630279868973917,
+      "activation_diagnostic": {
+        "max_wheel_to_com_mm": [
+          27.269990921020508,
+          38.541385650634766
+        ],
+        "max_request_fraction": [
+          0.9870619177818298,
+          0.7071503400802612,
+          0.3536764979362488,
+          0.9161611199378967,
+          0.6246792674064636,
+          0.6619008779525757
+        ],
+        "fraction_steps_at_request_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "peak_shaft_estimate_fraction": [
+          0.4835450351238251,
+          0.8487853407859802,
+          0.617217481136322,
+          0.9585382342338562,
+          0.6619008779525757,
+          0.3536764979362488
+        ],
+        "max_pitch_speed": 1.7152178287506104,
+        "minimum_load_bw": [
+          0.9064247012138367,
+          0.8340525031089783,
+          0.5414604544639587,
+          0.2904134690761566,
+          0.2104618400335312,
+          0.2938460409641266,
+          0.3108785152435303,
+          0.3590529263019562
+        ]
+      }
+    },
+    "full_replay": [
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          800,
+          1000
+        ],
+        "first_low_ms": 870,
+        "first_high_ms": null,
+        "first_loss_ms": 920,
+        "first_high_loss_ms": null,
+        "guard_ms": 1150,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 52.89766311645508,
+        "history_air": false,
+        "return_before_baseline_loss": 0.008957286689023689,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            41.791595458984375,
+            79.66160583496094
+          ],
+          "max_request_fraction": [
+            1.0010814666748047,
+            0.25490128993988037,
+            0.3188250958919525,
+            0.9248253107070923,
+            0.517393171787262,
+            0.29879051446914673
+          ],
+          "fraction_steps_at_request_cap": [
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.47578346729278564,
+            0.8404815196990967,
+            0.23490017652511597,
+            0.959774374961853,
+            0.29879051446914673,
+            0.3188250958919525
+          ],
+          "max_pitch_speed": 2.0626025199890137,
+          "minimum_load_bw": [
+            0.4158514142036438,
+            0.3936653137207031,
+            0.36121857166290283,
+            0.3879711329936981,
+            0.34347856044769287,
+            0.16929776966571808,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          800,
+          1130
+        ],
+        "first_low_ms": 870,
+        "first_high_ms": null,
+        "first_loss_ms": 930,
+        "first_high_loss_ms": null,
+        "guard_ms": 1270,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 65.92642974853516,
+        "history_air": false,
+        "return_before_baseline_loss": 0.010780762800969332,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            39.79445266723633,
+            69.49539184570312
+          ],
+          "max_request_fraction": [
+            1.0209660530090332,
+            0.26128557324409485,
+            0.36929646134376526,
+            0.8420042395591736,
+            0.5463114380836487,
+            0.3068484365940094
+          ],
+          "fraction_steps_at_request_cap": [
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.4659498929977417,
+            0.7491223812103271,
+            0.2137324959039688,
+            0.9465059041976929,
+            0.3068484365940094,
+            0.36929646134376526
+          ],
+          "max_pitch_speed": 1.774052381515503,
+          "minimum_load_bw": [
+            0.40408238768577576,
+            0.3800549805164337,
+            0.36646050214767456,
+            0.39124277234077454,
+            0.3794989287853241,
+            0.26457086205482483,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          670,
+          950
+        ],
+        "first_low_ms": 780,
+        "first_high_ms": null,
+        "first_loss_ms": 890,
+        "first_high_loss_ms": null,
+        "guard_ms": 980,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 71.20677947998047,
+        "history_air": false,
+        "return_before_baseline_loss": -0.001006835446556711,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            44.93440246582031,
+            108.53506469726562
+          ],
+          "max_request_fraction": [
+            1.0417059659957886,
+            0.8262791037559509,
+            0.24642597138881683,
+            1.129326343536377,
+            0.5728827714920044,
+            0.5836566686630249
+          ],
+          "fraction_steps_at_request_cap": [
+            0.125,
+            0.0,
+            0.0,
+            0.25,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.412743479013443,
+            0.8117576837539673,
+            0.688944935798645,
+            0.9557566046714783,
+            0.5836566686630249,
+            0.24642597138881683
+          ],
+          "max_pitch_speed": 8.996655464172363,
+          "minimum_load_bw": [
+            0.7419378757476807,
+            0.39405253529548645,
+            0.10933957993984222,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          null,
+          960
+        ],
+        "first_low_ms": 740,
+        "first_high_ms": null,
+        "first_loss_ms": 840,
+        "first_high_loss_ms": null,
+        "guard_ms": 1120,
+        "guard_bits": 1,
+        "low_ms": 90,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 69.4157485961914,
+        "history_air": false,
+        "return_before_baseline_loss": 0.0031665547407465056,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            116.71599578857422,
+            161.20443725585938
+          ],
+          "max_request_fraction": [
+            0.652315080165863,
+            0.6613467335700989,
+            0.5513485074043274,
+            0.4641275405883789,
+            1.0458273887634277,
+            0.4159676730632782
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.125,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.723615825176239,
+            0.49517622590065,
+            0.582425594329834,
+            0.5750923752784729,
+            0.4159676730632782,
+            0.5513485074043274
+          ],
+          "max_pitch_speed": 16.600868225097656,
+          "minimum_load_bw": [
+            0.296425998210907,
+            0.4770476222038269,
+            0.5933153629302979,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "passed": false
+  },
+  {
+    "bank": "later",
+    "index": 3,
+    "event": {
+      "seed": 501103,
+      "case": 8,
+      "seat": 3,
+      "kind": "before_loss",
+      "start_ms": 860,
+      "first_catch_ms": 790,
+      "original_loss_ms": 910,
+      "weak_side": 1,
+      "weak_load_bw": 0.0
+    },
+    "option": {
+      "name": "weak_knee",
+      "pulse": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -0.17,
+        0.0
+      ],
+      "duration": 5
+    },
+    "metrics": {
+      "seat": 1,
+      "wheel_off_ms": [
+        1110,
+        1110
+      ],
+      "first_low_ms": 860,
+      "first_high_ms": 950,
+      "first_loss_ms": 960,
+      "first_high_loss_ms": 960,
+      "guard_ms": 1210,
+      "guard_bits": 4,
+      "low_ms": 100,
+      "high_ms": 100,
+      "stand_ms": 0,
+      "peak_with_load_mm": 134.91229248046875,
+      "history_air": false,
+      "return_before_baseline_loss": 0.044796369685885594,
+      "activation_diagnostic": {
+        "max_wheel_to_com_mm": [
+          23.060361862182617,
+          42.55611038208008
+        ],
+        "max_request_fraction": [
+          0.9855282306671143,
+          0.7119638919830322,
+          0.3319243788719177,
+          1.0492689609527588,
+          0.6586722135543823,
+          0.6619014739990234
+        ],
+        "fraction_steps_at_request_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.125,
+          0.0,
+          0.0
+        ],
+        "peak_shaft_estimate_fraction": [
+          0.5198593735694885,
+          0.9135963320732117,
+          0.6200767159461975,
+          0.957899808883667,
+          0.6619014739990234,
+          0.3319243788719177
+        ],
+        "max_pitch_speed": 1.6922599077224731,
+        "minimum_load_bw": [
+          0.9067186713218689,
+          0.895942747592926,
+          0.7497732639312744,
+          0.53660649061203,
+          0.36826902627944946,
+          0.27816930413246155,
+          0.2795417606830597,
+          0.21368089318275452
+        ]
+      }
+    },
+    "full_replay": [
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          660,
+          null
+        ],
+        "first_low_ms": 790,
+        "first_high_ms": null,
+        "first_loss_ms": 900,
+        "first_high_loss_ms": null,
+        "guard_ms": 1140,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 72.29489135742188,
+        "history_air": false,
+        "return_before_baseline_loss": 0.011608055769443345,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            39.17779541015625,
+            27.513656616210938
+          ],
+          "max_request_fraction": [
+            0.9410722851753235,
+            0.8344854116439819,
+            0.3629802167415619,
+            1.006809115409851,
+            0.5479822158813477,
+            0.602098286151886
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.125,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.382834255695343,
+            0.8208015561103821,
+            0.7038598656654358,
+            0.9286856055259705,
+            0.602098286151886,
+            0.3629802167415619
+          ],
+          "max_pitch_speed": 5.908073902130127,
+          "minimum_load_bw": [
+            0.893761157989502,
+            0.6185887455940247,
+            0.20066674053668976,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          670,
+          1120
+        ],
+        "first_low_ms": 780,
+        "first_high_ms": null,
+        "first_loss_ms": 890,
+        "first_high_loss_ms": null,
+        "guard_ms": 1130,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 69.9567642211914,
+        "history_air": false,
+        "return_before_baseline_loss": 0.0006099243759907225,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            51.212154388427734,
+            25.466930389404297
+          ],
+          "max_request_fraction": [
+            1.0698268413543701,
+            0.8042164444923401,
+            0.3083733022212982,
+            1.3030457496643066,
+            0.5884061455726624,
+            0.5956308245658875
+          ],
+          "fraction_steps_at_request_cap": [
+            0.125,
+            0.0,
+            0.0,
+            0.375,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.4302471876144409,
+            0.8709116578102112,
+            0.6649482250213623,
+            0.9556362628936768,
+            0.5956308245658875,
+            0.3083733022212982
+          ],
+          "max_pitch_speed": 7.1265363693237305,
+          "minimum_load_bw": [
+            0.7992357015609741,
+            0.45800507068634033,
+            0.03687195107340813,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          660,
+          null
+        ],
+        "first_low_ms": 790,
+        "first_high_ms": null,
+        "first_loss_ms": 900,
+        "first_high_loss_ms": null,
+        "guard_ms": 1070,
+        "guard_bits": 4,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 69.76458740234375,
+        "history_air": false,
+        "return_before_baseline_loss": 0.02501792091797503,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            36.149566650390625,
+            28.044645309448242
+          ],
+          "max_request_fraction": [
+            0.9768056273460388,
+            0.8592684268951416,
+            0.30005985498428345,
+            0.9213510155677795,
+            0.6436377763748169,
+            0.6085628867149353
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.4692908525466919,
+            0.8518205285072327,
+            0.7221831679344177,
+            0.9626510143280029,
+            0.6085628867149353,
+            0.30005985498428345
+          ],
+          "max_pitch_speed": 5.4439005851745605,
+          "minimum_load_bw": [
+            0.9401285648345947,
+            0.7725762724876404,
+            0.4669455885887146,
+            0.19130218029022217,
+            0.09521149843931198,
+            0.11238206923007965,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          800,
+          1150
+        ],
+        "first_low_ms": 870,
+        "first_high_ms": null,
+        "first_loss_ms": 930,
+        "first_high_loss_ms": null,
+        "guard_ms": 1160,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 58.811561584472656,
+        "history_air": false,
+        "return_before_baseline_loss": 0.011014475253792962,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            42.214988708496094,
+            72.25113677978516
+          ],
+          "max_request_fraction": [
+            0.9990463852882385,
+            0.28616783022880554,
+            0.4169209897518158,
+            0.8353226184844971,
+            0.5219789147377014,
+            0.28852376341819763
+          ],
+          "fraction_steps_at_request_cap": [
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.4341065585613251,
+            0.7219789028167725,
+            0.2639067769050598,
+            0.9533205032348633,
+            0.28852376341819763,
+            0.4169209897518158
+          ],
+          "max_pitch_speed": 1.7935726642608643,
+          "minimum_load_bw": [
+            0.4080081880092621,
+            0.4289311468601227,
+            0.4676477611064911,
+            0.5012670159339905,
+            0.46136829257011414,
+            0.32953760027885437,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    ],
+    "passed": false
+  },
+  {
+    "bank": "later",
+    "index": 2,
+    "event": {
+      "seed": 501103,
+      "case": 8,
+      "seat": 3,
+      "kind": "before",
+      "start_ms": 830,
+      "first_catch_ms": 790,
+      "original_loss_ms": 910,
+      "weak_side": 1,
+      "weak_load_bw": 0.0
+    },
+    "option": {
+      "name": "hip_knee_other_wheel",
+      "pulse": [
+        0.0,
+        0.0,
+        0.0,
+        -0.15,
+        0.17,
+        0.25
+      ],
+      "duration": 8
+    },
+    "metrics": {
+      "seat": 1,
+      "wheel_off_ms": [
+        null,
+        1120
+      ],
+      "first_low_ms": 830,
+      "first_high_ms": 1000,
+      "first_loss_ms": 910,
+      "first_high_loss_ms": 1100,
+      "guard_ms": 1120,
+      "guard_bits": 4,
+      "low_ms": 160,
+      "high_ms": 90,
+      "stand_ms": 0,
+      "peak_with_load_mm": 105.69267272949219,
+      "history_air": false,
+      "return_before_baseline_loss": 0.04016298542845907,
+      "activation_diagnostic": {
+        "max_wheel_to_com_mm": [
+          41.60960388183594,
+          54.555503845214844
+        ],
+        "max_request_fraction": [
+          0.9523231983184814,
+          0.49089792370796204,
+          0.5928122401237488,
+          0.6588529944419861,
+          0.513511061668396,
+          0.4326847195625305
+        ],
+        "fraction_steps_at_request_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "peak_shaft_estimate_fraction": [
+          0.47861385345458984,
+          0.5784611701965332,
+          0.44684335589408875,
+          0.9140409827232361,
+          0.4326847195625305,
+          0.5928122401237488
+        ],
+        "max_pitch_speed": 3.3091888427734375,
+        "minimum_load_bw": [
+          0.6759347915649414,
+          0.5893880724906921,
+          0.5115731954574585,
+          0.417783260345459,
+          0.3130977749824524,
+          0.22915683686733246,
+          0.2212466150522232,
+          0.1869947612285614
+        ]
+      }
+    },
+    "full_replay": [
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          660,
+          1120
+        ],
+        "first_low_ms": 790,
+        "first_high_ms": null,
+        "first_loss_ms": 900,
+        "first_high_loss_ms": null,
+        "guard_ms": 1690,
+        "guard_bits": 9,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 67.16260528564453,
+        "history_air": false,
+        "return_before_baseline_loss": 0.03362311173882095,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            38.912147521972656,
+            46.37055969238281
+          ],
+          "max_request_fraction": [
+            0.9640874266624451,
+            0.7753881216049194,
+            0.5617234706878662,
+            0.9657137393951416,
+            0.3956529498100281,
+            0.6469007730484009
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.25942420959472656,
+            0.85589599609375,
+            0.6533371806144714,
+            0.9608014822006226,
+            0.6469007730484009,
+            0.5617234706878662
+          ],
+          "max_pitch_speed": 3.2737231254577637,
+          "minimum_load_bw": [
+            0.7888633012771606,
+            0.9153298139572144,
+            0.9456629157066345,
+            0.9283950328826904,
+            0.6508404612541199,
+            0.24615897238254547,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          800,
+          1130
+        ],
+        "first_low_ms": 870,
+        "first_high_ms": null,
+        "first_loss_ms": 930,
+        "first_high_loss_ms": null,
+        "guard_ms": 1210,
+        "guard_bits": 32,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 63.12395477294922,
+        "history_air": false,
+        "return_before_baseline_loss": 0.011667250691029411,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            33.5380744934082,
+            70.13215637207031
+          ],
+          "max_request_fraction": [
+            0.951414167881012,
+            0.2892981767654419,
+            0.17798931896686554,
+            0.5731543898582458,
+            0.5560076236724854,
+            0.20602793991565704
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.46549853682518005,
+            0.532416582107544,
+            0.17634081840515137,
+            0.9225521087646484,
+            0.20602793991565704,
+            0.17798931896686554
+          ],
+          "max_pitch_speed": 2.130855083465576,
+          "minimum_load_bw": [
+            0.0,
+            0.7934865355491638,
+            0.5781345963478088,
+            0.3903972804546356,
+            0.35509735345840454,
+            0.3627687394618988,
+            0.4055453836917877,
+            0.3921213150024414
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          660,
+          null
+        ],
+        "first_low_ms": 790,
+        "first_high_ms": null,
+        "first_loss_ms": 890,
+        "first_high_loss_ms": null,
+        "guard_ms": 1100,
+        "guard_bits": 1,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 68.20340728759766,
+        "history_air": false,
+        "return_before_baseline_loss": 0.0062679824492584985,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            36.922935485839844,
+            46.85500717163086
+          ],
+          "max_request_fraction": [
+            0.9141984581947327,
+            0.562523603439331,
+            0.5460564494132996,
+            0.9208637475967407,
+            0.504263162612915,
+            0.4118524193763733
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.46261072158813477,
+            0.8065868020057678,
+            0.4711795747280121,
+            0.8766350150108337,
+            0.4118524193763733,
+            0.5460564494132996
+          ],
+          "max_pitch_speed": 3.357778787612915,
+          "minimum_load_bw": [
+            0.7045465111732483,
+            0.6460614204406738,
+            0.5358456969261169,
+            0.35674336552619934,
+            0.1806160807609558,
+            0.10509160161018372,
+            0.07381120324134827,
+            0.0
+          ]
+        }
+      },
+      {
+        "seat": 1,
+        "wheel_off_ms": [
+          800,
+          null
+        ],
+        "first_low_ms": 860,
+        "first_high_ms": 1020,
+        "first_loss_ms": 920,
+        "first_high_loss_ms": 1050,
+        "guard_ms": 1140,
+        "guard_bits": 4,
+        "low_ms": 0,
+        "high_ms": 0,
+        "stand_ms": 0,
+        "peak_with_load_mm": 92.2154312133789,
+        "history_air": false,
+        "return_before_baseline_loss": 0.016045039423137456,
+        "activation_diagnostic": {
+          "max_wheel_to_com_mm": [
+            29.929645538330078,
+            59.653289794921875
+          ],
+          "max_request_fraction": [
+            0.6970630884170532,
+            0.21771903336048126,
+            0.250733345746994,
+            0.6632738709449768,
+            0.560016393661499,
+            0.2255987673997879
+          ],
+          "fraction_steps_at_request_cap": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_shaft_estimate_fraction": [
+            0.472269743680954,
+            0.6445069909095764,
+            0.1044430285692215,
+            0.7141683101654053,
+            0.2255987673997879,
+            0.250733345746994
+          ],
+          "max_pitch_speed": 1.9695138931274414,
+          "minimum_load_bw": [
+            0.7385801076889038,
+            0.7268320918083191,
+            0.42168086767196655,
+            0.3096843361854553,
+            0.3404943346977234,
+            0.375393271446228,
+            0.4100140333175659,
+            0.3397580087184906
+          ]
+        }
+      }
+    ],
+    "passed": false
+  }
+]

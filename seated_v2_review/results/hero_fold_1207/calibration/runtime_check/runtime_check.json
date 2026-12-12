@@ -1,0 +1,12 @@
+{
+  "initial_active": 18,
+  "folded": 0,
+  "stops": 18,
+  "reasons": [
+    1
+  ],
+  "total": 18,
+  "longest_support_ms": 0,
+  "peak_applied_hero_axis_nm": 33.754661560058594,
+  "motor_roundtrip_max_error_nm": 5.960464477539063e-08
+}

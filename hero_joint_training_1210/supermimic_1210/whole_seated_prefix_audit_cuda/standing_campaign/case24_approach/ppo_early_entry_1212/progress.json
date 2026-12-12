@@ -1,0 +1,62 @@
+[
+  {
+    "iteration": 1,
+    "seed": 517014,
+    "seconds": 174.83944303999988,
+    "updates": [
+      1,
+      0
+    ],
+    "active_frames": [
+      290,
+      0
+    ],
+    "controlled_lanes": 23,
+    "return_mean": -0.0455482117831707
+  },
+  {
+    "iteration": 2,
+    "seed": 517015,
+    "seconds": 317.70544671100015,
+    "updates": [
+      2,
+      0
+    ],
+    "active_frames": [
+      377,
+      0
+    ],
+    "controlled_lanes": 29,
+    "return_mean": 0.1511203497648239
+  },
+  {
+    "iteration": 3,
+    "seed": 517016,
+    "seconds": 409.9668743510001,
+    "updates": [
+      2,
+      0
+    ],
+    "active_frames": [
+      0,
+      0
+    ],
+    "controlled_lanes": 25,
+    "return_mean": -0.43932655453681946
+  },
+  {
+    "iteration": 4,
+    "seed": 517017,
+    "seconds": 594.5835138739999,
+    "updates": [
+      3,
+      0
+    ],
+    "active_frames": [
+      174,
+      0
+    ],
+    "controlled_lanes": 28,
+    "return_mean": -0.24355006217956543
+  }
+]

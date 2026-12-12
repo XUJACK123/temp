@@ -1,0 +1,21 @@
+{
+  "seed": 674572,
+  "episodes": 540,
+  "counts": {
+    "mixed": {
+      "n": 540,
+      "s1": 86,
+      "s3": 86,
+      "s5": 86,
+      "s10": 86,
+      "guard": 409
+    }
+  },
+  "files": {
+    "manifest.json": "2e1971e062a899b904f07efa7bfea477623229bf6d7d5cfcf4865b290b46552f",
+    "scores.json": "b103ac88f7174605feb9488250352936a42c9c92d09de43ab27f65bc714c68ff",
+    "rows.json": "06e089f0c26bcec54ef00b4d50d6dd3e1f49e2cb327a1cea9427ef5a34cce87a",
+    "motion.npz": "71cd0ecaf946a3f75d86b663eb9ec0e3ae8290a80f0df8e766f66673c29a8d44",
+    "setup.npz": "91d15f7e798c9f61ffd5e52130bfeb7ab20b078e6efe23c62487f3b22dd1eecb"
+  }
+}

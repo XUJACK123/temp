@@ -1,0 +1,382 @@
+#usda 1.0
+(
+    defaultPrim = "Robot"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+
+def Xform "Robot"
+{
+    def Xform "base_link" (
+        prepend apiSchemas = ["PhysicsArticulationRootAPI", "PhysxArticulationAPI", "PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.078523695, 0.024895657, -0.08547583)
+        float3 physics:diagonalInertia = (0.07119672, 0.057060968, 0.04083774)
+        float physics:mass = 19.851728
+        quatf physics:principalAxes = (0.9999688, -0.0025749656, 0.006741259, -0.0031974951)
+        bool physxArticulation:enabledSelfCollisions = 0
+        int physxArticulation:solverPositionIterationCount = 8
+        int physxArticulation:solverVelocityIterationCount = 2
+        quatd xformOp:orient = (1, 0, 0, 0)
+        double3 xformOp:translate = (0, 0, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cube "belly_rail_right" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Robot/base_link/belly_rail_right/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double size = 2
+            quatd xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (0.16057806, 0.0029999986, 0.003)
+            double3 xformOp:translate = (0, -0.14270223906709711, -0.1719760934114341)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+
+        def Cube "belly_rail_left" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            rel material:binding:physics = </Robot/base_link/belly_rail_left/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double size = 2
+            quatd xformOp:orient = (1, 0, 0, 0)
+            float3 xformOp:scale = (0.16057806, 0.0029999986, 0.003)
+            double3 xformOp:translate = (0, 0.13529777297304113, -0.1719760934114341)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient", "xformOp:scale"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def Xform "r0_link" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.05110348, -0.013127142, 0.0023275956)
+        float3 physics:diagonalInertia = (0.001646923, 0.0014441626, 0.0004853104)
+        float physics:mass = 0.6499176
+        quatf physics:principalAxes = (0.026361618, 0.7069269, -0.03511962, 0.7059221)
+        quatd xformOp:orient = (0.7071067811865464, -0.7071067811865487, 0, 0)
+        double3 xformOp:translate = (0, -0.227697766952964, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cylinder "r0_link_collision_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.252229142934084
+            rel material:binding:physics = </Robot/r0_link/r0_link_collision_0/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double radius = 0.0248285276815295
+            quatd xformOp:orient = (0.7071067811865464, 0, 0.7071067811865487, 0)
+            double3 xformOp:translate = (0.098932733759284, -0.030533580109477, -0.0150999967008829)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def Xform "r1_link" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.102356456, 0.0016690737, -0.011849286)
+        float3 physics:diagonalInertia = (0.001381614, 0.0013411447, 0.000045660287)
+        float physics:mass = 0.14677939
+        quatf physics:principalAxes = (-0.0053668236, 0.7064834, 0.0053363354, 0.70768917)
+        quatd xformOp:orient = (0.4999999999999983, -0.4999999999999999, 0.5000000000000017, 0.5000000000000001)
+        double3 xformOp:translate = (0.209999999999999, -0.2161977669529771, -3.8302694349524264e-17)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cylinder "r1_link_collision_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.196212761104107
+            rel material:binding:physics = </Robot/r1_link/r1_link_collision_0/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double radius = 0.012
+            quatd xformOp:orient = (0.7071067811865464, 0, 0.7071067811865487, 0)
+            double3 xformOp:translate = (0.142390925437212, 0.00128488894551992, -0.0128499993588775)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def Xform "right_wheel" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.00003848759, 0.0009844215, 0.008575471)
+        float3 physics:diagonalInertia = (0.0003352123, 0.00017435392, 0.0001696707)
+        float physics:mass = 0.2242328
+        quatf physics:principalAxes = (0.01126969, 0.7069447, -0.014664697, 0.70702696)
+        quatd xformOp:orient = (0.7071067811865464, -0.7071067811865486, -5.551115123125783e-17, 0)
+        double3 xformOp:translate = (0.2099999999999981, -0.26079776695297135, -0.25000000000000483)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cylinder "right_wheel_collision_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.0471000010147691
+            rel material:binding:physics = </Robot/right_wheel/right_wheel_collision_0/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double radius = 0.05570423008216337
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def Xform "l0_link" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.05388353, 0.013773827, -0.005061791)
+        float3 physics:diagonalInertia = (0.0016346838, 0.0014386127, 0.00047975787)
+        float physics:mass = 0.6180411
+        quatf physics:principalAxes = (-0.02636022, 0.7069317, 0.03510629, 0.705918)
+        quatd xformOp:orient = (0.7071067811865464, 0.7071067811865487, 0, 0)
+        double3 xformOp:translate = (0, 0.227697766952964, 0)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cylinder "l0_link_collision_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.255199497565627
+            rel material:binding:physics = </Robot/l0_link/l0_link_collision_0/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double radius = 0.0234659967944026
+            quatd xformOp:orient = (0.7071067811865464, 0, 0.7071067811865487, 0)
+            double3 xformOp:translate = (0.0985987009480596, 0.0296575929969549, -0.0192234730347991)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def Xform "l1_link" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (0.081179686, -0.0013053792, -0.017918164)
+        float3 physics:diagonalInertia = (0.0013886325, 0.0013492424, 0.000053758664)
+        float physics:mass = 0.18506868
+        quatf physics:principalAxes = (0.0053653503, 0.70648295, -0.00533165, 0.70768964)
+        quatd xformOp:orient = (0.4999999999999983, 0.4999999999999999, 0.5000000000000017, -0.5000000000000001)
+        double3 xformOp:translate = (0.20999999999999497, 0.2156522330470307, -4.011968725881043e-17)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cylinder "l1_link_collision_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.250654894858599
+            rel material:binding:physics = </Robot/l1_link/l1_link_collision_0/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double radius = 0.012
+            quatd xformOp:orient = (0.7071067811865464, 0, 0.7071067811865487, 0)
+            double3 xformOp:translate = (0.113442441448569, -0.00031046848744154, -0.0207999995909631)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def Xform "left_wheel" (
+        prepend apiSchemas = ["PhysicsRigidBodyAPI", "PhysicsMassAPI"]
+    )
+    {
+        point3f physics:centerOfMass = (-0.00097623013, 0.00013244488, -0.008575471)
+        float3 physics:diagonalInertia = (0.0003352123, 0.00017435392, 0.0001696707)
+        float physics:mass = 0.2242328
+        quatf physics:principalAxes = (0.5319828, 0.46326414, -0.5342288, 0.46581134)
+        quatd xformOp:orient = (-0.7071067811865475, 0.7071067811865475, 0, 5.551115123125773e-17)
+        double3 xformOp:translate = (0.2099999999999941, 0.2682022330470228, -0.25000000000000683)
+        uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+        def Cylinder "left_wheel_collision_0" (
+            prepend apiSchemas = ["PhysicsCollisionAPI", "PhysxCollisionAPI", "MaterialBindingAPI"]
+        )
+        {
+            uniform token axis = "Z"
+            double height = 0.0471000010147691
+            rel material:binding:physics = </Robot/left_wheel/left_wheel_collision_0/Material>
+            float physxCollision:contactOffset = 0.001
+            float physxCollision:restOffset = 0
+            double radius = 0.05570423008216337
+            quatd xformOp:orient = (1, 0, 0, 0)
+            double3 xformOp:translate = (0, 0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+
+            def Material "Material" (
+                prepend apiSchemas = ["PhysicsMaterialAPI"]
+            )
+            {
+                float physics:dynamicFriction = 0.75
+                float physics:restitution = 0
+                float physics:staticFriction = 0.75
+            }
+        }
+    }
+
+    def PhysicsRevoluteJoint "rf0_Joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Robot/base_link>
+        rel physics:body1 = </Robot/r0_link>
+        point3f physics:localPos0 = (0, -0.22769776, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0.70710677, -0.70710677, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physxJoint:armature = 0.02
+    }
+
+    def PhysicsRevoluteJoint "rf1_Joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Robot/r0_link>
+        rel physics:body1 = </Robot/r1_link>
+        point3f physics:localPos0 = (0.21, -3.6977855e-32, 0.0115)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0.70710677, 0, 0, 0.70710677)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = -213.35974
+        float physics:upperLimit = -143.68631
+        float physxJoint:armature = 0.014359881
+    }
+
+    def PhysicsRevoluteJoint "r_wheel_Joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Robot/r1_link>
+        rel physics:body1 = </Robot/right_wheel>
+        point3f physics:localPos0 = (0.25, -5.551115e-17, -0.0446)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physxJoint:armature = 0.001
+    }
+
+    def PhysicsRevoluteJoint "lf0_Joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Robot/base_link>
+        rel physics:body1 = </Robot/l0_link>
+        point3f physics:localPos0 = (0, 0.22769776, 0)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0.70710677, 0.70710677, 0, 0)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physxJoint:armature = 0.02
+    }
+
+    def PhysicsRevoluteJoint "lf1_Joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Robot/l0_link>
+        rel physics:body1 = </Robot/l1_link>
+        point3f physics:localPos0 = (0.21, -6.162976e-33, 0.012045534)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (0.70710677, 0, 0, -0.70710677)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physics:lowerLimit = 143.68631
+        float physics:upperLimit = 213.40775
+        float physxJoint:armature = 0.014359881
+    }
+
+    def PhysicsRevoluteJoint "l_wheel_Joint" (
+        prepend apiSchemas = ["PhysxJointAPI"]
+    )
+    {
+        uniform token physics:axis = "Z"
+        rel physics:body0 = </Robot/l1_link>
+        rel physics:body1 = </Robot/left_wheel>
+        point3f physics:localPos0 = (0.25, 2.7755576e-17, -0.05255)
+        point3f physics:localPos1 = (0, 0, 0)
+        quatf physics:localRot0 = (1.1423625e-15, 0.70710677, 0.70710677, 1.1423625e-15)
+        quatf physics:localRot1 = (1, 0, 0, 0)
+        float physxJoint:armature = 0.001
+    }
+}
+

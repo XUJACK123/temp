@@ -1,0 +1,118 @@
+"""Replay bounded approaches from the supported tail pose to the load-transfer estimates."""
+import argparse
+from itertools import product
+import json
+from pathlib import Path
+
+import torch
+
+from board_field_env import setup
+import coordination_target_control as pd
+from fudan_recover import HORIZON, SIDE_ORDER
+from probe_fudan_tail_transfer_path import restore, starts
+from train_fudan_recover import load_policy
+from train_fudan_tail_first_v5 import CONFIG, TailEnv, action, status
+from train_pure_rl import save_json
+
+
+def pose_estimates(folder):
+    by_seat = json.loads((folder / "inverse_support.json").read_text())
+    transfer = [next(row for row in seat if row["belly_fraction"] == .5) for seat in by_seat]
+    if len(transfer) != 3 or not all(row["valid"] for row in transfer):
+        raise ValueError("Expected a valid estimated 50% transfer pose for each seated template")
+    return [row["qpos"][7:] for row in transfer], [row["motor_nm"] for row in transfer]
+
+
+@torch.no_grad()
+def replay(factory, actor, seed, snapshot, onset_by_seat, poses, motor, arms, *, full_seated):
+    batch = len(snapshot["history"])
+    env = TailEnv(factory, batch * len(arms), seed, CONFIG["ordered"], False)
+    restore(env, snapshot)
+    e = env.e
+    controller = e.coordination_target_controller
+    conf = e.tensor(arms).repeat_interleave(batch, 0)
+    blend, rise_steps, feedforward, wheel_speed, onset_offset = conf.unbind(1)
+    start = onset_by_seat[env.seat] if full_seated else env.elapsed.clone()
+    target_q = e.tensor(poses)[env.seat]
+    target_motor = e.tensor(motor)[env.seat]
+    model_side = e.plant.sign
+    wheels = list(pd.WHEELS)
+    target_pose = (target_q - controller.reference) / controller.scale
+    plant = e.wheel_plant
+    lateral_axis = plant.xmat[:, plant.base, :, 1]
+    wheel_axes = plant.axes[:, [plant.joints[i] for i in wheels]]
+    forward_sign = (wheel_axes * lateral_axis[:, None, :]).sum(2).sign()
+    target_pose[:, wheels] = forward_sign * wheel_speed[:, None] / controller.scale[wheels]
+    apply_feedforward = any(arm[2] for arm in arms)
+    peak_share = torch.zeros_like(env.peak)
+    strides = 120 if not full_seated else int(e.pre_enable_wait.max()) + 225
+    for _ in range(strides):
+        reference = action(actor, env)[:, SIDE_ORDER]
+        steps = env.elapsed - start - onset_offset
+        phase = (steps / rise_steps).clamp(0., 1.)
+        phase = phase.square() * (3. - 2. * phase)
+        phase *= ((78. - steps) / 12.).clamp(0., 1.) * blend
+        if apply_feedforward:
+            q = e._reported_positions(e.qpos[:, 7:])
+            spring, _ = e.plant.spring(q, torch.zeros_like(q))
+            steady_virtual = pd.motor_to_joint(target_motor, e.plant.linkage(q), model_side)
+            steady_virtual[:, list(pd.KNEES)] += spring
+            correction = steady_virtual / (pd.LEG_KP * controller.scale)
+            correction[:, wheels] = 0.
+            target = target_pose + correction * feedforward[:, None]
+        else:
+            target = target_pose
+        goals = reference.lerp(target, phase[:, None]).clamp(controller.minimum, controller.maximum)
+        env.step(goals[:, SIDE_ORDER], HORIZON)
+        wheel, _, other = e._contact_values()
+        valid = (e.phase > 0) & ~env.done & ~other & (wheel.amin(1) >= .12) & (env.sequence.times[:, 0] >= 0)
+        support = torch.minimum(wheel.sum(1), 1. - env.belly_force())
+        peak_share.copy_(peak_share.maximum(torch.where(valid, support, 0.)))
+
+    rows = []
+    for i, arm in enumerate(arms):
+        ix = slice(i * batch, (i + 1) * batch)
+        times = env.sequence.times[ix]
+        rows.append(dict(arm=list(arm), tail=int((times[:, 0] >= 0).sum()),
+                         transfer=int((times[:, 1] >= 0).sum()), lift=int((times[:, 2] >= 0).sum()),
+                         hip=int(((env.reason[ix] & 1) != 0).sum()),
+                         sustained_share_pct=100 * float(env.sequence.share_best[ix].mean()),
+                         peak_share_pct=100 * float(peak_share[ix].mean()), time_ms=times.cpu().tolist()))
+    e.close()
+    return rows
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("inputs", "checkpoint", "inverse", "out"):
+        parser.add_argument("--" + name, required=True, type=Path)
+    args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
+    torch.set_num_threads(1)
+    poses, motor = pose_estimates(args.inverse)
+    with torch.cuda.stream(torch.cuda.Stream()):
+        factory = setup(args.inputs, args.out)
+        actor = load_policy(args.checkpoint)
+        seed = 655651
+        _, snapshot, onset = starts(factory, actor, 12, seed)
+        baseline = (0., 18., 0., 0., 0.)
+        arms = [baseline, *product((.40, .75, 1.), (10., 24.), (0., .45),
+                                    (-9., 0., 9.), (0., 9.))]
+        status(args.out, "tail_pose_bridge")
+        rows = replay(factory, actor, seed, snapshot, onset, poses, motor, arms, full_seated=False)
+        save_json(args.out / "pose_arms.json", rows)
+        sorted_rows = sorted(rows[1:], key=lambda r: (r["lift"], r["transfer"], -r["hip"],
+                                                      r["sustained_share_pct"], r["peak_share_pct"]), reverse=True)
+        picked = [baseline, *(r["arm"] for r in sorted_rows[:5])]
+        batches = []
+        for seed in (655657, 655663):
+            status(args.out, "full_seated_bridge", seed=seed)
+            full, _, _ = starts(factory, actor, 36, seed)
+            batches.append(dict(seed=seed, rows=replay(factory, actor, seed, full, onset, poses,
+                                                       motor, picked, full_seated=True)))
+        save_json(args.out / "full_seated.json", batches)
+        status(args.out, "pose_bridge_complete")
+
+
+if __name__ == "__main__":
+    main()

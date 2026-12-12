@@ -1,0 +1,627 @@
+[
+  {
+    "group": 0,
+    "pair": 0,
+    "bounded_ms": 1170,
+    "exit_ms": 3370,
+    "clearance_mm": 151.16207885742188,
+    "wheel_load_bw": [
+      0.37742388248443604,
+      0.3830961287021637
+    ],
+    "wheel_gap_mm": [
+      0.23796409368515015,
+      0.21933391690254211
+    ],
+    "pitch_rad": 0.03437160328030586,
+    "pitch_rate_rad_s": 0.5165058970451355,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.32276660203933716,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.1259603351354599,
+      0.08079201728105545
+    ],
+    "observed_knee_rates_rad_s": [
+      -0.32362937927246094,
+      0.15649795532226562
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -23.861831665039062,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -4.528459458742901
+  },
+  {
+    "group": 2,
+    "pair": 0,
+    "bounded_ms": 90,
+    "exit_ms": 2430,
+    "clearance_mm": 146.1586151123047,
+    "wheel_load_bw": [
+      0.3624546229839325,
+      0.4286528527736664
+    ],
+    "wheel_gap_mm": [
+      0.2378895878791809,
+      0.2351626753807068
+    ],
+    "pitch_rad": 0.014153542928397655,
+    "pitch_rate_rad_s": 0.5555390119552612,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.33797696232795715,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.1037745475769043,
+      -0.0044669508934021
+    ],
+    "observed_knee_rates_rad_s": [
+      -0.25038719177246094,
+      -0.006103515625
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -28.86529541015625,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -9.531923203860089
+  },
+  {
+    "group": 1,
+    "pair": 1,
+    "bounded_ms": 330,
+    "exit_ms": 2540,
+    "clearance_mm": 151.4306182861328,
+    "wheel_load_bw": [
+      0.27119144797325134,
+      0.31690067052841187
+    ],
+    "wheel_gap_mm": [
+      0.3219693899154663,
+      0.33545494079589844
+    ],
+    "pitch_rad": -0.08927343785762787,
+    "pitch_rate_rad_s": 0.620963990688324,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 32.701568603515625,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.4841306507587433,
+      0.1509973108768463
+    ],
+    "observed_knee_rates_rad_s": [
+      0.13823509216308594,
+      0.2598762512207031
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -23.593292236328125,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -4.259920030031964
+  },
+  {
+    "group": 2,
+    "pair": 2,
+    "bounded_ms": 1150,
+    "exit_ms": 3410,
+    "clearance_mm": 136.74676513671875,
+    "wheel_load_bw": [
+      0.531758725643158,
+      0.6200546026229858
+    ],
+    "wheel_gap_mm": [
+      0.12023001909255981,
+      0.0716671347618103
+    ],
+    "pitch_rad": -0.09824327379465103,
+    "pitch_rate_rad_s": -0.5287837982177734,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.4890821874141693,
+    "wheel_action_max": 0.7666141986846924,
+    "knee_target_delta_200ms": [
+      -0.09009581804275513,
+      0.05574869364500046
+    ],
+    "observed_knee_rates_rad_s": [
+      0.025844573974609375,
+      -0.30121803283691406
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -38.27714538574219,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -18.943773179446026
+  },
+  {
+    "group": 1,
+    "pair": 3,
+    "bounded_ms": 180,
+    "exit_ms": 2330,
+    "clearance_mm": 141.4253692626953,
+    "wheel_load_bw": [
+      0.5920549631118774,
+      0.5696934461593628
+    ],
+    "wheel_gap_mm": [
+      0.1008249819278717,
+      0.11301040649414062
+    ],
+    "pitch_rad": -0.017749186605215073,
+    "pitch_rate_rad_s": -0.5815289616584778,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.23267045617103577,
+    "wheel_action_max": 0.9248504638671875,
+    "knee_target_delta_200ms": [
+      0.21365870535373688,
+      -0.20045940577983856
+    ],
+    "observed_knee_rates_rad_s": [
+      0.762176513671875,
+      -1.1261463165283203
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -33.598541259765625,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -14.265169053469464
+  },
+  {
+    "group": 1,
+    "pair": 4,
+    "bounded_ms": 230,
+    "exit_ms": 2380,
+    "clearance_mm": 148.66973876953125,
+    "wheel_load_bw": [
+      0.32420289516448975,
+      0.4325878322124481
+    ],
+    "wheel_gap_mm": [
+      0.3250129520893097,
+      0.2717524766921997
+    ],
+    "pitch_rad": -0.07808639109134674,
+    "pitch_rate_rad_s": 0.5471876263618469,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 7.229700565338135,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.034495845437049866,
+      -0.2102128565311432
+    ],
+    "observed_knee_rates_rad_s": [
+      0.06818771362304688,
+      -0.36754608154296875
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -26.354171752929688,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -7.020799546633526
+  },
+  {
+    "group": 0,
+    "pair": 4,
+    "bounded_ms": 1590,
+    "exit_ms": 3890,
+    "clearance_mm": 129.96173095703125,
+    "wheel_load_bw": [
+      0.5477110147476196,
+      0.4642155170440674
+    ],
+    "wheel_gap_mm": [
+      0.16546249389648438,
+      0.20993873476982117
+    ],
+    "pitch_rad": 0.07354572415351868,
+    "pitch_rate_rad_s": -0.039472661912441254,
+    "reasons": [
+      "upright_lost",
+      "runtime_height_error_gt_25mm"
+    ],
+    "peak_gap_200ms": 0.283610075712204,
+    "wheel_action_max": null,
+    "knee_target_delta_200ms": null,
+    "observed_knee_rates_rad_s": null,
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -45.06217956542969,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -25.728807359133526
+  },
+  {
+    "group": 2,
+    "pair": 5,
+    "bounded_ms": 430,
+    "exit_ms": 2390,
+    "clearance_mm": 147.04446411132812,
+    "wheel_load_bw": [
+      0.6677204370498657,
+      0.5996355414390564
+    ],
+    "wheel_gap_mm": [
+      0.04278123378753662,
+      0.05619227886199951
+    ],
+    "pitch_rad": -0.015037349425256252,
+    "pitch_rate_rad_s": -0.5236161947250366,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.2837814390659332,
+    "wheel_action_max": 0.8123020529747009,
+    "knee_target_delta_200ms": [
+      0.1014067530632019,
+      -0.03704150766134262
+    ],
+    "observed_knee_rates_rad_s": [
+      0.739288330078125,
+      -0.4943370819091797
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -27.979446411132812,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -8.646074204836651
+  },
+  {
+    "group": 0,
+    "pair": 5,
+    "bounded_ms": 240,
+    "exit_ms": 2410,
+    "clearance_mm": 147.53717041015625,
+    "wheel_load_bw": [
+      0.42711442708969116,
+      0.7660204768180847
+    ],
+    "wheel_gap_mm": [
+      0.24053826928138733,
+      0.08923560380935669
+    ],
+    "pitch_rad": 0.008855854161083698,
+    "pitch_rate_rad_s": -0.6758989095687866,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 99.2962417602539,
+    "wheel_action_max": 0.9263119101524353,
+    "knee_target_delta_200ms": [
+      0.1390397697687149,
+      -0.3873738646507263
+    ],
+    "observed_knee_rates_rad_s": [
+      -0.010204315185546875,
+      -1.0386466979980469
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -27.486740112304688,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -8.153367906008526
+  },
+  {
+    "group": 1,
+    "pair": 5,
+    "bounded_ms": 1040,
+    "exit_ms": 3310,
+    "clearance_mm": 137.81246948242188,
+    "wheel_load_bw": [
+      0.5983218550682068,
+      0.5082994103431702
+    ],
+    "wheel_gap_mm": [
+      0.08071959018707275,
+      0.17177686095237732
+    ],
+    "pitch_rad": -0.046756014227867126,
+    "pitch_rate_rad_s": -0.5348295569419861,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.7581561803817749,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.0877041220664978,
+      0.029583267867565155
+    ],
+    "observed_knee_rates_rad_s": [
+      -0.12998580932617188,
+      -0.031280517578125
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -37.21144104003906,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -17.8780688337429
+  },
+  {
+    "group": 1,
+    "pair": 6,
+    "bounded_ms": 870,
+    "exit_ms": 3160,
+    "clearance_mm": 134.9483184814453,
+    "wheel_load_bw": [
+      0.25569599866867065,
+      0.2907220721244812
+    ],
+    "wheel_gap_mm": [
+      0.42944028973579407,
+      0.3461018204689026
+    ],
+    "pitch_rad": -0.09774202108383179,
+    "pitch_rate_rad_s": -0.15261517465114594,
+    "reasons": [
+      "low_total_load",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 11.084757804870605,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.25521236658096313,
+      0.26219767332077026
+    ],
+    "observed_knee_rates_rad_s": [
+      -0.5166053771972656,
+      0.17032623291015625
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -40.075592041015625,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -20.742219834719464
+  },
+  {
+    "group": 2,
+    "pair": 6,
+    "bounded_ms": 260,
+    "exit_ms": 2510,
+    "clearance_mm": 148.39682006835938,
+    "wheel_load_bw": [
+      0.5105270743370056,
+      0.48989108204841614
+    ],
+    "wheel_gap_mm": [
+      0.1544468104839325,
+      0.16984343528747559
+    ],
+    "pitch_rad": -0.08313841372728348,
+    "pitch_rate_rad_s": -0.5145716667175293,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.3283657133579254,
+    "wheel_action_max": 0.783382773399353,
+    "knee_target_delta_200ms": [
+      0.1586763858795166,
+      -0.1979227215051651
+    ],
+    "observed_knee_rates_rad_s": [
+      0.6258010864257812,
+      -0.8378028869628906
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -26.627090454101562,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -7.293718247805401
+  },
+  {
+    "group": 1,
+    "pair": 7,
+    "bounded_ms": 30,
+    "exit_ms": 2220,
+    "clearance_mm": 132.0659942626953,
+    "wheel_load_bw": [
+      0.23723091185092926,
+      0.31125137209892273
+    ],
+    "wheel_gap_mm": [
+      0.30248984694480896,
+      0.3753155469894409
+    ],
+    "pitch_rad": -0.03966056555509567,
+    "pitch_rate_rad_s": -0.37033313512802124,
+    "reasons": [
+      "low_total_load",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 15.359040260314941,
+    "wheel_action_max": 0.9766273498535156,
+    "knee_target_delta_200ms": [
+      -0.50563645362854,
+      0.28871068358421326
+    ],
+    "observed_knee_rates_rad_s": [
+      -1.3026237487792969,
+      0.43487548828125
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -42.957916259765625,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -23.624544053469464
+  },
+  {
+    "group": 2,
+    "pair": 7,
+    "bounded_ms": 170,
+    "exit_ms": 2340,
+    "clearance_mm": 177.44798278808594,
+    "wheel_load_bw": [
+      0.32847994565963745,
+      0.03608730807900429
+    ],
+    "wheel_gap_mm": [
+      0.30955299735069275,
+      0.5732923746109009
+    ],
+    "pitch_rad": -0.013383924961090088,
+    "pitch_rate_rad_s": 0.36183100938796997,
+    "reasons": [
+      "low_total_load",
+      "low_single_load",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 72.41873168945312,
+    "wheel_action_max": 1.0,
+    "knee_target_delta_200ms": [
+      0.028608985245227814,
+      -0.0023477450013160706
+    ],
+    "observed_knee_rates_rad_s": [
+      1.9183158874511719,
+      -0.5517005920410156
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": 2.424072265625,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": 21.75744447192116
+  },
+  {
+    "group": 0,
+    "pair": 7,
+    "bounded_ms": 870,
+    "exit_ms": 3120,
+    "clearance_mm": 130.2819366455078,
+    "wheel_load_bw": [
+      0.5644674897193909,
+      0.55125892162323
+    ],
+    "wheel_gap_mm": [
+      0.14870613813400269,
+      0.16120821237564087
+    ],
+    "pitch_rad": 0.07265469431877136,
+    "pitch_rate_rad_s": 0.16302591562271118,
+    "reasons": [
+      "upright_lost",
+      "runtime_height_error_gt_25mm"
+    ],
+    "peak_gap_200ms": 1.1830962896347046,
+    "wheel_action_max": 0.9989100694656372,
+    "knee_target_delta_200ms": [
+      -0.0645340234041214,
+      0.024575885385274887
+    ],
+    "observed_knee_rates_rad_s": [
+      -0.6167411804199219,
+      0.36149024963378906
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -44.741973876953125,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -25.408601670656964
+  },
+  {
+    "group": 2,
+    "pair": 8,
+    "bounded_ms": 300,
+    "exit_ms": 2520,
+    "clearance_mm": 150.0872039794922,
+    "wheel_load_bw": [
+      0.666165292263031,
+      0.6265497207641602
+    ],
+    "wheel_gap_mm": [
+      0.005159527063369751,
+      0.045008957386016846
+    ],
+    "pitch_rad": -0.04027686268091202,
+    "pitch_rate_rad_s": -0.5300027132034302,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.2870485186576843,
+    "wheel_action_max": 0.8223264813423157,
+    "knee_target_delta_200ms": [
+      0.10236835479736328,
+      -0.11744017153978348
+    ],
+    "observed_knee_rates_rad_s": [
+      0.7218837738037109,
+      -0.7314682006835938
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -24.93670654296875,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -5.603334336672589
+  },
+  {
+    "group": 0,
+    "pair": 11,
+    "bounded_ms": 620,
+    "exit_ms": 2870,
+    "clearance_mm": 155.32113647460938,
+    "wheel_load_bw": [
+      0.27676528692245483,
+      0.2711634039878845
+    ],
+    "wheel_gap_mm": [
+      0.291578471660614,
+      0.298522412776947
+    ],
+    "pitch_rad": 0.009198539890348911,
+    "pitch_rate_rad_s": 0.30614081025123596,
+    "reasons": [
+      "low_total_load",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 0.3940984606742859,
+    "wheel_action_max": 0.9999998807907104,
+    "knee_target_delta_200ms": [
+      -0.3870658874511719,
+      0.3062601685523987
+    ],
+    "observed_knee_rates_rad_s": [
+      -1.4508247375488281,
+      1.0534286499023438
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -19.702774047851562,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -0.36940184155540123
+  },
+  {
+    "group": 1,
+    "pair": 11,
+    "bounded_ms": 70,
+    "exit_ms": 2270,
+    "clearance_mm": 145.2017822265625,
+    "wheel_load_bw": [
+      0.529303252696991,
+      0.5468944907188416
+    ],
+    "wheel_gap_mm": [
+      0.12763217091560364,
+      0.1205839216709137
+    ],
+    "pitch_rad": -0.005580810364335775,
+    "pitch_rate_rad_s": -0.5469022989273071,
+    "reasons": [
+      "angular_rate",
+      "upright_lost"
+    ],
+    "peak_gap_200ms": 71.18136596679688,
+    "wheel_action_max": 0.958274245262146,
+    "knee_target_delta_200ms": [
+      0.3212730884552002,
+      -0.29522839188575745
+    ],
+    "observed_knee_rates_rad_s": [
+      1.1671066284179688,
+      -1.997995376586914
+    ],
+    "board_height_target_mm": 175.02391052246094,
+    "board_height_error_mm": -29.822128295898438,
+    "runtime_target_height_mm": 155.69053831616478,
+    "runtime_height_error_mm": -10.488756089602276
+  }
+]

@@ -1,0 +1,423 @@
+{
+  "phase": "trained",
+  "updates": [
+    {
+      "samples": 18432,
+      "active_samples": 2217,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.02845892868936062,
+      "kl_attempts": [
+        0.07303222268819809,
+        0.02845892868936062
+      ],
+      "accepted": false,
+      "lr": 0.00015
+    },
+    {
+      "samples": 18432,
+      "active_samples": 4402,
+      "actor_loss": 0.00630944175645709,
+      "value_loss": 0.0005920326220802963,
+      "velocity_rmse": 0.22485516409834022,
+      "kl": 0.01402611006051302,
+      "lr": 0.00015,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.012181689031422138,
+      "kl_attempts": [
+        0.012181689031422138
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3193,
+      "actor_loss": 0.0016200958052650094,
+      "value_loss": 0.0004238812834955752,
+      "velocity_rmse": 0.227259279728363,
+      "kl": 0.0061479429714381695,
+      "lr": 0.00015,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.007118816487491131,
+      "kl_attempts": [
+        0.007118816487491131
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3359,
+      "actor_loss": -0.0033854611683636904,
+      "value_loss": 0.00034645243431441486,
+      "velocity_rmse": 0.23717563558012622,
+      "kl": 0.004775475710630417,
+      "lr": 0.000225,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.010447229258716106,
+      "kl_attempts": [
+        0.010447229258716106
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2815,
+      "actor_loss": 0.0018363632261753082,
+      "value_loss": 0.00040504810749553144,
+      "velocity_rmse": 0.2330778865532967,
+      "kl": 0.006767626386135817,
+      "lr": 0.000225,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01495155319571495,
+      "kl_attempts": [
+        0.01495155319571495
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2617,
+      "actor_loss": 0.005027594976127148,
+      "value_loss": 0.00033968064235523343,
+      "velocity_rmse": 0.2203036296357381,
+      "kl": 0.007965519092977047,
+      "lr": 0.000225,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01348735298961401,
+      "kl_attempts": [
+        0.01348735298961401
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2969,
+      "actor_loss": 0.002234974643215537,
+      "value_loss": 0.000413702946389094,
+      "velocity_rmse": 0.233897549372471,
+      "kl": 0.006107342429459095,
+      "lr": 0.000225,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.007876773364841938,
+      "kl_attempts": [
+        0.007876773364841938
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2990,
+      "actor_loss": -0.0009036720148287714,
+      "value_loss": 0.0003858572745230049,
+      "velocity_rmse": 0.233122419005519,
+      "kl": 0.00516520207747817,
+      "lr": 0.000225,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.00629099877551198,
+      "kl_attempts": [
+        0.00629099877551198
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2773,
+      "actor_loss": -0.0038462483789771795,
+      "value_loss": 0.0002607614442240447,
+      "velocity_rmse": 0.23363972406029304,
+      "kl": 0.007765789981931448,
+      "lr": 0.000225,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.012301268987357616,
+      "kl_attempts": [
+        0.012301268987357616
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3165,
+      "actor_loss": -0.00019271523342467844,
+      "value_loss": 0.0002775487955659628,
+      "velocity_rmse": 0.23194351175083264,
+      "kl": 0.004320604261010885,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.00862483587116003,
+      "kl_attempts": [
+        0.00862483587116003
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3107,
+      "actor_loss": 0.0022473863791674376,
+      "value_loss": 0.0002564731694292277,
+      "velocity_rmse": 0.23093554535943223,
+      "kl": 0.008781490847468376,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01820960082113743,
+      "kl_attempts": [
+        0.01820960082113743
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3235,
+      "actor_loss": -0.0013629099121317267,
+      "value_loss": 0.0003067416255362332,
+      "velocity_rmse": 0.2246455536605673,
+      "kl": 0.012082326225936413,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.018069110810756683,
+      "kl_attempts": [
+        0.018069110810756683
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3118,
+      "actor_loss": 0.002126203617081046,
+      "value_loss": 0.00026071627507917583,
+      "velocity_rmse": 0.22542363888616346,
+      "kl": 0.01211202796548605,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01236097514629364,
+      "kl_attempts": [
+        0.01236097514629364
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3150,
+      "actor_loss": 0.003512333845719695,
+      "value_loss": 0.0002396992640569806,
+      "velocity_rmse": 0.23176584702746467,
+      "kl": 0.011062521487474442,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.007495477795600891,
+      "kl_attempts": [
+        0.007495477795600891
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3364,
+      "actor_loss": 0.0019737915135920048,
+      "value_loss": 0.00027300382498651743,
+      "velocity_rmse": 0.23280842476676736,
+      "kl": 0.011167989112436771,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.011487173847854137,
+      "kl_attempts": [
+        0.011487173847854137
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3013,
+      "actor_loss": 0.006013080943375826,
+      "value_loss": 0.0002674268325790763,
+      "velocity_rmse": 0.23529629830137053,
+      "kl": 0.011002509854733944,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.008776066824793816,
+      "kl_attempts": [
+        0.008776066824793816
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2946,
+      "actor_loss": 6.101541293901391e-05,
+      "value_loss": 0.0002893743512686342,
+      "velocity_rmse": 0.23471831767012308,
+      "kl": 0.008436108008027077,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.015890734270215034,
+      "kl_attempts": [
+        0.015890734270215034
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2858,
+      "actor_loss": 0.0016803384060040116,
+      "value_loss": 0.00029489706503227353,
+      "velocity_rmse": 0.2329036703746151,
+      "kl": 0.009756273590028286,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01208493858575821,
+      "kl_attempts": [
+        0.01208493858575821
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3227,
+      "actor_loss": 0.010099905543029308,
+      "value_loss": 0.00034607763518579304,
+      "velocity_rmse": 0.23118598509460017,
+      "kl": 0.01218390092253685,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.012601026333868504,
+      "kl_attempts": [
+        0.012601026333868504
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3630,
+      "actor_loss": -0.003409937024116516,
+      "value_loss": 0.0003449463692959398,
+      "velocity_rmse": 0.23350007944442655,
+      "kl": 0.012072728015482426,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.012819264084100723,
+      "kl_attempts": [
+        0.012819264084100723
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3684,
+      "actor_loss": -0.00107378710526973,
+      "value_loss": 0.0002497506211511791,
+      "velocity_rmse": 0.23487727863055077,
+      "kl": 0.005825552623718977,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.012457705102860928,
+      "kl_attempts": [
+        0.012457705102860928
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3253,
+      "actor_loss": 0.0010060042841359973,
+      "value_loss": 0.00029153857030905783,
+      "velocity_rmse": 0.23527791624003838,
+      "kl": 0.00905822217464447,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01237376406788826,
+      "kl_attempts": [
+        0.01237376406788826
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3035,
+      "actor_loss": 0.0028610972221940756,
+      "value_loss": 0.0002647578658070415,
+      "velocity_rmse": 0.23017059857664077,
+      "kl": 0.008561094291508198,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.008245080709457397,
+      "kl_attempts": [
+        0.008245080709457397
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3618,
+      "actor_loss": -0.003830349538475275,
+      "value_loss": 0.0002621317107696086,
+      "velocity_rmse": 0.23573872864721254,
+      "kl": 0.009610863402485847,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.014058679342269897,
+      "kl_attempts": [
+        0.014058679342269897
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3145,
+      "actor_loss": -0.000944383442401886,
+      "value_loss": 0.000209839126910083,
+      "velocity_rmse": 0.24146258397484746,
+      "kl": 0.010583680123090744,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.019589828327298164,
+      "kl_attempts": [
+        0.019589828327298164
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3172,
+      "actor_loss": -0.0029250290244817734,
+      "value_loss": 0.0002864417328964919,
+      "velocity_rmse": 0.23964448939571176,
+      "kl": 0.010641074739396572,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.01691882126033306,
+      "kl_attempts": [
+        0.01691882126033306
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 3039,
+      "actor_loss": -0.0015943673206493258,
+      "value_loss": 0.00022369323414750397,
+      "velocity_rmse": 0.23053542481973374,
+      "kl": 0.006762664299458265,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.012140159495174885,
+      "kl_attempts": [
+        0.012140159495174885
+      ],
+      "accepted": true
+    },
+    {
+      "samples": 18432,
+      "active_samples": 2815,
+      "actor_loss": -0.0025069720577448606,
+      "value_loss": 0.0002932142233476043,
+      "velocity_rmse": 0.22830400694226885,
+      "kl": 0.01339621003717184,
+      "lr": 0.0003,
+      "pre_update_kl": 0.0,
+      "post_update_kl": 0.009558618068695068,
+      "kl_attempts": [
+        0.009558618068695068
+      ],
+      "accepted": true
+    }
+  ],
+  "net_seconds": 302.039659346
+}

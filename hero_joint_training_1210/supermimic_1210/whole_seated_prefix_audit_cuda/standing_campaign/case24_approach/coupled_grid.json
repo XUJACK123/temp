@@ -1,0 +1,214 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013,
+  "design": {
+    "legacy": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "height": [
+      0.0,
+      0.0,
+      1.0
+    ],
+    "wheel_negative": [
+      -0.055,
+      0.0,
+      0.0
+    ],
+    "wheel_positive": [
+      0.055,
+      0.0,
+      0.0
+    ],
+    "hip_negative": [
+      0.0,
+      -0.045,
+      0.0
+    ],
+    "hip_positive": [
+      0.0,
+      0.045,
+      0.0
+    ],
+    "wheel_negative_hip_negative": [
+      -0.055,
+      -0.045,
+      0.0
+    ],
+    "wheel_negative_hip_positive": [
+      -0.055,
+      0.045,
+      0.0
+    ],
+    "wheel_positive_hip_negative": [
+      0.055,
+      -0.045,
+      0.0
+    ],
+    "wheel_positive_hip_positive": [
+      0.055,
+      0.045,
+      0.0
+    ],
+    "height_hip_negative": [
+      0.0,
+      -0.045,
+      1.0
+    ],
+    "height_hip_positive": [
+      0.0,
+      0.045,
+      1.0
+    ]
+  },
+  "screen": {
+    "legacy": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 4,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 2130,
+      "active": 0,
+      "corrected_pair_s1_gain": 0,
+      "corrected_pair_s3_gain": 0
+    },
+    "height": {
+      "entered": 4,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 1,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 1440,
+      "active": 5,
+      "corrected_pair_s1_gain": -1,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_negative": {
+      "entered": 7,
+      "guards": 12,
+      "recovered": 6,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 860,
+      "active": 7,
+      "corrected_pair_s1_gain": -3,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_positive": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 4,
+      "s1": 3,
+      "s3": 1,
+      "s10": 0,
+      "best_ms": 4360,
+      "active": 6,
+      "corrected_pair_s1_gain": 1,
+      "corrected_pair_s3_gain": 1
+    },
+    "hip_negative": {
+      "entered": 4,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 600,
+      "active": 6,
+      "corrected_pair_s1_gain": -1,
+      "corrected_pair_s3_gain": 0
+    },
+    "hip_positive": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 1,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 1540,
+      "active": 6,
+      "corrected_pair_s1_gain": 0,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_negative_hip_negative": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 1,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 640,
+      "active": 6,
+      "corrected_pair_s1_gain": -2,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_negative_hip_positive": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 800,
+      "active": 6,
+      "corrected_pair_s1_gain": -3,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_positive_hip_negative": {
+      "entered": 2,
+      "guards": 12,
+      "recovered": 0,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 580,
+      "active": 3,
+      "corrected_pair_s1_gain": 0,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_positive_hip_positive": {
+      "entered": 5,
+      "guards": 12,
+      "recovered": 0,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 2270,
+      "active": 4,
+      "corrected_pair_s1_gain": 1,
+      "corrected_pair_s3_gain": 0
+    },
+    "height_hip_negative": {
+      "entered": 7,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 0,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 430,
+      "active": 8,
+      "corrected_pair_s1_gain": -2,
+      "corrected_pair_s3_gain": 0
+    },
+    "height_hip_positive": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 4,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 1610,
+      "active": 6,
+      "corrected_pair_s1_gain": 0,
+      "corrected_pair_s3_gain": 0
+    }
+  },
+  "advanced_to_confirmation": [],
+  "chosen": null
+}

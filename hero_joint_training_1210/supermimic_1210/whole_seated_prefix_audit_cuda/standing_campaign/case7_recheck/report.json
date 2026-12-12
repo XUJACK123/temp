@@ -1,0 +1,60 @@
+{
+  "development_seed": 561219,
+  "known_seed": 515013,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "case7_sha256": "eed4a8cf9226042e156ac5c5f5a13f3c3807a5e71074d8a6c60c723de0a628c6",
+  "checks": {
+    "parent": {
+      "known_case7": {
+        "entered": 2,
+        "s1": 2,
+        "s3": 2,
+        "s10": 2
+      },
+      "development": [
+        {
+          "s1": 2,
+          "s3": 1,
+          "s10": 0
+        },
+        {
+          "s1": 0,
+          "s3": 0,
+          "s10": 0
+        },
+        {
+          "s1": 1,
+          "s3": 1,
+          "s10": 1
+        }
+      ]
+    },
+    "selective_fold": {
+      "known_case7": {
+        "entered": 9,
+        "s1": 9,
+        "s3": 9,
+        "s10": 9
+      },
+      "development": [
+        {
+          "s1": 0,
+          "s3": 0,
+          "s10": 0
+        },
+        {
+          "s1": 0,
+          "s3": 0,
+          "s10": 0
+        },
+        {
+          "s1": 0,
+          "s3": 0,
+          "s10": 0
+        }
+      ]
+    }
+  },
+  "case7_passed": true,
+  "development_passed": false
+}

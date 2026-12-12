@@ -1,0 +1,92 @@
+{
+  "resets": [
+    {
+      "folder": "reset_1",
+      "probed": 30,
+      "accepted": [
+        {
+          "lane": 3,
+          "start": 75,
+          "stand_ms": 4380
+        },
+        {
+          "lane": 20,
+          "start": 100,
+          "stand_ms": 4230
+        },
+        {
+          "lane": 23,
+          "start": 100,
+          "stand_ms": 4240
+        },
+        {
+          "lane": 26,
+          "start": 113,
+          "stand_ms": 4250
+        },
+        {
+          "lane": 28,
+          "start": 113,
+          "stand_ms": 4230
+        },
+        {
+          "lane": 31,
+          "start": 113,
+          "stand_ms": 4230
+        }
+      ]
+    },
+    {
+      "folder": "reset_2",
+      "probed": 30,
+      "accepted": [
+        {
+          "lane": 3,
+          "start": 78,
+          "stand_ms": 4350
+        },
+        {
+          "lane": 4,
+          "start": 78,
+          "stand_ms": 4260
+        },
+        {
+          "lane": 6,
+          "start": 78,
+          "stand_ms": 4270
+        },
+        {
+          "lane": 9,
+          "start": 88,
+          "stand_ms": 4250
+        }
+      ]
+    },
+    {
+      "folder": "reset_3",
+      "probed": 30,
+      "accepted": [
+        {
+          "lane": 5,
+          "start": 82,
+          "stand_ms": 4260
+        },
+        {
+          "lane": 6,
+          "start": 82,
+          "stand_ms": 4270
+        },
+        {
+          "lane": 12,
+          "start": 93,
+          "stand_ms": 4240
+        },
+        {
+          "lane": 13,
+          "start": 93,
+          "stand_ms": 4230
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "seed": 515013,
+  "checkpoint_sha256": "3ba6951caf12f2fb03dd6b07984572aefb8c4e1686d4183e8c38d55a976b5942",
+  "counts": {
+    "nominal": {
+      "entered": 5,
+      "guards": 12,
+      "recovered": 1,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0
+    },
+    "entry_only": {
+      "entered": 2,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 2,
+      "s3": 1,
+      "s10": 0
+    },
+    "hold_only": {
+      "entered": 4,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 2,
+      "s3": 1,
+      "s10": 0
+    },
+    "both": {
+      "entered": 7,
+      "guards": 11,
+      "recovered": 4,
+      "s1": 4,
+      "s3": 2,
+      "s10": 1
+    }
+  },
+  "selected_for_confirmation": "both",
+  "route0_starts": 10,
+  "learned_enabled": {
+    "nominal": {
+      "entry": 0,
+      "hold": 0
+    },
+    "entry_only": {
+      "entry": 2,
+      "hold": 0
+    },
+    "hold_only": {
+      "entry": 0,
+      "hold": 4
+    },
+    "both": {
+      "entry": 6,
+      "hold": 6
+    }
+  },
+  "continuous_ms": {
+    "nominal": [
+      1000,
+      0,
+      110,
+      0,
+      240,
+      420,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1210
+    ],
+    "entry_only": [
+      0,
+      0,
+      0,
+      8170,
+      2260,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "hold_only": [
+      0,
+      0,
+      0,
+      3630,
+      1200,
+      490,
+      0,
+      0,
+      0,
+      0,
+      0,
+      430
+    ],
+    "both": [
+      710,
+      1840,
+      0,
+      4620,
+      0,
+      260,
+      2030,
+      0,
+      12080,
+      0,
+      590,
+      0
+    ]
+  }
+}

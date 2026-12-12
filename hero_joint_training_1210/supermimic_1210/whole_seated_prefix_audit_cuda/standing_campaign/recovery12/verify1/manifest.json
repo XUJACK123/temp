@@ -1,0 +1,58 @@
+{
+  "poses": 324,
+  "arms": {
+    "base": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "repeat": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "fixed94": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "minute_05": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "minute_10": [
+      999,
+      0,
+      0,
+      0
+    ],
+    "minute_15": [
+      999,
+      0,
+      0,
+      0
+    ]
+  },
+  "seed": 584411,
+  "cut": -1,
+  "horizon": 1500,
+  "extra_target_poses": 216,
+  "period_ms": 1.0,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "base": "2bc38d7a16447ad393fe1060af27a1fac5a01ae58f5f32bdd8bc81ed18f75d7e",
+  "settings": [
+    [
+      85.0,
+      98.0,
+      1.5499999523162842
+    ]
+  ],
+  "screen": false,
+  "substep_sha": "82d3b05459eb7ef63bd561404612a6f2d094daa468720b2319999250ce345419",
+  "script": "4a77bb049be1613156046a5b65c54640a4a0287e507c69d7150c3426f94e3d79"
+}

@@ -1,0 +1,8 @@
+{
+  "pid": 689,
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "checkpoint_hash": "2da42058b0b5ed4c00670eceaa75d7a9e9c1cc3c9a459fac22b86efeb96e58a6",
+  "requested_at_utc": "2026-12-11T20:47:34.896414+00:00",
+  "output": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/standing_campaign/case7_ascent_3h_1212",
+  "evidence": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/supermimic_1210/whole_seated_prefix_audit_cuda/standing_campaign/case7_ascent_updates_1212/review/seat_gate/report.json"
+}

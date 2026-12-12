@@ -1,0 +1,45 @@
+{
+  "seed": 1012922,
+  "episodes": 1944,
+  "counts": {
+    "base": {
+      "n": 486,
+      "s1": 163,
+      "s3": 163,
+      "s5": 163,
+      "s10": 163,
+      "guard": 293
+    },
+    "minute_05": {
+      "n": 486,
+      "s1": 208,
+      "s3": 208,
+      "s5": 208,
+      "s10": 208,
+      "guard": 235
+    },
+    "minute_10": {
+      "n": 486,
+      "s1": 216,
+      "s3": 216,
+      "s5": 216,
+      "s10": 216,
+      "guard": 224
+    },
+    "minute_15": {
+      "n": 486,
+      "s1": 207,
+      "s3": 207,
+      "s5": 207,
+      "s10": 207,
+      "guard": 233
+    }
+  },
+  "files": {
+    "manifest.json": "8ed88ef88a7c8d8322da2809392d105fabf47c2218e2d5ddba9717e3cf331a9e",
+    "scores.json": "4f18d29f9dbedbf279c7cc5c8979ddb05b664ea236349d11760f7fc4f177dbc3",
+    "rows.json": "13b20de0cb984352a6417ff5b0302113aeeb17b33bdc1c45fd149b4609269f88",
+    "motion.npz": "2c3f4f4f751d38ab5f6d034aa2033e534a4168f900b6784bfd14b7c4c90bd4e2",
+    "setup.npz": "b34946e1e16dbe2f121f7f076ac76f5fce432b76522c3c197d290941de3d9e48"
+  }
+}

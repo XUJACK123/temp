@@ -1,0 +1,15 @@
+{
+  "source": "f50114465fff6c6b5f6c51089209dde7ff22e1106411ec6e445e5e0893955e0a",
+  "minute": 10,
+  "seed": 585187,
+  "arms": [
+    "base",
+    "repeat",
+    "ten_native",
+    "single",
+    "single_repeat",
+    "single_no_fold"
+  ],
+  "period_ms": 1.0,
+  "implementation": "e196416f6ee3a5a271a61179bca6f44d465d83dd81abc16da23d29aa3e09e286"
+}

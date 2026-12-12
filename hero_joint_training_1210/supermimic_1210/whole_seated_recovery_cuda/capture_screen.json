@@ -1,0 +1,600 @@
+{
+  "candidates": [
+    {
+      "lane": 0,
+      "recipe": [
+        1.2,
+        11.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 0,
+      "stand_ms": 4090,
+      "stand_start_ms": 2400,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 152.94679260253906,
+      "controlled_high_ms": 4820
+    },
+    {
+      "lane": 1,
+      "recipe": [
+        1.2,
+        11.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 1,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 90.50324249267578,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 2,
+      "recipe": [
+        1.2,
+        4.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 2,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1540,
+      "guard": 1,
+      "peak_mm": 84.24666595458984,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 3,
+      "recipe": [
+        1.2,
+        4.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 3,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 83.86216735839844,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 4,
+      "recipe": [
+        1.2,
+        4.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 4,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1950,
+      "guard": 1,
+      "peak_mm": 85.4394760131836,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 5,
+      "recipe": [
+        1.2,
+        4.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 5,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1070,
+      "guard": 2,
+      "peak_mm": 85.02754211425781,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 6,
+      "recipe": [
+        1.2,
+        4.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 6,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1250,
+      "guard": 1,
+      "peak_mm": 84.17145538330078,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 7,
+      "recipe": [
+        1.2,
+        4.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 7,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 83.86698150634766,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 8,
+      "recipe": [
+        1.2,
+        4.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 8,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1220,
+      "guard": 40,
+      "peak_mm": 85.47589111328125,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 9,
+      "recipe": [
+        1.2,
+        4.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 9,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1090,
+      "guard": 17,
+      "peak_mm": 85.03138732910156,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 10,
+      "recipe": [
+        1.2,
+        7.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 10,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1040,
+      "guard": 8,
+      "peak_mm": 88.43262481689453,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 11,
+      "recipe": [
+        1.2,
+        7.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 11,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 88.58564758300781,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 12,
+      "recipe": [
+        1.2,
+        7.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 12,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1000,
+      "guard": 1,
+      "peak_mm": 88.79959869384766,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 13,
+      "recipe": [
+        1.2,
+        7.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 13,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1010,
+      "guard": 1,
+      "peak_mm": 88.82405090332031,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 14,
+      "recipe": [
+        1.2,
+        7.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 14,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1030,
+      "guard": 8,
+      "peak_mm": 88.42201232910156,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 15,
+      "recipe": [
+        1.2,
+        7.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 15,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 88.58631896972656,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 16,
+      "recipe": [
+        1.2,
+        7.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 16,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1000,
+      "guard": 1,
+      "peak_mm": 88.8033218383789,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 17,
+      "recipe": [
+        1.2,
+        7.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 17,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1010,
+      "guard": 1,
+      "peak_mm": 88.84635925292969,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 18,
+      "recipe": [
+        1.35,
+        4.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 18,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1240,
+      "guard": 1,
+      "peak_mm": 84.43610382080078,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 19,
+      "recipe": [
+        1.35,
+        4.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 19,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 84.07112884521484,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 20,
+      "recipe": [
+        1.35,
+        4.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 20,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 970,
+      "guard": 1,
+      "peak_mm": 85.92041015625,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 21,
+      "recipe": [
+        1.35,
+        4.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 21,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1080,
+      "guard": 35,
+      "peak_mm": 85.42240905761719,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 22,
+      "recipe": [
+        1.35,
+        4.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 22,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 84.44171905517578,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 23,
+      "recipe": [
+        1.35,
+        4.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 23,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 84.07572174072266,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 24,
+      "recipe": [
+        1.35,
+        4.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 24,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 970,
+      "guard": 1,
+      "peak_mm": 85.91024780273438,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 25,
+      "recipe": [
+        1.35,
+        4.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 25,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1070,
+      "guard": 2,
+      "peak_mm": 85.43036651611328,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 26,
+      "recipe": [
+        1.35,
+        7.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 26,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1090,
+      "guard": 1,
+      "peak_mm": 88.07951354980469,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 27,
+      "recipe": [
+        1.35,
+        7.0,
+        45.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 27,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 88.73027801513672,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 28,
+      "recipe": [
+        1.35,
+        7.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 28,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1000,
+      "guard": 1,
+      "peak_mm": 88.33545684814453,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 29,
+      "recipe": [
+        1.35,
+        7.0,
+        45.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 29,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1000,
+      "guard": 1,
+      "peak_mm": 88.89167022705078,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 30,
+      "recipe": [
+        1.35,
+        7.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": true,
+      "case": 30,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 980,
+      "guard": 1,
+      "peak_mm": 88.09896087646484,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 31,
+      "recipe": [
+        1.35,
+        7.0,
+        65.0,
+        -12.0
+      ],
+      "bounded": false,
+      "case": 31,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": null,
+      "guard": 0,
+      "peak_mm": 88.74872589111328,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 32,
+      "recipe": [
+        1.35,
+        7.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": true,
+      "case": 32,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1000,
+      "guard": 1,
+      "peak_mm": 88.3470458984375,
+      "controlled_high_ms": 0
+    },
+    {
+      "lane": 33,
+      "recipe": [
+        1.35,
+        7.0,
+        65.0,
+        -20.0
+      ],
+      "bounded": false,
+      "case": 33,
+      "stand_ms": 0,
+      "stand_start_ms": null,
+      "first_guard_ms": 1000,
+      "guard": 1,
+      "peak_mm": 88.88903045654297,
+      "controlled_high_ms": 0
+    }
+  ],
+  "best": {
+    "lane": 0,
+    "recipe": [
+      1.2,
+      11.0,
+      65.0,
+      -12.0
+    ],
+    "bounded": true,
+    "case": 0,
+    "stand_ms": 4090,
+    "stand_start_ms": 2400,
+    "first_guard_ms": null,
+    "guard": 0,
+    "peak_mm": 152.94679260253906,
+    "controlled_high_ms": 4820
+  },
+  "branch_ms": 830
+}

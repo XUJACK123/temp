@@ -1,0 +1,538 @@
+{
+  "seat_0": {
+    "base": {
+      "n": 108,
+      "s1": 12,
+      "s3": 12,
+      "s10": 12,
+      "added10": 0,
+      "lost10": 0,
+      "paired_difference_CI": [
+        0.0,
+        0.0
+      ],
+      "guard": 93,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2495.0,
+      "max_interval_excursion_m": 0.16801686584949493,
+      "stages": {
+        "loaded_ascent": 40,
+        "high_to_stand": 56,
+        "held_10s": 12
+      }
+    },
+    "repeat": {
+      "n": 108,
+      "s1": 8,
+      "s3": 8,
+      "s10": 8,
+      "added10": 4,
+      "lost10": 8,
+      "paired_difference_CI": [
+        -0.10185185185185185,
+        0.027777777777777776
+      ],
+      "guard": 95,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2490.0,
+      "max_interval_excursion_m": 0.16807274520397186,
+      "stages": {
+        "loaded_ascent": 41,
+        "high_to_stand": 59,
+        "held_10s": 8
+      }
+    },
+    "reference": {
+      "n": 108,
+      "s1": 39,
+      "s3": 39,
+      "s10": 39,
+      "added10": 28,
+      "lost10": 1,
+      "paired_difference_CI": [
+        0.16666666666666666,
+        0.3425925925925926
+      ],
+      "guard": 64,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2440.0,
+      "max_interval_excursion_m": 0.1654886156320572,
+      "stages": {
+        "loaded_ascent": 25,
+        "high_to_stand": 44,
+        "held_10s": 39
+      }
+    },
+    "reference_repeat": {
+      "n": 108,
+      "s1": 38,
+      "s3": 38,
+      "s10": 38,
+      "added10": 28,
+      "lost10": 2,
+      "paired_difference_CI": [
+        0.1574074074074074,
+        0.3333333333333333
+      ],
+      "guard": 66,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2425.0,
+      "max_interval_excursion_m": 0.16440987586975098,
+      "stages": {
+        "loaded_ascent": 27,
+        "high_to_stand": 43,
+        "held_10s": 38
+      }
+    },
+    "right": {
+      "n": 108,
+      "s1": 38,
+      "s3": 38,
+      "s10": 38,
+      "added10": 31,
+      "lost10": 5,
+      "paired_difference_CI": [
+        0.14814814814814814,
+        0.3425925925925926
+      ],
+      "guard": 68,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2450.0,
+      "max_interval_excursion_m": 0.16823133826255798,
+      "stages": {
+        "loaded_ascent": 27,
+        "high_to_stand": 43,
+        "held_10s": 38
+      }
+    },
+    "gated_right": {
+      "n": 108,
+      "s1": 44,
+      "s3": 44,
+      "s10": 44,
+      "added10": 34,
+      "lost10": 2,
+      "paired_difference_CI": [
+        0.2037037037037037,
+        0.3888888888888889
+      ],
+      "guard": 61,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2420.0,
+      "max_interval_excursion_m": 0.16128209233283997,
+      "stages": {
+        "loaded_ascent": 21,
+        "high_to_stand": 43,
+        "held_10s": 44
+      }
+    }
+  },
+  "seat_1": {
+    "base": {
+      "n": 108,
+      "s1": 10,
+      "s3": 10,
+      "s10": 10,
+      "added10": 0,
+      "lost10": 0,
+      "paired_difference_CI": [
+        0.0,
+        0.0
+      ],
+      "guard": 95,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2490.0,
+      "max_interval_excursion_m": 0.1429787576198578,
+      "stages": {
+        "loaded_ascent": 46,
+        "high_to_stand": 52,
+        "held_10s": 10
+      }
+    },
+    "repeat": {
+      "n": 108,
+      "s1": 12,
+      "s3": 12,
+      "s10": 12,
+      "added10": 4,
+      "lost10": 2,
+      "paired_difference_CI": [
+        -0.027777777777777776,
+        0.06481481481481481
+      ],
+      "guard": 92,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2490.0,
+      "max_interval_excursion_m": 0.15861962735652924,
+      "stages": {
+        "loaded_ascent": 42,
+        "high_to_stand": 54,
+        "held_10s": 12
+      }
+    },
+    "reference": {
+      "n": 108,
+      "s1": 33,
+      "s3": 33,
+      "s10": 33,
+      "added10": 26,
+      "lost10": 3,
+      "paired_difference_CI": [
+        0.12962962962962962,
+        0.2962962962962963
+      ],
+      "guard": 70,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2440.0,
+      "max_interval_excursion_m": 0.15288472175598145,
+      "stages": {
+        "loaded_ascent": 26,
+        "high_to_stand": 49,
+        "held_10s": 33
+      }
+    },
+    "reference_repeat": {
+      "n": 108,
+      "s1": 37,
+      "s3": 37,
+      "s10": 37,
+      "added10": 28,
+      "lost10": 1,
+      "paired_difference_CI": [
+        0.16666666666666666,
+        0.3333333333333333
+      ],
+      "guard": 65,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2440.0,
+      "max_interval_excursion_m": 0.15970852971076965,
+      "stages": {
+        "loaded_ascent": 26,
+        "high_to_stand": 45,
+        "held_10s": 37
+      }
+    },
+    "right": {
+      "n": 108,
+      "s1": 45,
+      "s3": 45,
+      "s10": 45,
+      "added10": 38,
+      "lost10": 3,
+      "paired_difference_CI": [
+        0.23148148148148148,
+        0.42592592592592593
+      ],
+      "guard": 60,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2430.0,
+      "max_interval_excursion_m": 0.16082626581192017,
+      "stages": {
+        "loaded_ascent": 23,
+        "high_to_stand": 40,
+        "held_10s": 45
+      }
+    },
+    "gated_right": {
+      "n": 108,
+      "s1": 33,
+      "s3": 33,
+      "s10": 33,
+      "added10": 24,
+      "lost10": 1,
+      "paired_difference_CI": [
+        0.1388888888888889,
+        0.2962962962962963
+      ],
+      "guard": 71,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2440.0,
+      "max_interval_excursion_m": 0.1572895646095276,
+      "stages": {
+        "loaded_ascent": 26,
+        "high_to_stand": 49,
+        "held_10s": 33
+      }
+    }
+  },
+  "seat_2": {
+    "base": {
+      "n": 108,
+      "s1": 15,
+      "s3": 15,
+      "s10": 15,
+      "added10": 0,
+      "lost10": 0,
+      "paired_difference_CI": [
+        0.0,
+        0.0
+      ],
+      "guard": 87,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2490.0,
+      "max_interval_excursion_m": 0.15301334857940674,
+      "stages": {
+        "loaded_ascent": 50,
+        "high_to_stand": 43,
+        "held_10s": 15
+      }
+    },
+    "repeat": {
+      "n": 108,
+      "s1": 12,
+      "s3": 12,
+      "s10": 12,
+      "added10": 4,
+      "lost10": 7,
+      "paired_difference_CI": [
+        -0.09259259259259259,
+        0.027777777777777776
+      ],
+      "guard": 91,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2505.0,
+      "max_interval_excursion_m": 0.17504407465457916,
+      "stages": {
+        "loaded_ascent": 50,
+        "high_to_stand": 46,
+        "held_10s": 12
+      }
+    },
+    "reference": {
+      "n": 108,
+      "s1": 37,
+      "s3": 37,
+      "s10": 37,
+      "added10": 27,
+      "lost10": 5,
+      "paired_difference_CI": [
+        0.1111111111111111,
+        0.2962962962962963
+      ],
+      "guard": 61,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2480.0,
+      "max_interval_excursion_m": 0.16284991800785065,
+      "stages": {
+        "loaded_ascent": 41,
+        "high_to_stand": 30,
+        "held_10s": 37
+      }
+    },
+    "reference_repeat": {
+      "n": 108,
+      "s1": 36,
+      "s3": 36,
+      "s10": 36,
+      "added10": 24,
+      "lost10": 3,
+      "paired_difference_CI": [
+        0.1111111111111111,
+        0.28703703703703703
+      ],
+      "guard": 63,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2480.0,
+      "max_interval_excursion_m": 0.14755479991436005,
+      "stages": {
+        "loaded_ascent": 40,
+        "high_to_stand": 32,
+        "held_10s": 36
+      }
+    },
+    "right": {
+      "n": 108,
+      "s1": 46,
+      "s3": 46,
+      "s10": 46,
+      "added10": 39,
+      "lost10": 8,
+      "paired_difference_CI": [
+        0.17592592592592593,
+        0.39814814814814814
+      ],
+      "guard": 59,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2485.0,
+      "max_interval_excursion_m": 0.15063120424747467,
+      "stages": {
+        "loaded_ascent": 34,
+        "high_to_stand": 28,
+        "held_10s": 46
+      }
+    },
+    "gated_right": {
+      "n": 108,
+      "s1": 48,
+      "s3": 48,
+      "s10": 48,
+      "added10": 39,
+      "lost10": 6,
+      "paired_difference_CI": [
+        0.19444444444444445,
+        0.4074074074074074
+      ],
+      "guard": 58,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2470.0,
+      "max_interval_excursion_m": 0.17504331469535828,
+      "stages": {
+        "loaded_ascent": 31,
+        "high_to_stand": 29,
+        "held_10s": 48
+      }
+    }
+  },
+  "balanced_mix": {
+    "base": {
+      "n": 324,
+      "s1": 37,
+      "s3": 37,
+      "s10": 37,
+      "added10": 0,
+      "lost10": 0,
+      "paired_difference_CI": [
+        0.0,
+        0.0
+      ],
+      "guard": 275,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2490.0,
+      "max_interval_excursion_m": 0.16801686584949493,
+      "stages": {
+        "loaded_ascent": 136,
+        "high_to_stand": 151,
+        "held_10s": 37
+      }
+    },
+    "repeat": {
+      "n": 324,
+      "s1": 32,
+      "s3": 32,
+      "s10": 32,
+      "added10": 12,
+      "lost10": 17,
+      "paired_difference_CI": [
+        -0.046296296296296294,
+        0.018518518518518517
+      ],
+      "guard": 278,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2490.0,
+      "max_interval_excursion_m": 0.17504407465457916,
+      "stages": {
+        "loaded_ascent": 133,
+        "high_to_stand": 159,
+        "held_10s": 32
+      }
+    },
+    "reference": {
+      "n": 324,
+      "s1": 109,
+      "s3": 109,
+      "s10": 109,
+      "added10": 81,
+      "lost10": 9,
+      "paired_difference_CI": [
+        0.17276234567901236,
+        0.27469135802469136
+      ],
+      "guard": 195,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2450.0,
+      "max_interval_excursion_m": 0.1654886156320572,
+      "stages": {
+        "loaded_ascent": 92,
+        "high_to_stand": 123,
+        "held_10s": 109
+      }
+    },
+    "reference_repeat": {
+      "n": 324,
+      "s1": 111,
+      "s3": 111,
+      "s10": 111,
+      "added10": 80,
+      "lost10": 6,
+      "paired_difference_CI": [
+        0.17592592592592593,
+        0.2777777777777778
+      ],
+      "guard": 194,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2450.0,
+      "max_interval_excursion_m": 0.16440987586975098,
+      "stages": {
+        "loaded_ascent": 93,
+        "high_to_stand": 120,
+        "held_10s": 111
+      }
+    },
+    "right": {
+      "n": 324,
+      "s1": 129,
+      "s3": 129,
+      "s10": 129,
+      "added10": 108,
+      "lost10": 16,
+      "paired_difference_CI": [
+        0.2222222222222222,
+        0.3425925925925926
+      ],
+      "guard": 187,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2460.0,
+      "max_interval_excursion_m": 0.16823133826255798,
+      "stages": {
+        "loaded_ascent": 84,
+        "high_to_stand": 111,
+        "held_10s": 129
+      }
+    },
+    "gated_right": {
+      "n": 324,
+      "s1": 125,
+      "s3": 125,
+      "s10": 125,
+      "added10": 97,
+      "lost10": 9,
+      "paired_difference_CI": [
+        0.21604938271604937,
+        0.3271604938271605
+      ],
+      "guard": 190,
+      "pressure": 0,
+      "guard_after_hold": 0,
+      "first_entry_of_long_standers_median_ms": 2460.0,
+      "max_interval_excursion_m": 0.17504331469535828,
+      "stages": {
+        "loaded_ascent": 78,
+        "high_to_stand": 121,
+        "held_10s": 125
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "case7_sha256": "eed4a8cf9226042e156ac5c5f5a13f3c3807a5e71074d8a6c60c723de0a628c6",
+  "training_horizon_ms": 6000,
+  "wall_minutes": 12,
+  "update_budget": 5
+}

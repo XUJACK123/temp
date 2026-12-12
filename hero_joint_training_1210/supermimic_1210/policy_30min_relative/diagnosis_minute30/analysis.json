@@ -1,0 +1,357 @@
+{
+  "full_seated": {
+    "parent": {
+      "n": 72,
+      "attempted_low": 41,
+      "attempted_high": 9,
+      "low100": 17,
+      "max_low": 150,
+      "high120": 0,
+      "high_max": 30,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "1": 56,
+        "8": 4,
+        "40": 1,
+        "4": 2,
+        "33": 1,
+        "32": 5,
+        "0": 2,
+        "2": 1
+      },
+      "reward": 0.020483552064332698,
+      "term": -0.028915937239718106,
+      "reward_parts": {
+        "light_wheel_load": 0.009428509496501647,
+        "loaded_height": 0.0380748547294287,
+        "finish_height": 0.00035148639623609296,
+        "high_hold": 0.003045971423287281,
+        "tilt": -0.0007975860658449266,
+        "contact_or_load_loss": -0.0003744866111882554,
+        "fast_ascent": -0.00032926015420444956
+      }
+    },
+    "repeat": {
+      "n": 72,
+      "attempted_low": 42,
+      "attempted_high": 7,
+      "low100": 16,
+      "max_low": 150,
+      "high120": 0,
+      "high_max": 10,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "1": 56,
+        "32": 4,
+        "8": 6,
+        "33": 1,
+        "40": 2,
+        "0": 1,
+        "9": 1,
+        "2": 1
+      },
+      "reward": 0.016889064132960305,
+      "term": -0.02934572931068639,
+      "reward_parts": {
+        "light_wheel_load": 0.009028128752510788,
+        "loaded_height": 0.036787645897776305,
+        "finish_height": 2.635436478865611e-05,
+        "high_hold": 0.0017544597014623126,
+        "tilt": -0.0007038648085426757,
+        "contact_or_load_loss": -0.0003378955448170018,
+        "fast_ascent": -0.0003200350751523868
+      }
+    },
+    "minute_05": {
+      "n": 72,
+      "attempted_low": 1,
+      "attempted_high": 0,
+      "low100": 0,
+      "max_low": 10,
+      "high120": 0,
+      "high_max": 0,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "8": 49,
+        "10": 21,
+        "32": 2
+      },
+      "reward": -0.03386260848492384,
+      "term": -0.03414968313235375,
+      "reward_parts": {
+        "light_wheel_load": 5.0968354723105826e-05,
+        "loaded_height": 0.00023610628623929288,
+        "finish_height": 0.0,
+        "high_hold": 0.0,
+        "tilt": 0.0,
+        "contact_or_load_loss": 0.0,
+        "fast_ascent": 0.0
+      }
+    },
+    "minute_10": {
+      "n": 72,
+      "attempted_low": 12,
+      "attempted_high": 5,
+      "low100": 0,
+      "max_low": 90,
+      "high120": 0,
+      "high_max": 30,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "8": 47,
+        "10": 22,
+        "1": 3
+      },
+      "reward": -0.023492704533661406,
+      "term": -0.033740040535728134,
+      "reward_parts": {
+        "light_wheel_load": 0.0010186637090454395,
+        "loaded_height": 0.008474889311603166,
+        "finish_height": 3.128751187533554e-05,
+        "high_hold": 0.0011635482207768494,
+        "tilt": -7.676184587050254e-05,
+        "contact_or_load_loss": -8.041561068239389e-05,
+        "fast_ascent": -0.0002838752275284604
+      }
+    },
+    "minute_15": {
+      "n": 72,
+      "attempted_low": 3,
+      "attempted_high": 1,
+      "low100": 0,
+      "max_low": 60,
+      "high120": 0,
+      "high_max": 20,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "8": 38,
+        "10": 32,
+        "1": 2
+      },
+      "reward": -0.03218653397117224,
+      "term": -0.034247104414842196,
+      "reward_parts": {
+        "light_wheel_load": 0.00018840165850835748,
+        "loaded_height": 0.0019955049889783063,
+        "finish_height": 6.17921250523068e-06,
+        "high_hold": 0.00032533665135916736,
+        "tilt": -6.948819726757292e-05,
+        "contact_or_load_loss": -0.00017531331428067965,
+        "fast_ascent": -0.00021005049913785316
+      }
+    },
+    "minute_20": {
+      "n": 72,
+      "attempted_low": 15,
+      "attempted_high": 5,
+      "low100": 0,
+      "max_low": 70,
+      "high120": 0,
+      "high_max": 20,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "10": 13,
+        "8": 55,
+        "1": 2,
+        "40": 1,
+        "32": 1
+      },
+      "reward": -0.0211081743085136,
+      "term": -0.033557323842412896,
+      "reward_parts": {
+        "light_wheel_load": 0.0012196206264181659,
+        "loaded_height": 0.011267872617786957,
+        "finish_height": 0.00010101692355925075,
+        "high_hold": 0.0010597152738935417,
+        "tilt": -0.0002539672916302354,
+        "contact_or_load_loss": -0.0005922489379170454,
+        "fast_ascent": -0.00035285997243287664
+      }
+    },
+    "minute_25": {
+      "n": 72,
+      "attempted_low": 40,
+      "attempted_high": 11,
+      "low100": 0,
+      "max_low": 60,
+      "high120": 0,
+      "high_max": 10,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "8": 54,
+        "32": 4,
+        "10": 4,
+        "4": 6,
+        "1": 2,
+        "40": 2
+      },
+      "reward": 0.0016481481337298949,
+      "term": -0.03265467304218975,
+      "reward_parts": {
+        "light_wheel_load": 0.0033863339776871726,
+        "loaded_height": 0.031998531634194985,
+        "finish_height": 4.8078210309338625e-05,
+        "high_hold": 0.0013412323638072445,
+        "tilt": -0.0005585736710397921,
+        "contact_or_load_loss": -0.0011785047507954813,
+        "fast_ascent": -0.0007342767660500411
+      }
+    },
+    "minute_30": {
+      "n": 72,
+      "attempted_low": 52,
+      "attempted_high": 16,
+      "low100": 0,
+      "max_low": 80,
+      "high120": 0,
+      "high_max": 30,
+      "repeat_stand": 0,
+      "guard_counts": {
+        "8": 49,
+        "32": 11,
+        "4": 5,
+        "40": 5,
+        "1": 2
+      },
+      "reward": 0.015106853899649449,
+      "term": -0.03259380392005874,
+      "reward_parts": {
+        "light_wheel_load": 0.004890846435349279,
+        "loaded_height": 0.043475751399657585,
+        "finish_height": 0.00013478165540921813,
+        "high_hold": 0.0023761938096463885,
+        "tilt": -0.0006748195211861861,
+        "contact_or_load_loss": -0.0014151605527230357,
+        "fast_ascent": -0.0010869353849961448
+      }
+    }
+  },
+  "paired_low_start": [
+    {
+      "seed": 502251,
+      "pairs": 13,
+      "true_80ms": [
+        0.08222102373838425,
+        0.08914445340633392
+      ],
+      "wm_same_actions_80ms": [
+        0.06693356484174728,
+        0.12041283398866653
+      ],
+      "wm_closed_loop_80ms": [
+        0.06812258064746857,
+        0.1279277801513672
+      ],
+      "cmp_decisive": 12,
+      "cmp_agree": 10,
+      "wm_prefers_30_warp_prefers_103": 2,
+      "warp_prefers_30": 9,
+      "warp_prefers_103": 3,
+      "early_loss_rate": [
+        1.0,
+        0.23076924681663513
+      ],
+      "low_100ms_rate": [
+        0.0,
+        0.38461539149284363
+      ],
+      "high_120ms_rate": [
+        0.0,
+        0.0
+      ],
+      "reward_parts_80ms": {
+        "light_wheel_load": [
+          0.007145965471863747,
+          0.009359386749565601
+        ],
+        "loaded_height": [
+          0.07263624668121338,
+          0.08140577375888824
+        ],
+        "finish_height": [
+          0.00014699625899083912,
+          0.0004172422341071069
+        ],
+        "high_hold": [
+          0.0054861679673194885,
+          0.011356450617313385
+        ],
+        "tilt": [
+          -0.0018398275133222342,
+          -0.002806332428008318
+        ],
+        "contact_or_load_loss": [
+          -0.0005081038689240813,
+          -3.940642636734992e-05
+        ],
+        "fast_ascent": [
+          -0.0008464198908768594,
+          -0.001447838731110096
+        ]
+      }
+    },
+    {
+      "seed": 502257,
+      "pairs": 9,
+      "true_80ms": [
+        0.05771545693278313,
+        0.0767376720905304
+      ],
+      "wm_same_actions_80ms": [
+        0.046196307986974716,
+        0.11385004967451096
+      ],
+      "wm_closed_loop_80ms": [
+        0.0453193336725235,
+        0.116422638297081
+      ],
+      "cmp_decisive": 5,
+      "cmp_agree": 4,
+      "wm_prefers_30_warp_prefers_103": 1,
+      "warp_prefers_30": 4,
+      "warp_prefers_103": 1,
+      "early_loss_rate": [
+        0.8888888955116272,
+        0.3333333432674408
+      ],
+      "low_100ms_rate": [
+        0.0,
+        0.4444444477558136
+      ],
+      "high_120ms_rate": [
+        0.0,
+        0.0
+      ],
+      "reward_parts_80ms": {
+        "light_wheel_load": [
+          0.006247879471629858,
+          0.00889795832335949
+        ],
+        "loaded_height": [
+          0.054514747112989426,
+          0.06894508004188538
+        ],
+        "finish_height": [
+          0.0001022404248942621,
+          0.00015816328232176602
+        ],
+        "high_hold": [
+          0.0026245974004268646,
+          0.005912821274250746
+        ],
+        "tilt": [
+          -0.0008379087084904313,
+          -0.002264228882268071
+        ],
+        "contact_or_load_loss": [
+          -0.0005027642473578453,
+          0.0
+        ],
+        "fast_ascent": [
+          0.0,
+          -0.000478786532767117
+        ]
+      }
+    }
+  ]
+}

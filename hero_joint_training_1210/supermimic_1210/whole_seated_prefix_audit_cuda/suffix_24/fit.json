@@ -1,0 +1,238 @@
+{
+  "records": [
+    {
+      "minute": 1,
+      "boundary_ms": 2250,
+      "student_ms": 610,
+      "rescue_lags": [
+        0,
+        1,
+        3,
+        6,
+        12,
+        24
+      ],
+      "updates": 5381
+    },
+    {
+      "minute": 2,
+      "boundary_ms": 2250,
+      "student_ms": 200,
+      "rescue_lags": [
+        0,
+        1,
+        3,
+        6,
+        12
+      ],
+      "updates": 6388,
+      "reviews": [
+        {
+          "teacher": {
+            "lane": 1,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "capture_ms": 860,
+            "settled_ms": null,
+            "reanchored": false,
+            "case": 24,
+            "stand_ms": 2010,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 5340,
+            "guard": 1,
+            "peak_mm": 154.55657958984375,
+            "controlled_high_ms": 2870
+          },
+          "suffix_ms": {
+            "2250": 250,
+            "1750": 40,
+            "1250": 0,
+            "980": 0,
+            "850": 0
+          }
+        },
+        {
+          "teacher": {
+            "lane": 1,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "capture_ms": 860,
+            "settled_ms": null,
+            "reanchored": false,
+            "case": 24,
+            "stand_ms": 2090,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 5510,
+            "guard": 1,
+            "peak_mm": 154.62210083007812,
+            "controlled_high_ms": 2940
+          },
+          "suffix_ms": {
+            "2250": 240,
+            "1750": 40,
+            "1250": 0,
+            "980": 0,
+            "850": 0
+          }
+        },
+        {
+          "teacher": {
+            "lane": 1,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "capture_ms": 860,
+            "settled_ms": null,
+            "reanchored": false,
+            "case": 24,
+            "stand_ms": 2070,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 4750,
+            "guard": 1,
+            "peak_mm": 154.5263671875,
+            "controlled_high_ms": 2930
+          },
+          "suffix_ms": {
+            "2250": 250,
+            "1750": 40,
+            "1250": 0,
+            "980": 0,
+            "850": 0
+          }
+        }
+      ]
+    },
+    {
+      "minute": 3,
+      "boundary_ms": 2250,
+      "student_ms": 240,
+      "rescue_lags": [
+        0,
+        1,
+        3,
+        6,
+        12,
+        24
+      ],
+      "updates": 5733
+    },
+    {
+      "minute": 4,
+      "boundary_ms": 2250,
+      "student_ms": 850,
+      "rescue_lags": [
+        0,
+        1,
+        3,
+        6,
+        12,
+        24
+      ],
+      "updates": 5518
+    },
+    {
+      "minute": 5,
+      "boundary_ms": 2250,
+      "student_ms": 1470,
+      "rescue_lags": [],
+      "updates": 5091,
+      "reviews": [
+        {
+          "teacher": {
+            "lane": 1,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "capture_ms": 860,
+            "settled_ms": null,
+            "reanchored": false,
+            "case": 24,
+            "stand_ms": 2040,
+            "stand_start_ms": 2240,
+            "first_guard_ms": 4710,
+            "guard": 1,
+            "peak_mm": 154.54444885253906,
+            "controlled_high_ms": 2900
+          },
+          "suffix_ms": {
+            "2250": 1670,
+            "1750": 20,
+            "1250": 0,
+            "980": 0,
+            "850": 0
+          }
+        },
+        {
+          "teacher": {
+            "lane": 1,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "capture_ms": 860,
+            "settled_ms": null,
+            "reanchored": false,
+            "case": 24,
+            "stand_ms": 2060,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 5410,
+            "guard": 8,
+            "peak_mm": 154.61048889160156,
+            "controlled_high_ms": 2910
+          },
+          "suffix_ms": {
+            "2250": 1780,
+            "1750": 20,
+            "1250": 0,
+            "980": 0,
+            "850": 0
+          }
+        },
+        {
+          "teacher": {
+            "lane": 1,
+            "settings": [
+              "track",
+              0.35,
+              -0.16,
+              false
+            ],
+            "capture_ms": 860,
+            "settled_ms": null,
+            "reanchored": false,
+            "case": 24,
+            "stand_ms": 2100,
+            "stand_start_ms": 2250,
+            "first_guard_ms": 4780,
+            "guard": 1,
+            "peak_mm": 154.5362548828125,
+            "controlled_high_ms": 2960
+          },
+          "suffix_ms": {
+            "2250": 1840,
+            "1750": 20,
+            "1250": 0,
+            "980": 0,
+            "850": 0
+          }
+        }
+      ]
+    }
+  ]
+}

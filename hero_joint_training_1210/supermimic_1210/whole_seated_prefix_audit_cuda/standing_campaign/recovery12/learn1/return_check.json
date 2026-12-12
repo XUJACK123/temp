@@ -1,0 +1,20 @@
+[
+  {
+    "name": "step1",
+    "trajectories": 2048,
+    "s1": 159,
+    "stable_min": 1.7289404867844655,
+    "failed_max": -0.20441020965278148,
+    "mismatch_ms": 0,
+    "used_for_reference": 65
+  },
+  {
+    "name": "step2",
+    "trajectories": 2048,
+    "s1": 130,
+    "stable_min": 1.2601524874653667,
+    "failed_max": -0.18492393079604952,
+    "mismatch_ms": 0,
+    "used_for_reference": 48
+  }
+]

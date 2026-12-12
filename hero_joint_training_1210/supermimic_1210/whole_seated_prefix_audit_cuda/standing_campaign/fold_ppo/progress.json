@@ -1,0 +1,37 @@
+[
+  {
+    "update": 1,
+    "seconds": 147.550351122,
+    "steps": 771,
+    "selected": 33,
+    "return_mean": -0.37825366854667664
+  },
+  {
+    "update": 2,
+    "seconds": 204.58113204400001,
+    "steps": 252,
+    "selected": 33,
+    "return_mean": -0.27465635538101196
+  },
+  {
+    "update": 3,
+    "seconds": 596.041794074,
+    "steps": 1500,
+    "selected": 32,
+    "return_mean": 0.11089694499969482
+  },
+  {
+    "update": 4,
+    "seconds": 990.1456227909999,
+    "steps": 1500,
+    "selected": 30,
+    "return_mean": 0.15606184303760529
+  },
+  {
+    "update": 5,
+    "seconds": 1069.794105263,
+    "steps": 288,
+    "selected": 32,
+    "return_mean": -0.29193246364593506
+  }
+]

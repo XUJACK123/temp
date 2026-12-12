@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 515013,
+    "reset": 12,
+    "lane": 7,
+    "seat": 1,
+    "route": 1,
+    "first_ms": null,
+    "strict_ms": 0,
+    "bounded_ms": 0,
+    "recovered": false,
+    "standing_intervals_ms": [],
+    "max_excursion_m": 0.0,
+    "guard": 4,
+    "stage": "high_to_stand",
+    "after_entry_max_m": null,
+    "first_guard_ms": 2410,
+    "terminal_body_contact": false,
+    "terminal_tilt_rad": 0.7273955345153809,
+    "last_height_mm": 1.001805067062378,
+    "last_upright": false,
+    "last_belly_contact": false,
+    "balance_enabled_ms": null
+  },
+  {
+    "seed": 515013,
+    "reset": 12,
+    "lane": 24,
+    "seat": 0,
+    "route": 0,
+    "first_ms": 2230,
+    "strict_ms": 520,
+    "bounded_ms": 520,
+    "recovered": true,
+    "standing_intervals_ms": [
+      [
+        2230,
+        2750
+      ],
+      [
+        2800,
+        2840
+      ]
+    ],
+    "max_excursion_m": 0.05033531412482262,
+    "guard": 32,
+    "stage": "standing_hold",
+    "after_entry_max_m": 0.12494853883981705,
+    "first_guard_ms": 3260,
+    "terminal_body_contact": true,
+    "terminal_tilt_rad": 0.08142901957035065,
+    "last_height_mm": -3.5380868911743164,
+    "last_upright": false,
+    "last_belly_contact": true,
+    "balance_enabled_ms": 2220
+  }
+]

@@ -1,0 +1,90 @@
+{
+  "base": {
+    "n": 252,
+    "s1": 11,
+    "s3": 0,
+    "s10": 0,
+    "guard": 232,
+    "added": 0,
+    "lost": 0,
+    "pressure": 0,
+    "belly": 176
+  },
+  "repeat": {
+    "n": 252,
+    "s1": 11,
+    "s3": 0,
+    "s10": 0,
+    "guard": 235,
+    "added": 7,
+    "lost": 7,
+    "pressure": 0,
+    "belly": 174
+  },
+  "allow_all": {
+    "n": 252,
+    "s1": 20,
+    "s3": 0,
+    "s10": 0,
+    "guard": 218,
+    "added": 16,
+    "lost": 7,
+    "pressure": 0,
+    "belly": 171
+  },
+  "route1": {
+    "n": 252,
+    "s1": 32,
+    "s3": 0,
+    "s10": 0,
+    "guard": 212,
+    "added": 29,
+    "lost": 8,
+    "pressure": 0,
+    "belly": 169
+  },
+  "route1_fold_off": {
+    "n": 252,
+    "s1": 33,
+    "s3": 0,
+    "s10": 0,
+    "guard": 212,
+    "added": 29,
+    "lost": 7,
+    "pressure": 0,
+    "belly": 169
+  },
+  "route1_fold_on": {
+    "n": 252,
+    "s1": 30,
+    "s3": 0,
+    "s10": 0,
+    "guard": 211,
+    "added": 30,
+    "lost": 11,
+    "pressure": 0,
+    "belly": 127
+  },
+  "route1_no_ascent": {
+    "n": 252,
+    "s1": 12,
+    "s3": 0,
+    "s10": 0,
+    "guard": 225,
+    "added": 9,
+    "lost": 8,
+    "pressure": 0,
+    "belly": 174
+  },
+  "route0": {
+    "n": 252,
+    "s1": 9,
+    "s3": 0,
+    "s10": 0,
+    "guard": 244,
+    "added": 8,
+    "lost": 10,
+    "pressure": 0,
+    "belly": 137
+  }
+}

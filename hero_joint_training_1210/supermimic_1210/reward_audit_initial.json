@@ -1,0 +1,561 @@
+{
+  "passed": false,
+  "checks": {
+    "rising_beats_low_hold": true,
+    "excessive_tilt_costs": true,
+    "retention_beats_airborne": true,
+    "recapture_beats_loss": true,
+    "no_reward_for_sitting": true,
+    "step_hold_cap": true
+  },
+  "canonical": {
+    "seated": {
+      "components": {
+        "light_wheel_load": 0.0,
+        "loaded_height": 0.0,
+        "finish_height": 0.0,
+        "high_hold": 0.0,
+        "tilt": 0.0,
+        "contact_or_load_loss": 0.0,
+        "fast_ascent": 0.0
+      },
+      "terminal": 0.0,
+      "total": 0.0,
+      "maximum_hold_step": 0.0
+    },
+    "low_hold": {
+      "components": {
+        "light_wheel_load": 0.029480643570423126,
+        "loaded_height": 0.03678473085165024,
+        "finish_height": 0.0,
+        "high_hold": 0.0,
+        "tilt": 0.0,
+        "contact_or_load_loss": 0.0,
+        "fast_ascent": 0.0
+      },
+      "terminal": 0.0,
+      "total": 0.06626537442207336,
+      "maximum_hold_step": 0.0
+    },
+    "stable_rise": {
+      "components": {
+        "light_wheel_load": 0.028832104057073593,
+        "loaded_height": 0.11787576228380203,
+        "finish_height": 0.03141734376549721,
+        "high_hold": 0.23215730488300323,
+        "tilt": 0.0,
+        "contact_or_load_loss": 0.0,
+        "fast_ascent": -0.00021094243857078254
+      },
+      "terminal": 0.0,
+      "total": 0.41007155179977417,
+      "maximum_hold_step": 0.009999999776482582
+    },
+    "tilted_rise": {
+      "components": {
+        "light_wheel_load": 0.028832104057073593,
+        "loaded_height": 0.11787576228380203,
+        "finish_height": 0.01134568452835083,
+        "high_hold": 0.09715873748064041,
+        "tilt": -0.2742736041545868,
+        "contact_or_load_loss": 0.0,
+        "fast_ascent": -0.00021094243857078254
+      },
+      "terminal": 0.0,
+      "total": -0.01927226036787033,
+      "maximum_hold_step": 0.004999999888241291
+    },
+    "lost_wheel": {
+      "components": {
+        "light_wheel_load": 0.028832104057073593,
+        "loaded_height": 0.11787576228380203,
+        "finish_height": 0.00825781375169754,
+        "high_hold": 0.02672121301293373,
+        "tilt": 0.0,
+        "contact_or_load_loss": -0.016929442062973976,
+        "fast_ascent": -0.00021094243857078254
+      },
+      "terminal": 0.0,
+      "total": 0.16454648971557617,
+      "maximum_hold_step": 0.004999999888241291
+    },
+    "recaptured": {
+      "components": {
+        "light_wheel_load": 0.028832104057073593,
+        "loaded_height": 0.11787576228380203,
+        "finish_height": 0.030987273901700974,
+        "high_hold": 0.24297116696834564,
+        "tilt": 0.0,
+        "contact_or_load_loss": -0.016929442062973976,
+        "fast_ascent": -0.002986954292282462
+      },
+      "terminal": 0.0,
+      "total": 0.40074992179870605,
+      "maximum_hold_step": 0.009999999776482582
+    },
+    "airborne_spike": {
+      "components": {
+        "light_wheel_load": 0.028832104057073593,
+        "loaded_height": 0.11787576228380203,
+        "finish_height": 0.004457891918718815,
+        "high_hold": 0.01722140610218048,
+        "tilt": 0.0,
+        "contact_or_load_loss": -0.1342761367559433,
+        "fast_ascent": -0.0029608034528791904
+      },
+      "terminal": 0.0,
+      "total": 0.031150229275226593,
+      "maximum_hold_step": 0.004999999888241291
+    }
+  },
+  "real_warp": [
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501101/case_29.npz",
+      "paired": false,
+      "baseline_max": 0.07082419097423553,
+      "candidate_min": 0.01083170436322689,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.020752929151058197,
+            "loaded_height": 0.08930449187755585,
+            "finish_height": 0.0,
+            "high_hold": 0.0,
+            "tilt": -0.012446777895092964,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.031377021223306656,
+          "total": 0.06623362004756927,
+          "maximum_hold_step": 0.0
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.01984553597867489,
+            "loaded_height": 0.09369730949401855,
+            "finish_height": 0.0,
+            "high_hold": 0.00012181316560599953,
+            "tilt": -0.011776037514209747,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.03106442652642727,
+          "total": 0.07082419097423553,
+          "maximum_hold_step": 0.00015031774819362909
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.014181189239025116,
+            "loaded_height": 0.09826353192329407,
+            "finish_height": 0.001751680625602603,
+            "high_hold": 0.0053468383848667145,
+            "tilt": -0.0484422966837883,
+            "contact_or_load_loss": -0.010205864906311035,
+            "fast_ascent": -0.018843043595552444
+          },
+          "terminal": -0.0312203336507082,
+          "total": 0.01083170436322689,
+          "maximum_hold_step": 0.0014238272560760379
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.0164705328643322,
+            "loaded_height": 0.09803177416324615,
+            "finish_height": 0.007537209428846836,
+            "high_hold": 0.009882506914436817,
+            "tilt": -0.01362647395581007,
+            "contact_or_load_loss": -0.029079919680953026,
+            "fast_ascent": -0.005419228225946426
+          },
+          "terminal": -0.030145201832056046,
+          "total": 0.05365120247006416,
+          "maximum_hold_step": 0.0025373531971126795
+        }
+      ]
+    },
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501103/case_24.npz",
+      "paired": false,
+      "baseline_max": 0.07409632205963135,
+      "candidate_min": 0.05280117690563202,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.021021809428930283,
+            "loaded_height": 0.09615623950958252,
+            "finish_height": 0.0,
+            "high_hold": 0.000341289269272238,
+            "tilt": -0.012513717636466026,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.03090929612517357,
+          "total": 0.07409632205963135,
+          "maximum_hold_step": 0.00042220731847919524
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.02025531977415085,
+            "loaded_height": 0.09640893340110779,
+            "finish_height": 0.0,
+            "high_hold": 0.0003529532696120441,
+            "tilt": -0.012432437390089035,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.030832022428512573,
+          "total": 0.0737527534365654,
+          "maximum_hold_step": 0.0004366367938928306
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.012679491192102432,
+            "loaded_height": 0.09824331104755402,
+            "finish_height": 0.004216974601149559,
+            "high_hold": 0.015028832480311394,
+            "tilt": -0.028417544439435005,
+            "contact_or_load_loss": -0.002376364776864648,
+            "fast_ascent": -0.01276717521250248
+          },
+          "terminal": -0.03129857778549194,
+          "total": 0.055308952927589417,
+          "maximum_hold_step": 0.004216018598526716
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.012678204104304314,
+            "loaded_height": 0.09824340045452118,
+            "finish_height": 0.004217003937810659,
+            "high_hold": 0.014884076081216335,
+            "tilt": -0.028417108580470085,
+            "contact_or_load_loss": -0.00474652461707592,
+            "fast_ascent": -0.012759295292198658
+          },
+          "terminal": -0.03129857778549194,
+          "total": 0.05280117690563202,
+          "maximum_hold_step": 0.00421568751335144
+        }
+      ]
+    },
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501107/case_18.npz",
+      "paired": false,
+      "baseline_max": 0.07519464194774628,
+      "candidate_min": 0.05695045739412308,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.024061109870672226,
+            "loaded_height": 0.0973406583070755,
+            "finish_height": 8.494635403621942e-05,
+            "high_hold": 0.00027275504544377327,
+            "tilt": -0.0161647517234087,
+            "contact_or_load_loss": -0.0004054172313772142,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.0299946628510952,
+          "total": 0.07519464194774628,
+          "maximum_hold_step": 0.0003391174250282347
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.024085666984319687,
+            "loaded_height": 0.09546152502298355,
+            "finish_height": 0.0,
+            "high_hold": 0.00017080373072531074,
+            "tilt": -0.030363570898771286,
+            "contact_or_load_loss": -0.011623840779066086,
+            "fast_ascent": -4.2265701267751865e-06
+          },
+          "terminal": -0.027478665113449097,
+          "total": 0.050247691571712494,
+          "maximum_hold_step": 0.00021236095926724374
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.01734337769448757,
+            "loaded_height": 0.09778660535812378,
+            "finish_height": 0.0017916150391101837,
+            "high_hold": 0.0036720444913953543,
+            "tilt": -0.024458691477775574,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": -0.0035350793041288853
+          },
+          "terminal": -0.030986763536930084,
+          "total": 0.06161309778690338,
+          "maximum_hold_step": 0.001086048549041152
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.014569306746125221,
+            "loaded_height": 0.09777756780385971,
+            "finish_height": 0.002057618461549282,
+            "high_hold": 0.00429781898856163,
+            "tilt": -0.02636517584323883,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": -0.004399919416755438
+          },
+          "terminal": -0.030986763536930084,
+          "total": 0.05695045739412308,
+          "maximum_hold_step": 0.00118673883844167
+        }
+      ]
+    },
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501107/case_28.npz",
+      "paired": false,
+      "baseline_max": 0.0675889179110527,
+      "candidate_min": 0.027857400476932526,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.01985090598464012,
+            "loaded_height": 0.09378080070018768,
+            "finish_height": 0.0,
+            "high_hold": 0.00021763450058642775,
+            "tilt": -0.015118141658604145,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.031142281368374825,
+          "total": 0.0675889179110527,
+          "maximum_hold_step": 0.0001773715193849057
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.019616782665252686,
+            "loaded_height": 0.09368224442005157,
+            "finish_height": 0.0,
+            "high_hold": 0.0002138146955985576,
+            "tilt": -0.015084580518305302,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.031142281368374825,
+          "total": 0.06728598475456238,
+          "maximum_hold_step": 0.00017933145863935351
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.010902872309088707,
+            "loaded_height": 0.09744091331958771,
+            "finish_height": 0.0034197045024484396,
+            "high_hold": 0.014535492286086082,
+            "tilt": -0.032242823392152786,
+            "contact_or_load_loss": -0.015666719526052475,
+            "fast_ascent": -0.01970002055168152
+          },
+          "terminal": -0.030832022428512573,
+          "total": 0.027857400476932526,
+          "maximum_hold_step": 0.003193604527041316
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.011518994346261024,
+            "loaded_height": 0.0973915308713913,
+            "finish_height": 0.004574412479996681,
+            "high_hold": 0.015132260508835316,
+            "tilt": -0.028833994641900063,
+            "contact_or_load_loss": -0.011256888508796692,
+            "fast_ascent": -0.023771457374095917
+          },
+          "terminal": -0.030832022428512573,
+          "total": 0.03392283618450165,
+          "maximum_hold_step": 0.002895032986998558
+        }
+      ]
+    },
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501109/case_00.npz",
+      "paired": false,
+      "baseline_max": 0.07062672823667526,
+      "candidate_min": -0.0020545776933431625,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.020502988249063492,
+            "loaded_height": 0.09383712708950043,
+            "finish_height": 0.0,
+            "high_hold": 0.00015571284166071564,
+            "tilt": -0.01208757795393467,
+            "contact_or_load_loss": -0.0020081093534827232,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.03161352872848511,
+          "total": 0.0687866061925888,
+          "maximum_hold_step": 0.00019071251153945923
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.01974227838218212,
+            "loaded_height": 0.09586445242166519,
+            "finish_height": 0.0,
+            "high_hold": 0.0003200081118848175,
+            "tilt": -0.012265554629266262,
+            "contact_or_load_loss": -0.001970027107745409,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.03106442652642727,
+          "total": 0.07062672823667526,
+          "maximum_hold_step": 0.00039291882421821356
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.01827402599155903,
+            "loaded_height": 0.09797272831201553,
+            "finish_height": 0.0012862851144745946,
+            "high_hold": 0.010764013044536114,
+            "tilt": -0.05178958177566528,
+            "contact_or_load_loss": -0.018569109961390495,
+            "fast_ascent": -0.029391571879386902
+          },
+          "terminal": -0.030601361766457558,
+          "total": -0.0020545776933431625,
+          "maximum_hold_step": 0.004420497454702854
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.018649069592356682,
+            "loaded_height": 0.09802693873643875,
+            "finish_height": 0.008238423615694046,
+            "high_hold": 0.01766611449420452,
+            "tilt": -0.015549436211585999,
+            "contact_or_load_loss": -0.004319867119193077,
+            "fast_ascent": -5.24110218975693e-05
+          },
+          "terminal": -0.03044854663312435,
+          "total": 0.09221028536558151,
+          "maximum_hold_step": 0.00581013597548008
+        }
+      ]
+    },
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501109/case_07.npz",
+      "paired": true,
+      "baseline_max": 0.02003161981701851,
+      "candidate_min": 0.03674454987049103,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.01562168076634407,
+            "loaded_height": 0.029022876173257828,
+            "finish_height": 0.0,
+            "high_hold": 0.0,
+            "tilt": 0.0,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.02461293712258339,
+          "total": 0.02003161981701851,
+          "maximum_hold_step": 0.0
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.01835678145289421,
+            "loaded_height": 0.032054707407951355,
+            "finish_height": 0.0,
+            "high_hold": 0.0,
+            "tilt": 0.0,
+            "contact_or_load_loss": 0.0,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.030524859204888344,
+          "total": 0.019886629655957222,
+          "maximum_hold_step": 0.0
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.012157958932220936,
+            "loaded_height": 0.09686625003814697,
+            "finish_height": 0.007798655889928341,
+            "high_hold": 0.0259803868830204,
+            "tilt": -0.0360388346016407,
+            "contact_or_load_loss": -0.00919194146990776,
+            "fast_ascent": -0.022806743159890175
+          },
+          "terminal": -0.03044854663312435,
+          "total": 0.044317178428173065,
+          "maximum_hold_step": 0.007084479555487633
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.012184731662273407,
+            "loaded_height": 0.09689237922430038,
+            "finish_height": 0.007696653716266155,
+            "high_hold": 0.023744644597172737,
+            "tilt": -0.040391597896814346,
+            "contact_or_load_loss": -0.00919194146990776,
+            "fast_ascent": -0.023741774260997772
+          },
+          "terminal": -0.03044854663312435,
+          "total": 0.03674454987049103,
+          "maximum_hold_step": 0.0068873255513608456
+        }
+      ]
+    },
+    {
+      "source": "/mnt/c/Users/xuyue/OneDrive/\u6587\u4ef6/ChatGPT/zhongzhuang/hero_joint_training_1210/refined_1210/seed_501109/case_19.npz",
+      "paired": false,
+      "baseline_max": 0.0732906311750412,
+      "candidate_min": 0.06661935150623322,
+      "rows": [
+        {
+          "components": {
+            "light_wheel_load": 0.024270756170153618,
+            "loaded_height": 0.09341520071029663,
+            "finish_height": 0.0,
+            "high_hold": 8.48326671984978e-05,
+            "tilt": -0.013774466700851917,
+            "contact_or_load_loss": -0.0003332688647788018,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.03037242405116558,
+          "total": 0.0732906311750412,
+          "maximum_hold_step": 0.00010494609159650281
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.024234730750322342,
+            "loaded_height": 0.09708840399980545,
+            "finish_height": 0.0,
+            "high_hold": 0.00022519614140037447,
+            "tilt": -0.018014799803495407,
+            "contact_or_load_loss": -0.00928851030766964,
+            "fast_ascent": 0.0
+          },
+          "terminal": -0.030069837346673012,
+          "total": 0.06417518109083176,
+          "maximum_hold_step": 0.0002785890828818083
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.006289290264248848,
+            "loaded_height": 0.09782485663890839,
+            "finish_height": 0.010404174216091633,
+            "high_hold": 0.029984470456838608,
+            "tilt": -0.02620876580476761,
+            "contact_or_load_loss": -0.011537326499819756,
+            "fast_ascent": -0.009305332787334919
+          },
+          "terminal": -0.030832022428512573,
+          "total": 0.06661935150623322,
+          "maximum_hold_step": 0.007443297188729048
+        },
+        {
+          "components": {
+            "light_wheel_load": 0.00677016656845808,
+            "loaded_height": 0.0979870930314064,
+            "finish_height": 0.006483979523181915,
+            "high_hold": 0.021481843665242195,
+            "tilt": -0.021993771195411682,
+            "contact_or_load_loss": -0.004443704150617123,
+            "fast_ascent": -0.0041143991984426975
+          },
+          "terminal": -0.031377021223306656,
+          "total": 0.07079418003559113,
+          "maximum_hold_step": 0.0058055780827999115
+        }
+      ]
+    }
+  ]
+}

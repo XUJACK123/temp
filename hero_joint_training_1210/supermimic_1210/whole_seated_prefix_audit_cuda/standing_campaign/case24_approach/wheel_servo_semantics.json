@@ -1,0 +1,36 @@
+{
+  "rows": {
+    "same_target_stationary": {
+      "fold_board_nm": [
+        0.30000001192092896,
+        0.30000001192092896
+      ],
+      "standard_board_nm": [
+        0.30000001192092896,
+        0.30000001192092896
+      ]
+    },
+    "wheel_angle_plus_2_rad": {
+      "fold_board_nm": [
+        0.10000000149011612,
+        0.10000000149011612
+      ],
+      "standard_board_nm": [
+        0.30000001192092896,
+        0.30000001192092896
+      ]
+    },
+    "wheel_rate_plus_2_rad_s": {
+      "fold_board_nm": [
+        0.30000001192092896,
+        0.30000001192092896
+      ],
+      "standard_board_nm": [
+        0.10000000149011612,
+        0.10000000149011612
+      ]
+    }
+  },
+  "method": "actual imported FoldTargets.request on controlled q and qd",
+  "scope": "algebraic pre-limit board request, no claim of physical benefit"
+}

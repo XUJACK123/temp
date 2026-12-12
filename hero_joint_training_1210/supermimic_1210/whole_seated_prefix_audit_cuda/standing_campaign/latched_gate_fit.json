@@ -1,0 +1,43 @@
+{
+  "leave_one_out": [
+    {
+      "expected": 2240,
+      "observed": 2130
+    },
+    {
+      "expected": 2240,
+      "observed": 2130
+    },
+    {
+      "expected": 2230,
+      "observed": 2140
+    },
+    {
+      "expected": 2280,
+      "observed": 2160
+    },
+    {
+      "expected": 2260,
+      "observed": 2140
+    },
+    {
+      "expected": 2230,
+      "observed": 2120
+    }
+  ],
+  "prior": [
+    {
+      "expected": 2230,
+      "observed": 2120
+    },
+    {
+      "expected": 2240,
+      "observed": 2130
+    },
+    {
+      "expected": 2240,
+      "observed": 2130
+    }
+  ],
+  "passed": true
+}

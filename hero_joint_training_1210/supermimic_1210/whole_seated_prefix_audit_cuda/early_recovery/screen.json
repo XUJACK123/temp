@@ -1,0 +1,2333 @@
+{
+  "phase": "finished",
+  "results": [
+    {
+      "case": 7,
+      "switch_ms": 70,
+      "baseline": {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1050,
+        "guard": 40,
+        "peak_mm": 55.083797454833984,
+        "controlled_high_ms": 0
+      },
+      "trials": [
+        {
+          "lane": 1,
+          "settings": [
+            "closed",
+            0.0,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2140,
+          "guard": 1,
+          "peak_mm": 87.0009994506836,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 2,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1710,
+          "guard": 4,
+          "peak_mm": 85.88658142089844,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 3,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1760,
+          "guard": 32,
+          "peak_mm": 85.79388427734375,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 4,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1830,
+          "guard": 4,
+          "peak_mm": 85.74031066894531,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 5,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1840,
+          "guard": 1,
+          "peak_mm": 85.77291870117188,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 6,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2290,
+          "guard": 8,
+          "peak_mm": 85.70782470703125,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 7,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2080,
+          "guard": 1,
+          "peak_mm": 85.85993957519531,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 8,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1970,
+          "guard": 1,
+          "peak_mm": 91.32440185546875,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 9,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1830,
+          "guard": 1,
+          "peak_mm": 91.84022521972656,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 10,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1970,
+          "guard": 8,
+          "peak_mm": 91.2056884765625,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 11,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1840,
+          "guard": 1,
+          "peak_mm": 91.12294006347656,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 12,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2050,
+          "guard": 4,
+          "peak_mm": 92.36961364746094,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 13,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 93.52369689941406,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 14,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2110,
+          "guard": 8,
+          "peak_mm": 30.858352661132812,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 15,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1340,
+          "guard": 1,
+          "peak_mm": 32.355159759521484,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 16,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 25.62171173095703,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 17,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 4530,
+          "guard": 8,
+          "peak_mm": 29.37641716003418,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 18,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1770,
+          "guard": 8,
+          "peak_mm": 20.4410400390625,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 19,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1640,
+          "guard": 4,
+          "peak_mm": 18.75348472595215,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 20,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1560,
+          "guard": 1,
+          "peak_mm": 86.81758117675781,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 21,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1660,
+          "guard": 1,
+          "peak_mm": 86.06000518798828,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 22,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1550,
+          "guard": 1,
+          "peak_mm": 86.70519256591797,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 23,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1600,
+          "guard": 1,
+          "peak_mm": 87.97600555419922,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 24,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 84.72581481933594,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 25,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 83.32779693603516,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 26,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 980,
+          "guard": 1,
+          "peak_mm": 87.91773223876953,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 27,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 980,
+          "guard": 1,
+          "peak_mm": 87.6126708984375,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 28,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 76.52838897705078,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 29,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 75.75955963134766,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 30,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 18.298372268676758,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 31,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 14.464110374450684,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 32,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 19.276723861694336,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 33,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 16.15709114074707,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 34,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 10.5565185546875,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 35,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 8.772998809814453,
+          "controlled_high_ms": 0
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "switch_ms": 170,
+      "baseline": {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1100,
+        "guard": 42,
+        "peak_mm": 64.0096206665039,
+        "controlled_high_ms": 0
+      },
+      "trials": [
+        {
+          "lane": 1,
+          "settings": [
+            "closed",
+            0.0,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1950,
+          "guard": 8,
+          "peak_mm": 87.1432113647461,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 2,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2090,
+          "guard": 8,
+          "peak_mm": 89.87873840332031,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 3,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1740,
+          "guard": 32,
+          "peak_mm": 90.88050079345703,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 4,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1070,
+          "guard": 8,
+          "peak_mm": 88.26504516601562,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 5,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2250,
+          "guard": 1,
+          "peak_mm": 90.03092193603516,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 6,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1980,
+          "guard": 1,
+          "peak_mm": 90.36454772949219,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 7,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1710,
+          "guard": 32,
+          "peak_mm": 89.78829956054688,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 8,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1040,
+          "guard": 1,
+          "peak_mm": 26.744827270507812,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 9,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1520,
+          "guard": 1,
+          "peak_mm": 26.00218391418457,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 10,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 2320,
+          "guard": 1,
+          "peak_mm": 24.226219177246094,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 11,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1810,
+          "guard": 8,
+          "peak_mm": 24.220661163330078,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 12,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1010,
+          "guard": 1,
+          "peak_mm": 27.114301681518555,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 13,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 990,
+          "guard": 1,
+          "peak_mm": 26.654184341430664,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 14,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1090,
+          "guard": 4,
+          "peak_mm": 77.35641479492188,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 15,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1090,
+          "guard": 4,
+          "peak_mm": 77.55264282226562,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 16,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1220,
+          "guard": 1,
+          "peak_mm": 149.39657592773438,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 17,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1240,
+          "guard": 1,
+          "peak_mm": 145.6886444091797,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 18,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1410,
+          "guard": 8,
+          "peak_mm": 117.92533111572266,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 19,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1220,
+          "guard": 1,
+          "peak_mm": 111.07260131835938,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 20,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1960,
+          "guard": 8,
+          "peak_mm": 88.49161529541016,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 21,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1250,
+          "guard": 1,
+          "peak_mm": 87.83295440673828,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 22,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 86.59342193603516,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 23,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 86.6128921508789,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 24,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 46.13053894042969,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 25,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 45.341609954833984,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 26,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 80.78182983398438,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 27,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 77.65287017822266,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 28,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 38.86137771606445,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 29,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 38.76373291015625,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 30,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 10.104701042175293,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 31,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 10.10531234741211,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 32,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 16.912757873535156,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 33,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 15.648767471313477,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 34,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 6.219804286956787,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 35,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 5.55187463760376,
+          "controlled_high_ms": 0
+        }
+      ]
+    },
+    {
+      "case": 7,
+      "switch_ms": 260,
+      "baseline": {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "case": 7,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1170,
+        "guard": 1,
+        "peak_mm": 27.484729766845703,
+        "controlled_high_ms": 0
+      },
+      "trials": [
+        {
+          "lane": 1,
+          "settings": [
+            "closed",
+            0.0,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1680,
+          "guard": 1,
+          "peak_mm": 90.6904525756836,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 2,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1680,
+          "guard": 1,
+          "peak_mm": 86.6497573852539,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 3,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1740,
+          "guard": 32,
+          "peak_mm": 86.96277618408203,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 4,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1880,
+          "guard": 1,
+          "peak_mm": 86.96794128417969,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 5,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1830,
+          "guard": 40,
+          "peak_mm": 87.95465850830078,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 6,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1320,
+          "guard": 1,
+          "peak_mm": 87.15592193603516,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 7,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1250,
+          "guard": 1,
+          "peak_mm": 87.6264877319336,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 8,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1760,
+          "guard": 32,
+          "peak_mm": 87.86210632324219,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 9,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1810,
+          "guard": 1,
+          "peak_mm": 87.6957778930664,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 10,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1070,
+          "guard": 8,
+          "peak_mm": 81.64454650878906,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 11,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1060,
+          "guard": 8,
+          "peak_mm": 85.07711029052734,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 12,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1860,
+          "guard": 1,
+          "peak_mm": 88.49939727783203,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 13,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1760,
+          "guard": 1,
+          "peak_mm": 89.7907485961914,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 14,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1150,
+          "guard": 1,
+          "peak_mm": 14.48221492767334,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 15,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1150,
+          "guard": 1,
+          "peak_mm": 14.729231834411621,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 16,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 7.8851728439331055,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 17,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 8.037924766540527,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 18,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 8.759617805480957,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 19,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 7.985368251800537,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 20,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1630,
+          "guard": 4,
+          "peak_mm": 85.80775451660156,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 21,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1600,
+          "guard": 32,
+          "peak_mm": 85.72022247314453,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 22,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1590,
+          "guard": 32,
+          "peak_mm": 85.43303680419922,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 23,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1580,
+          "guard": 32,
+          "peak_mm": 87.37046813964844,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 24,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 81.0040054321289,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 25,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 80.99007415771484,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 26,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 78.36040496826172,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 27,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 79.98774719238281,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 28,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 960,
+          "guard": 1,
+          "peak_mm": 78.94852447509766,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 29,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 950,
+          "guard": 1,
+          "peak_mm": 74.29735565185547,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 30,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 18.978803634643555,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 31,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 18.978670120239258,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 32,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 23.59242820739746,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 33,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 23.82728385925293,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 34,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 9.00147819519043,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 35,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 7,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": null,
+          "guard": 0,
+          "peak_mm": 7.33955192565918,
+          "controlled_high_ms": 0
+        }
+      ]
+    },
+    {
+      "case": 24,
+      "switch_ms": 260,
+      "baseline": {
+        "lane": 0,
+        "settings": [
+          null,
+          0.0,
+          0.0,
+          false
+        ],
+        "case": 24,
+        "stand_ms": 0,
+        "stand_start_ms": null,
+        "first_guard_ms": 1070,
+        "guard": 4,
+        "peak_mm": 70.25582885742188,
+        "controlled_high_ms": 0
+      },
+      "trials": [
+        {
+          "lane": 1,
+          "settings": [
+            "closed",
+            0.0,
+            0.0,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 1990,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 4690,
+          "guard": 1,
+          "peak_mm": 154.5062713623047,
+          "controlled_high_ms": 2860
+        },
+        {
+          "lane": 2,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2010,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 4930,
+          "guard": 1,
+          "peak_mm": 154.55699157714844,
+          "controlled_high_ms": 2870
+        },
+        {
+          "lane": 3,
+          "settings": [
+            "closed",
+            0.35,
+            0.0,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 2020,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 5260,
+          "guard": 8,
+          "peak_mm": 154.64877319335938,
+          "controlled_high_ms": 2880
+        },
+        {
+          "lane": 4,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2040,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 6310,
+          "guard": 1,
+          "peak_mm": 154.60194396972656,
+          "controlled_high_ms": 2890
+        },
+        {
+          "lane": 5,
+          "settings": [
+            "closed",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 2070,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 4760,
+          "guard": 1,
+          "peak_mm": 154.64871215820312,
+          "controlled_high_ms": 2930
+        },
+        {
+          "lane": 6,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2000,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 5170,
+          "guard": 8,
+          "peak_mm": 154.52378845214844,
+          "controlled_high_ms": 2860
+        },
+        {
+          "lane": 7,
+          "settings": [
+            "closed",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 2070,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 4760,
+          "guard": 1,
+          "peak_mm": 154.6244354248047,
+          "controlled_high_ms": 2920
+        },
+        {
+          "lane": 8,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 1970,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 4670,
+          "guard": 1,
+          "peak_mm": 154.59324645996094,
+          "controlled_high_ms": 2830
+        },
+        {
+          "lane": 9,
+          "settings": [
+            "closed",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 1880,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 4570,
+          "guard": 1,
+          "peak_mm": 154.53843688964844,
+          "controlled_high_ms": 2740
+        },
+        {
+          "lane": 10,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 1900,
+          "stand_start_ms": 2280,
+          "first_guard_ms": 4610,
+          "guard": 1,
+          "peak_mm": 154.63502502441406,
+          "controlled_high_ms": 2760
+        },
+        {
+          "lane": 11,
+          "settings": [
+            "closed",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 1860,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 5280,
+          "guard": 1,
+          "peak_mm": 154.5970001220703,
+          "controlled_high_ms": 2710
+        },
+        {
+          "lane": 12,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 1960,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 4650,
+          "guard": 1,
+          "peak_mm": 154.58416748046875,
+          "controlled_high_ms": 2820
+        },
+        {
+          "lane": 13,
+          "settings": [
+            "closed",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 1940,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 5220,
+          "guard": 1,
+          "peak_mm": 154.57276916503906,
+          "controlled_high_ms": 2800
+        },
+        {
+          "lane": 14,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 970,
+          "guard": 1,
+          "peak_mm": 41.82726287841797,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 15,
+          "settings": [
+            "closed",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1090,
+          "guard": 1,
+          "peak_mm": 24.452850341796875,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 16,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1090,
+          "guard": 1,
+          "peak_mm": 19.860877990722656,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 17,
+          "settings": [
+            "closed",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1100,
+          "guard": 1,
+          "peak_mm": 21.263986587524414,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 18,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1070,
+          "guard": 1,
+          "peak_mm": 16.862407684326172,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 19,
+          "settings": [
+            "closed",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 1140,
+          "guard": 1,
+          "peak_mm": 14.015793800354004,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 20,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2190,
+          "stand_start_ms": 2250,
+          "first_guard_ms": 5580,
+          "guard": 1,
+          "peak_mm": 154.5917205810547,
+          "controlled_high_ms": 3050
+        },
+        {
+          "lane": 21,
+          "settings": [
+            "track",
+            0.35,
+            -0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 2030,
+          "stand_start_ms": 2260,
+          "first_guard_ms": 4860,
+          "guard": 1,
+          "peak_mm": 154.6547393798828,
+          "controlled_high_ms": 2890
+        },
+        {
+          "lane": 22,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2070,
+          "stand_start_ms": 2250,
+          "first_guard_ms": 6000,
+          "guard": 1,
+          "peak_mm": 154.6483612060547,
+          "controlled_high_ms": 2930
+        },
+        {
+          "lane": 23,
+          "settings": [
+            "track",
+            0.35,
+            0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 2050,
+          "stand_start_ms": 2240,
+          "first_guard_ms": 4710,
+          "guard": 1,
+          "peak_mm": 154.5520782470703,
+          "controlled_high_ms": 2920
+        },
+        {
+          "lane": 24,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 1940,
+          "stand_start_ms": 2270,
+          "first_guard_ms": 4640,
+          "guard": 1,
+          "peak_mm": 154.64830017089844,
+          "controlled_high_ms": 2800
+        },
+        {
+          "lane": 25,
+          "settings": [
+            "track",
+            0.75,
+            0.0,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 1940,
+          "stand_start_ms": 2240,
+          "first_guard_ms": 4610,
+          "guard": 1,
+          "peak_mm": 154.59432983398438,
+          "controlled_high_ms": 2800
+        },
+        {
+          "lane": 26,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2000,
+          "stand_start_ms": 2240,
+          "first_guard_ms": 5320,
+          "guard": 1,
+          "peak_mm": 154.57212829589844,
+          "controlled_high_ms": 2860
+        },
+        {
+          "lane": 27,
+          "settings": [
+            "track",
+            0.75,
+            -0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 2050,
+          "stand_start_ms": 2250,
+          "first_guard_ms": 4910,
+          "guard": 1,
+          "peak_mm": 154.58059692382812,
+          "controlled_high_ms": 2920
+        },
+        {
+          "lane": 28,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 2000,
+          "stand_start_ms": 2240,
+          "first_guard_ms": 4670,
+          "guard": 1,
+          "peak_mm": 154.52745056152344,
+          "controlled_high_ms": 2860
+        },
+        {
+          "lane": 29,
+          "settings": [
+            "track",
+            0.75,
+            0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 1990,
+          "stand_start_ms": 2240,
+          "first_guard_ms": 4670,
+          "guard": 1,
+          "peak_mm": 154.55770874023438,
+          "controlled_high_ms": 2850
+        },
+        {
+          "lane": 30,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 4800,
+          "guard": 1,
+          "peak_mm": 21.483139038085938,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 31,
+          "settings": [
+            "track",
+            1.25,
+            0.0,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 4800,
+          "guard": 1,
+          "peak_mm": 22.964344024658203,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 32,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 5470,
+          "guard": 8,
+          "peak_mm": 23.66788673400879,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 33,
+          "settings": [
+            "track",
+            1.25,
+            -0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 5470,
+          "guard": 8,
+          "peak_mm": 23.124576568603516,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 34,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            false
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 5470,
+          "guard": 8,
+          "peak_mm": 13.38210678100586,
+          "controlled_high_ms": 0
+        },
+        {
+          "lane": 35,
+          "settings": [
+            "track",
+            1.25,
+            0.16,
+            true
+          ],
+          "case": 24,
+          "stand_ms": 0,
+          "stand_start_ms": null,
+          "first_guard_ms": 5470,
+          "guard": 8,
+          "peak_mm": 9.690865516662598,
+          "controlled_high_ms": 0
+        }
+      ]
+    }
+  ]
+}

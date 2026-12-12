@@ -1,0 +1,55 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "hip_slope": -6.041401175875929,
+  "groups": {
+    "legacy": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 2,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 1730,
+      "active": 0,
+      "corrected_pair_s1_gain": 0,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_positive": {
+      "entered": 3,
+      "guards": 12,
+      "recovered": 1,
+      "s1": 1,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 1380,
+      "active": 3,
+      "corrected_pair_s1_gain": 1,
+      "corrected_pair_s3_gain": 0
+    },
+    "hip_when_needed": {
+      "entered": 6,
+      "guards": 12,
+      "recovered": 3,
+      "s1": 2,
+      "s3": 0,
+      "s10": 0,
+      "best_ms": 2880,
+      "active": 3,
+      "corrected_pair_s1_gain": -1,
+      "corrected_pair_s3_gain": 0
+    },
+    "wheel_and_hip_when_needed": {
+      "entered": 7,
+      "guards": 12,
+      "recovered": 5,
+      "s1": 5,
+      "s3": 1,
+      "s10": 0,
+      "best_ms": 4740,
+      "active": 7,
+      "corrected_pair_s1_gain": 4,
+      "corrected_pair_s3_gain": 1
+    }
+  },
+  "chosen": "wheel_and_hip_when_needed"
+}

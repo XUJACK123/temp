@@ -1,0 +1,45 @@
+{
+  "physics": "b7f088e1a57667cf579439b192f1cc4c9412806b418817f8f07ae87109d355bc",
+  "phase": "finished",
+  "seeds": [
+    {
+      "seed": 501101,
+      "snapshots": 46,
+      "snapshot_best_ms": 90,
+      "floor_trials": 1,
+      "qualified": 0,
+      "seats": []
+    },
+    {
+      "seed": 501103,
+      "snapshots": 46,
+      "snapshot_best_ms": 100,
+      "floor_trials": 3,
+      "qualified": 0,
+      "seats": []
+    },
+    {
+      "seed": 501107,
+      "snapshots": 38,
+      "snapshot_best_ms": 140,
+      "floor_trials": 3,
+      "qualified": 0,
+      "seats": []
+    },
+    {
+      "seed": 501109,
+      "snapshots": 50,
+      "snapshot_best_ms": 170,
+      "floor_trials": 3,
+      "qualified": 1,
+      "seats": [
+        2
+      ]
+    }
+  ],
+  "verified_mothers": 1,
+  "seat_templates": [
+    2
+  ],
+  "start_training": false
+}

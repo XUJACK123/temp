@@ -1,0 +1,24 @@
+{
+  "phase": "finished",
+  "measured_updates": 18,
+  "rows": [
+    {
+      "batch": 256,
+      "updates_per_second": 3.9798641294948687,
+      "trajectories_per_second": 1018.8452171506864,
+      "peak_allocated_mib": 86.7451171875
+    },
+    {
+      "batch": 2048,
+      "updates_per_second": 3.565050145691338,
+      "trajectories_per_second": 7301.22269837586,
+      "peak_allocated_mib": 393.72705078125
+    },
+    {
+      "batch": 256,
+      "updates_per_second": 4.386578270076468,
+      "trajectories_per_second": 1122.9640371395758,
+      "peak_allocated_mib": 86.7451171875
+    }
+  ]
+}

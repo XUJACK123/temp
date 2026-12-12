@@ -1,0 +1,94 @@
+<mujoco model="fifty_train">
+  <compiler angle="radian" meshdir="../corrected/meshes" autolimits="true" balanceinertia="false" />
+  <option timestep="0.005" integrator="implicitfast" cone="elliptic" gravity="0.0 0.0 -9.81" />
+  <visual>
+    <global offwidth="1920" offheight="1080" fovy="45" />
+  </visual>
+  <default>
+    <default class="robot">
+      <geom group="3" contype="2" conaffinity="1" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001" />
+    </default>
+    <default class="visual">
+      <geom group="2" contype="0" conaffinity="0" mass="0" density="0" />
+    </default>
+    <default class="collision">
+      <geom group="3" contype="2" conaffinity="1" friction="1.0 0.005 0.0001" solref="0.02 1.0" solimp="0.9 0.95 0.001" />
+    </default>
+    <default class="hip">
+      <joint damping="0.03" frictionloss="0.015" armature="0.0" />
+    </default>
+    <default class="knee">
+      <joint damping="0.03" frictionloss="0.015" armature="0.0" />
+    </default>
+    <default class="wheel">
+      <joint damping="0.002" frictionloss="0.001" armature="0.01" />
+    </default>
+  </default>
+  <worldbody>
+    <geom name="floor" type="plane" size="10 10 0.1" pos="0 0 0" contype="1" conaffinity="1" friction="1.0 0.005 0.0001" group="1" rgba="0.35 0.36 0.38 1" />
+    <light name="key" pos="1.4 -1.6 2.2" dir="-0.5 0.6 -1" diffuse="0.8 0.8 0.8" specular="0.2 0.2 0.2" />
+    <light name="fill" pos="-1.6 1.2 1.4" dir="0.6 -0.5 -1" diffuse="0.35 0.35 0.4" specular="0.05 0.05 0.05" />
+    <body name="base_link">
+      <freejoint name="root" />
+      <inertial pos="0.0785236966164587 -0.024895657392183905 -0.0854758326076888" mass="21.2113581068628" fullinertia="0.0760664100735743 0.06096920344241 0.0436410333987116 -9.82947395437317e-05 0.000437325340913271 8.72037485187903e-05" />
+      <geom pos="0.0 0.01254776635692556 0.04827480977774817" quat="1.0 0.0 0.0 0.0" type="box" size="0.3109988570213318 0.21825000643730164 0.22325090318918228" class="collision" rgba="0.85 0.35 0.25 0.35" />
+      <body name="r0_link" pos="0.0 -0.227697766952964 0.0" quat="0.7071067811865464 -0.7071067811865487 0.0 0.0">
+        <inertial pos="0.051103480690936925 -0.013127141981346761 0.0023275956746884774" mass="0.649917627348707" fullinertia="0.0004925475972498196 0.0014369605124316903 0.0016468878343879 8.2963907006155e-05 2.049029677382443e-06 -2.6843025070721733e-06" />
+        <joint name="rf0_Joint" axis="0.0 0.0 1.0" class="hip" range="1.45542155124164 2.65542155124164" />
+        <geom pos="0.09893273332932398 -0.030533578922786807 -0.015099996700882816" quat="0.7071067811865476 0.0 0.7071067811865475 0.0" type="cylinder" size="0.024828527481997067 0.12611457099971848" class="collision" rgba="0.85 0.35 0.25 0.35" />
+        <site name="gas_right_a" pos="0.032155 -0.034447 0.008" size="0.004" rgba="1 0.45 0.1 1" />
+        <body name="r1_link" pos="0.209999999999999 0.0 0.0114999999999869" quat="0.7071067811865462 0.0 0.0 0.7071067811865488">
+          <inertial pos="0.10235645907499065 0.0016690736941154453 -0.011849285746379366" mass="0.146779385778477" fullinertia="4.5960970408742085e-05 0.0013408479324499819 0.00138161013214753 -1.960627353876514e-05 -2.278142545529681e-06 -3.57088920229591e-08" />
+          <joint name="rf1_Joint" axis="0.0 0.0 1.0" class="knee" range="-3.25926835799367 -1.85926835799367" />
+          <geom pos="0.14239092707103818 0.0012848889830708093 -0.012849999358876605" quat="0.7071067811865476 0.0 0.7071067811865475 0.0" type="cylinder" size="0.012 0.09810638371553254" class="collision" rgba="0.85 0.35 0.25 0.35" />
+          <site name="gas_right_b" pos="0.042698 0.01783 0.005" size="0.004" rgba="1 0.45 0.1 1" />
+          <body name="right_wheel" pos="0.250000000000005 0.0 -0.0445999999999935" quat="0.7071067811865462 0.0 0.0 -0.7071067811865488">
+            <inertial pos="3.848758869320226e-05 0.0009844214508541202 0.008575471335932615" mass="0.22423279477235" fullinertia="0.00016967701483050238 0.00017435132723268658 0.00033520859420944 1.7177913721067624e-07 -3.299785134486528e-08 -7.71834996307242e-07" />
+            <joint name="r_wheel_Joint" axis="0.0 0.0 1.0" class="wheel" limited="false" />
+            <geom pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" type="cylinder" size="0.06 0.02355000050738454" class="collision" rgba="0.85 0.35 0.25 0.35" />
+          </body>
+        </body>
+      </body>
+      <body name="l0_link" pos="0.0 0.227697766952964 0.0" quat="0.7071067811865464 0.7071067811865487 0.0 0.0">
+        <inertial pos="0.05388352902863496 0.013773826937655331 -0.005061790993903955" mass="0.618041120645009" fullinertia="0.00048699167729845396 0.001431413020957183 0.00163464970649352 -8.294443368553971e-05 2.0570461311492435e-06 2.5988674842003678e-06" />
+        <joint name="lf0_Joint" axis="0.0 0.0 1.0" class="hip" range="-2.65542155124165 -1.45542155124165" />
+        <geom pos="0.09859870382706032 0.029674422621124397 -0.019223473034799068" quat="0.7071067811865476 0.0 0.7071067811865475 0.0" type="cylinder" size="0.023463017664344558 0.1275997516922295" class="collision" rgba="0.85 0.35 0.25 0.35" />
+        <site name="gas_left_a" pos="0.032155 0.034447 0.008" size="0.004" rgba="1 0.45 0.1 1" />
+        <body name="l1_link" pos="0.209999999999995 0.0 0.0120455339059333" quat="0.7071067811865462 0.0 0.0 -0.7071067811865488">
+          <inertial pos="0.08117968821275875 -0.0013053792627435207 -0.01791816384036866" mass="0.185068685581945" fullinertia="5.40590057836082e-05 0.0013489459678248503 0.00138862860693342 1.9594978788390333e-05 -2.2781425455183883e-06 3.583525208375149e-08" />
+          <joint name="lf1_Joint" axis="0.0 0.0 1.0" class="knee" range="1.85926835799368 3.25926835799368" />
+          <geom pos="0.11370147223540789 -0.00031046915444248036 -0.02079999959096258" quat="0.7071067811865476 0.0 0.7071067811865475 0.0" type="cylinder" size="0.012 0.1255717416043915" class="collision" rgba="0.85 0.35 0.25 0.35" />
+          <site name="gas_left_b" pos="0.042698 -0.01783 0.005" size="0.004" rgba="1 0.45 0.1 1" />
+          <body name="left_wheel" pos="0.250000000000007 0.0 -0.0525499999999913" quat="1.1423625238904151e-15 0.7071067811865462 0.7071067811865488 1.142362523890419e-15">
+            <inertial pos="-0.000976230137726219 0.00013244487574897256 -0.008575471330778234" mass="0.224232794577727" fullinertia="0.0001742699077033448 0.00016975843435898012 0.000335208594208605 -6.351844192377982e-07 -7.659008734991578e-07 1.0106419557870298e-07" />
+            <joint name="l_wheel_Joint" axis="0.0 0.0 1.0" class="wheel" limited="false" />
+            <geom pos="0.0 0.0 0.0" quat="1.0 0.0 0.0 0.0" type="cylinder" size="0.06 0.02355000050738454" class="collision" rgba="0.85 0.35 0.25 0.35" />
+          </body>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <tendon>
+    <spatial name="gas_right_length" width="0.001">
+      <site site="gas_right_a" />
+      <site site="gas_right_b" />
+    </spatial>
+    <spatial name="gas_left_length" width="0.001">
+      <site site="gas_left_a" />
+      <site site="gas_left_b" />
+    </spatial>
+  </tendon>
+  <actuator>
+    <motor name="rf0_Joint_motor" joint="rf0_Joint" ctrllimited="true" forcelimited="true" ctrlrange="-30.0 30.0" forcerange="-30.0 30.0" />
+    <motor name="rf1_Joint_motor" joint="rf1_Joint" ctrllimited="true" forcelimited="true" ctrlrange="-30.0 30.0" forcerange="-30.0 30.0" />
+    <motor name="r_wheel_Joint_motor" joint="r_wheel_Joint" ctrllimited="true" forcelimited="true" ctrlrange="-5.0 5.0" forcerange="-5.0 5.0" />
+    <motor name="lf0_Joint_motor" joint="lf0_Joint" ctrllimited="true" forcelimited="true" ctrlrange="-30.0 30.0" forcerange="-30.0 30.0" />
+    <motor name="lf1_Joint_motor" joint="lf1_Joint" ctrllimited="true" forcelimited="true" ctrlrange="-30.0 30.0" forcerange="-30.0 30.0" />
+    <motor name="l_wheel_Joint_motor" joint="l_wheel_Joint" ctrllimited="true" forcelimited="true" ctrlrange="-5.0 5.0" forcerange="-5.0 5.0" />
+    <motor name="gas_right_force" tendon="gas_right_length" gear="1" ctrllimited="true" ctrlrange="-300.0 300.0" forcelimited="true" forcerange="-300.0 300.0" />
+    <motor name="gas_left_force" tendon="gas_left_length" gear="1" ctrllimited="true" ctrlrange="-300.0 300.0" forcelimited="true" forcerange="-300.0 300.0" />
+  </actuator>
+  <keyframe>
+    <key name="spawn" qpos="0.0 0.0 0.47475137216108526 1.0 0.0 0.0 0.0 2.0554215512416354 -2.5592683579936746 0.0 -2.055421551241647 2.559268357993675 0.0" />
+  </keyframe>
+</mujoco>
